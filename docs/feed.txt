@@ -1,5 +1,5 @@
-JOB SCOUT FEED generated 2026-11-28T19:00:58+00:00
-Checked 279 of 292 companies. 123 open matches, 9 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-11-29T03:49:41+00:00
+Checked 279 of 292 companies. 126 open matches, 9 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-11-27 | JLL | EHS Training Coordinator | Bangkok, THA; Remote; Thailand | Not listed | yrs n/a | https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bangkok-THA/EHS-Training-Coordinator_REQ551617
