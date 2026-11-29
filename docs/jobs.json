@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T03:49:41+00:00",
+ "generated": "2026-11-29T19:23:01+00:00",
  "companies_checked": 279,
  "companies_total": 292,
- "postings_scanned": 35737,
+ "postings_scanned": 35687,
  "matches": [
   {
    "key": "workday:JLL:EHS-Training-Coordinator_REQ551617",
@@ -2666,6 +2666,21 @@
    "years": 7,
    "where": "nyc",
    "reason": "Too senior (title says VP)"
+  },
+  {
+   "key": "workday:Morgan Stanley:Client-Onboarding-Operations-Associate_PT-JR044440-1",
+   "company": "Morgan Stanley",
+   "ats": "workday",
+   "title": "Client Onboarding Operations Associate",
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Client-Onboarding-Operations-Associate_PT-JR044440-1",
+   "location": "New York, New York, United States of America; United States of America",
+   "posted": "2026-10-28",
+   "salary_min": 65000,
+   "salary_max": 103000,
+   "salary": "$65k–103k",
+   "years": 3,
+   "where": "nyc",
+   "reason": "Pay too low (tops out at $103k)"
   },
   {
    "key": "ashby:airwallex:3b77ef83-5a92-45e2-b70f-b1c7be7685c5",
