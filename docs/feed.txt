@@ -1,13 +1,11 @@
-JOB SCOUT FEED generated 2026-11-30T04:20:34+00:00
-Checked 279 of 292 companies. 126 open matches, 9 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-01T00:11:15+00:00
+Checked 278 of 292 companies. 124 open matches, 7 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
-2026-11-27 | JLL | EHS Training Coordinator | Bangkok, THA; Remote; Thailand | Not listed | yrs n/a | https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bangkok-THA/EHS-Training-Coordinator_REQ551617
+2026-11-30 | Salesforce | Applied Learning, Labs & Delivery | California - San Francisco; Illinois - Chicago; New York - New York; Georgia - Atlanta; Washington - Seattle; Indiana - Indianapolis; Office - Flexible; United States of America | $158k–232k | yrs n/a | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-Learning--Labs---Delivery_JR367963-1
+2026-11-30 | Notion | Field Experience & Workflows Enablement Manager | San Francisco, California; New York, New York; Remote; United States | $150k–180k | 5+ yrs | https://jobs.ashbyhq.com/notion/6652bc71-72fc-4ad0-80d2-b3391ea98072
 2026-11-24 | Salesforce | Event Marketing Enablement Manager | California - San Francisco; New York - New York; Office - Flexible; United States of America | $117k–194k | 7+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Event-Marketing-Enablement-Manager_JR368838
 2026-11-24 | Reddit | Lower Funnel Product Adoption Strategist | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; San Francisco | $168k–235k | 5+ yrs | https://job-boards.greenhouse.io/reddit/jobs/8414836
-2026-11-24 | OpenAI | Learning & Instruction Lead, Academy | San Francisco; New York City; Washington, DC; Remote; United States | $171k–252k | yrs n/a | https://jobs.ashbyhq.com/openai/97493ce9-9491-4384-9be9-8069625cd766
 2026-11-24 | Equinox | Manager in Training - Personal Training, New York City | New York, NY, United States | Not listed | yrs n/a | https://jobs.smartrecruiters.com/Equinox/744000163531269-manager-in-training-personal-training-new-york-city
-2026-11-24 | Clay | Partnerships Enablement | New York; San Francisco; Remote; United States | Not listed | yrs n/a | https://jobs.ashbyhq.com/claylabs/66c5d4ae-32cc-43a1-bc72-8e203dd7a2d2
+2026-11-24 | Clay | Partnerships Enablement | New York; San Francisco; Remote; United States | $180k–210k | yrs n/a | https://jobs.ashbyhq.com/claylabs/66c5d4ae-32cc-43a1-bc72-8e203dd7a2d2
 2026-11-24 | Abridge | Revenue Enablement Lead | United States - Remote; Remote; United States | $145k–195k | 5+ yrs | https://jobs.ashbyhq.com/Abridge/2e2478eb-7648-4af8-b2a6-1b2b81d4946a
-2026-11-23 | Mizuho Americas | AI Adoption Lead | NYC (1285); United States of America | $112k–220k | 7+ yrs | https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/NYC-1285/AI-Adoption-Lead_R7570-3
-2026-11-23 | Justworks | Customer Onboarding Manager | New York, New York; New York, NY | Not listed | 2+ yrs | https://boards.greenhouse.io/justworks/jobs/8404062?gh_jid=8404062
