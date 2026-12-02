@@ -1,23 +1,55 @@
 {
- "generated": "2026-12-01T00:11:15+00:00",
- "companies_checked": 278,
+ "generated": "2026-12-02T09:05:23+00:00",
+ "companies_checked": 216,
  "companies_total": 292,
- "postings_scanned": 35365,
+ "postings_scanned": 25758,
  "matches": [
   {
-   "key": "workday:Salesforce:Applied-Learning--Labs---Delivery_JR367963-1",
-   "company": "Salesforce",
-   "ats": "workday",
-   "title": "Applied Learning, Labs & Delivery",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-Learning--Labs---Delivery_JR367963-1",
-   "location": "California - San Francisco; Illinois - Chicago; New York - New York; Georgia - Atlanta; Washington - Seattle; Indiana - Indianapolis; Office - Flexible; United States of America",
-   "posted": "2026-11-30",
-   "salary_min": 157640,
-   "salary_max": 231980,
-   "salary": "$158k–232k",
+   "key": "ashby:sitecore:48dd49c7-62d7-4cc4-8935-4c7bd54a00e7",
+   "company": "sitecore",
+   "ats": "ashby",
+   "title": "Technical Consultant, Customer Adoption",
+   "url": "https://jobs.ashbyhq.com/sitecore/48dd49c7-62d7-4cc4-8935-4c7bd54a00e7",
+   "location": "Remote (USA); Remote; United States",
+   "posted": "2026-12-01",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
    "years": null,
-   "where": "nyc",
-   "first_seen": "2026-12-01",
+   "where": "remote-us",
+   "first_seen": "2026-12-02",
+   "fresh": true
+  },
+  {
+   "key": "ashby:Linear:fd11f7df-e689-466b-ba02-4634075b3db8",
+   "company": "Linear",
+   "ats": "ashby",
+   "title": "Sales Enablement",
+   "url": "https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8",
+   "location": "North America; Remote; United States",
+   "posted": "2026-12-01",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
+   "years": 4,
+   "where": "remote-us",
+   "first_seen": "2026-12-02",
+   "fresh": true
+  },
+  {
+   "key": "greenhouse:Komodo Health:8967589002",
+   "company": "Komodo Health",
+   "ats": "greenhouse",
+   "title": "Senior Customer Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/komodohealth/jobs/8967589002",
+   "location": "United States; Remote (United States)",
+   "posted": "2026-12-01",
+   "salary_min": 110000,
+   "salary_max": 160000,
+   "salary": "$110k–160k",
+   "years": null,
+   "where": "remote-us",
+   "first_seen": "2026-12-02",
    "fresh": true
   },
   {
@@ -37,19 +69,19 @@
    "fresh": true
   },
   {
-   "key": "workday:Salesforce:Event-Marketing-Enablement-Manager_JR368838",
-   "company": "Salesforce",
-   "ats": "workday",
-   "title": "Event Marketing Enablement Manager",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Event-Marketing-Enablement-Manager_JR368838",
-   "location": "California - San Francisco; New York - New York; Office - Flexible; United States of America",
-   "posted": "2026-11-24",
-   "salary_min": 117400,
-   "salary_max": 193700,
-   "salary": "$117k–194k",
-   "years": 7,
+   "key": "greenhouse:Anthropic:5443897008",
+   "company": "Anthropic",
+   "ats": "greenhouse",
+   "title": "New Hire Onboarding Operations Coordinator",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443897008",
+   "location": "San Francisco, CA | New York City, NY; San Francisco, CA",
+   "posted": "2026-11-30",
+   "salary_min": 140000,
+   "salary_max": 175000,
+   "salary": "$140k–175k",
+   "years": null,
    "where": "nyc",
-   "first_seen": "2026-11-24",
+   "first_seen": "2026-12-02",
    "fresh": true
   },
   {
@@ -66,7 +98,7 @@
    "years": 5,
    "where": "nyc",
    "first_seen": "2026-11-24",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "smartrecruiters:Equinox:744000163531269",
@@ -82,7 +114,7 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-11-24",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Clay:66c5d4ae-32cc-43a1-bc72-8e203dd7a2d2",
@@ -98,7 +130,7 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-11-25",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Abridge:2e2478eb-7648-4af8-b2a6-1b2b81d4946a",
@@ -114,22 +146,6 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-11-24",
-   "fresh": true
-  },
-  {
-   "key": "workday:Mizuho Americas:AI-Adoption-Lead_R7570-3",
-   "company": "Mizuho Americas",
-   "ats": "workday",
-   "title": "AI Adoption Lead",
-   "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/NYC-1285/AI-Adoption-Lead_R7570-3",
-   "location": "NYC (1285); United States of America",
-   "posted": "2026-11-23",
-   "salary_min": 112000,
-   "salary_max": 220000,
-   "salary": "$112k–220k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "2026-11-23",
    "fresh": false
   },
   {
@@ -181,22 +197,6 @@
    "fresh": false
   },
   {
-   "key": "workday:Guardian Life:Service-Enablement-AI-Agent-Owner--Hybrid-_R000110628-1",
-   "company": "Guardian Life",
-   "ats": "workday",
-   "title": "Service Enablement AI Agent Owner (Hybrid)",
-   "url": "https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers/job/Bethlehem/Service-Enablement-AI-Agent-Owner--Hybrid-_R000110628-1",
-   "location": "Bethlehem; New York; Boston; Pittsfield; Hybrid - In office 3 days per week; United States of America",
-   "posted": "2026-11-20",
-   "salary_min": 101130,
-   "salary_max": 166140,
-   "salary": "$101k–166k",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "2026-11-21",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Databricks:8948986002",
    "company": "Databricks",
    "ats": "greenhouse",
@@ -213,54 +213,6 @@
    "fresh": false
   },
   {
-   "key": "workday:Fox Corporation:Good-Day-New-York-Trainee--6-Month-Training-Program_R50034317",
-   "company": "Fox Corporation",
-   "ats": "workday",
-   "title": "Good Day New York Trainee, 6-Month Training Program",
-   "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Good-Day-New-York-Trainee--6-Month-Training-Program_R50034317",
-   "location": "New York, New York, USA; Onsite; United States of America",
-   "posted": "2026-11-19",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "2026-11-19",
-   "fresh": false
-  },
-  {
-   "key": "workday:Fox Corporation:Good-Day-New-York-Trainee--6-Month-Training-Program_R50034316",
-   "company": "Fox Corporation",
-   "ats": "workday",
-   "title": "Good Day New York Trainee, 6-Month Training Program",
-   "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Good-Day-New-York-Trainee--6-Month-Training-Program_R50034316",
-   "location": "New York, New York, USA; Onsite; United States of America",
-   "posted": "2026-11-19",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "2026-11-19",
-   "fresh": false
-  },
-  {
-   "key": "workday:Morgan Stanley:Onboarding-Project-Manager--AVP_PT-JR046885",
-   "company": "Morgan Stanley",
-   "ats": "workday",
-   "title": "Onboarding Project Manager, AVP",
-   "url": "https://ms.wd5.myworkdayjobs.com/External/job/Sandy-Utah-United-States-of-America/Onboarding-Project-Manager--AVP_PT-JR046885",
-   "location": "Sandy, Utah, United States of America; Purchase, New York, United States of America; Alpharetta, Georgia, United States of America; United States of America",
-   "posted": "2026-11-18",
-   "salary_min": 80000,
-   "salary_max": 130000,
-   "salary": "$80k–130k",
-   "years": 2,
-   "where": "nyc",
-   "first_seen": "2026-11-18",
-   "fresh": false
-  },
-  {
    "key": "lever:Hinge:7a1f5de4-a506-4c6d-ac13-baed6ab0fae0",
    "company": "Hinge",
    "ats": "lever",
@@ -274,22 +226,6 @@
    "years": 5,
    "where": "nyc",
    "first_seen": "2026-11-19",
-   "fresh": false
-  },
-  {
-   "key": "workday:Fox Corporation:Programming---Executive-Assistant--FOX-Nation---Talent-Development_R50034106",
-   "company": "Fox Corporation",
-   "ats": "workday",
-   "title": "Programming & Executive Assistant, FOX Nation & Talent Development",
-   "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Programming---Executive-Assistant--FOX-Nation---Talent-Development_R50034106",
-   "location": "New York, New York, USA; Onsite; United States of America",
-   "posted": "2026-11-18",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "",
    "fresh": false
   },
   {
@@ -437,38 +373,6 @@
    "fresh": false
   },
   {
-   "key": "workday:Wiley:Senior-Manager--AI-Training---Enablement_R2601581",
-   "company": "Wiley",
-   "ats": "workday",
-   "title": "Senior Manager, AI Training & Enablement",
-   "url": "https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Hoboken-HQ-NJ-USA/Senior-Manager--AI-Training---Enablement_R2601581",
-   "location": "Hoboken (HQ), NJ, USA; Remote, Weinheim, DEU; Remote, VA, USA; Weinheim, DEU; London, GBR; Cary, NC, USA; Remote, NC, USA; Remote, NJ, USA; Remote, NY, USA; Oxford, GBR; Remote, MA, USA; Hybrid; United States of America",
-   "posted": "2026-11-12",
-   "salary_min": 89100,
-   "salary_max": 127700,
-   "salary": "$89k–128k",
-   "years": 5,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "workday:S&P Global:Learning-Partner_332553-1",
-   "company": "S&P Global",
-   "ats": "workday",
-   "title": "Learning Partner",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Learning-Partner_332553-1",
-   "location": "New York, NY; United States of America",
-   "posted": "2026-11-12",
-   "salary_min": 104435,
-   "salary_max": 142000,
-   "salary": "$104k–142k",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:Ramp:55bd9ab4-8edc-4493-b577-4277ad2f9ae6",
    "company": "Ramp",
    "ats": "ashby",
@@ -565,22 +469,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373990",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373990",
-   "location": "Chicago; New York City",
-   "posted": "2026-11-10",
-   "salary_min": 96000,
-   "salary_max": 150000,
-   "salary": "$96k–150k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Braze:8337945",
    "company": "Braze",
    "ats": "greenhouse",
@@ -591,6 +479,22 @@
    "salary_min": 101000,
    "salary_max": 160000,
    "salary": "$101k–160k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Braze:8373990",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373990",
+   "location": "Chicago; New York City",
+   "posted": "2026-11-10",
+   "salary_min": 96000,
+   "salary_max": 150000,
+   "salary": "$96k–150k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -608,22 +512,6 @@
    "salary_max": 160000,
    "salary": "$101k–160k",
    "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "workday:Fox Corporation:News-Trainee--6-Month-Training-Program_R50034263",
-   "company": "Fox Corporation",
-   "ats": "workday",
-   "title": "News Trainee, 6-Month Training Program",
-   "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/News-Trainee--6-Month-Training-Program_R50034263",
-   "location": "New York, New York, USA; United States of America",
-   "posted": "2026-11-09",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": null,
    "where": "nyc",
    "first_seen": "",
    "fresh": false
@@ -705,22 +593,6 @@
    "salary": "$91k–132k",
    "years": 4,
    "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "workday:Clio:Enablement---Engagement-Manager--Academic-Partnerships_REQ-5570",
-   "company": "Clio",
-   "ats": "workday",
-   "title": "Enablement & Engagement Manager, Academic Partnerships",
-   "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Remote---USA/Enablement---Engagement-Manager--Academic-Partnerships_REQ-5570",
-   "location": "Remote - USA; United States of America",
-   "posted": "2026-11-06",
-   "salary_min": 136000,
-   "salary_max": 204000,
-   "salary": "$136k–204k",
-   "years": 3,
-   "where": "remote-us",
    "first_seen": "",
    "fresh": false
   },
@@ -981,38 +853,6 @@
    "fresh": false
   },
   {
-   "key": "workday:Chanel:Senior-Manager--People-Analytics--Insights---AI-Enablement_JOBREQ00117102",
-   "company": "Chanel",
-   "ats": "workday",
-   "title": "Senior Manager, People Analytics, Insights & AI Enablement",
-   "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/New-York/Senior-Manager--People-Analytics--Insights---AI-Enablement_JOBREQ00117102",
-   "location": "New York; United States of America",
-   "posted": "2026-10-30",
-   "salary_min": 160000,
-   "salary_max": 190000,
-   "salary": "$160k–190k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "ashby:Vanta:b64b6e72-7c71-446f-b6ce-662330b910e8",
-   "company": "Vanta",
-   "ats": "ashby",
-   "title": "GTM Program Manager, Revenue Onboarding",
-   "url": "https://jobs.ashbyhq.com/vanta/b64b6e72-7c71-446f-b6ce-662330b910e8",
-   "location": "San Francisco, CA; Remote; USA",
-   "posted": "2026-10-29",
-   "salary_min": 130000,
-   "salary_max": 188000,
-   "salary": "$130k–188k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:Perplexity:91814621-dd0e-46d1-8aba-24957c5a4296",
    "company": "Perplexity",
    "ats": "ashby",
@@ -1089,22 +929,6 @@
    "salary": "$128k–188k",
    "years": 7,
    "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "workday:Accenture:Onboarding---Customer-Due-Diligence-Team-Leader-with-German_14842769",
-   "company": "Accenture",
-   "ats": "workday",
-   "title": "Onboarding & Customer Due Diligence Team Leader with German",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bucharest/Onboarding---Customer-Due-Diligence-Team-Leader-with-German_14842769",
-   "location": "Bucharest; Brasov; Timisoara; Remote; Romania",
-   "posted": "2026-10-27",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 3,
-   "where": "remote?",
    "first_seen": "",
    "fresh": false
   },
@@ -1253,22 +1077,6 @@
    "fresh": false
   },
   {
-   "key": "workday:Cerity Partners:Business-Integration---Change-Management-Associate_R685",
-   "company": "Cerity Partners",
-   "ats": "workday",
-   "title": "Business Integration & Change Management Associate",
-   "url": "https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/New-York-City-NY/Business-Integration---Change-Management-Associate_R685",
-   "location": "New York City, NY; Hybrid; United States of America",
-   "posted": "2026-10-16",
-   "salary_min": 90000,
-   "salary_max": 120000,
-   "salary": "$90k–120k",
-   "years": 1,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:OpenAI:8f8e9acf-37e7-4085-9ab4-f794c186331a",
    "company": "OpenAI",
    "ats": "ashby",
@@ -1381,22 +1189,6 @@
    "fresh": false
   },
   {
-   "key": "workday:Cerity Partners:Wealth-Management-Advisor-Onboarding-Transition-Specialist_R904",
-   "company": "Cerity Partners",
-   "ats": "workday",
-   "title": "Wealth Management Advisor Onboarding Transition Specialist",
-   "url": "https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/Chicago-IL/Wealth-Management-Advisor-Onboarding-Transition-Specialist_R904",
-   "location": "Chicago, IL; New York City, NY; Hybrid; United States of America",
-   "posted": "2026-10-06",
-   "salary_min": 100000,
-   "salary_max": 120000,
-   "salary": "$100k–120k",
-   "years": 3,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:Rogo:7165c40e-ef99-4df8-ab9f-63f98b447975",
    "company": "Rogo",
    "ats": "ashby",
@@ -1429,22 +1221,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Duolingo:8858331002",
-   "company": "Duolingo",
-   "ats": "greenhouse",
-   "title": "Proctor Quality and Learning Manager, Scaling Operations",
-   "url": "https://careers.duolingo.com/jobs/8858331002?gh_jid=8858331002",
-   "location": "New York, NY; Pittsburgh, PA; New York, NY; Pittsburgh, PA",
-   "posted": "2026-09-30",
-   "salary_min": 142800,
-   "salary_max": 193200,
-   "salary": "$143k–193k",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Duolingo:8858333002",
    "company": "Duolingo",
    "ats": "greenhouse",
@@ -1461,17 +1237,17 @@
    "fresh": false
   },
   {
-   "key": "workday:Accenture:Life-Sciences-Manager----Commercial-Transformation---Enablement_R00347584",
-   "company": "Accenture",
-   "ats": "workday",
-   "title": "Life Sciences Manager -- Commercial Transformation & Enablement",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Life-Sciences-Manager----Commercial-Transformation---Enablement_R00347584",
-   "location": "New York, One Manhattan West, Corp; Milwaukee, 790 N Milwaukee St, Corp; Dallas, 5205 N OConnor Las Colinas, Corp; Columbus, 400 W. Nationwide Blvd, Corp; Kirkland, 416 6th Street South, Corp; Cincinnati, 4th Street, Corp; Cleveland, 1400 W 10th Street, Corp; Oklahoma City, 525 NW 11th St, Corp; Austin, 323 Congress Avenue, Corp; Albany, 69 State St, Corp; Chicago, Accenture Tower, Corp; St. Pete, 140 Fountain Pkwy, Tampa Corp; Hartford, 280 Trumbull, Corp; Pittsburgh, 1001 Liberty Ave, Corp; St. Louis, 4220 Duncan Avenue, Corp; Miami, 777 Brickell Ave, Corp; Sacramento, 1610 R Street, Corp; Raleigh, 555 Fayetteville, Corp; Minneapolis, 333 S 7th, Corp; Mountain View, 650 Castro, Corp; Scottsdale, 15279 N Scottsdale Rd, Corp; San Francisco, 415 Mission Street, Corp; Morristown, 1 Speedwell Ave, Corp; Denver, 999 18th St, Corp; Boston, 888 Boylston, Corp; Philadelphia, 2001 Market St, Corp; Des Moines, 909 Locust, Corp; Overland Park, 7300 W 110th Street, Corp; Los Angeles, 6181 W Centinela Ave, Corp; Charlotte, 1120 S Tryon St., Corp; Walnut Creek, 1255 Treat Blvd, Corp; Carmel, 11939 N Meridian St., Corp; Seattle, 1191 2nd Avenue, Corp; Houston, 1301 Fannin, Corp; Arlington, 1201 Wilson, Corp; Atlanta, 75 Fifth, Corp; Redmond, 8383 158th Avenue NE, Corp; Bentonville, 805 S Walton Blvd., Corp; Beaverton, 15220 NW Greenbrier, Corp; Nashville, 4101 Charlotte Ave., Corp; Detroit, 1240 Woodward, Corp; San Diego, 12680 High Bluff Dr, Corp; United States of America",
-   "posted": "2026-09-29",
-   "salary_min": 80400,
-   "salary_max": 293800,
-   "salary": "$80k–294k",
-   "years": 6,
+   "key": "greenhouse:Duolingo:8858331002",
+   "company": "Duolingo",
+   "ats": "greenhouse",
+   "title": "Proctor Quality and Learning Manager, Scaling Operations",
+   "url": "https://careers.duolingo.com/jobs/8858331002?gh_jid=8858331002",
+   "location": "New York, NY; Pittsburgh, PA; New York, NY; Pittsburgh, PA",
+   "posted": "2026-09-30",
+   "salary_min": 142800,
+   "salary_max": 193200,
+   "salary": "$143k–193k",
+   "years": null,
    "where": "nyc",
    "first_seen": "",
    "fresh": false
@@ -1519,22 +1295,6 @@
    "salary_min": null,
    "salary_max": null,
    "salary": "Not listed",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "workday:Tapestry (Coach):Sr-Manager--Martech-Enablement_JR16236",
-   "company": "Tapestry (Coach)",
-   "ats": "workday",
-   "title": "Sr. Manager, Martech Enablement",
-   "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Sr-Manager--Martech-Enablement_JR16236",
-   "location": "New York, New York, USA (Corporate Headquarters); United States of America",
-   "posted": "2026-09-22",
-   "salary_min": 130000,
-   "salary_max": 160000,
-   "salary": "$130k–160k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -1615,22 +1375,6 @@
    "salary_min": 121000,
    "salary_max": 151000,
    "salary": "$121k–151k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "workday:AIG:AI-Sandbox-Product-Owner--GenAI_JR2601795-1",
-   "company": "AIG",
-   "ats": "workday",
-   "title": "AI Workforce Productivity Tool  Enablement Leader",
-   "url": "https://aig.wd1.myworkdayjobs.com/aig/job/GA-Atlanta/AI-Sandbox-Product-Owner--GenAI_JR2601795-1",
-   "location": "GA-Atlanta; NY-New York; NJ-Jersey City; United States of America",
-   "posted": "2026-08-25",
-   "salary_min": 175000,
-   "salary_max": 215000,
-   "salary": "$175k–215k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -1760,22 +1504,6 @@
    "salary_max": 151850,
    "salary": "$124k–152k",
    "years": 4,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "workday:Dow Jones:Sales-Enablement-Marketing-Manager_Job_Req_53488",
-   "company": "Dow Jones",
-   "ats": "workday",
-   "title": "Sales Enablement Marketing Manager",
-   "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Sales-Enablement-Marketing-Manager_Job_Req_53488",
-   "location": "NYC - 1211 Ave of the Americas; United States of America",
-   "posted": "2026-06-09",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 7,
    "where": "nyc",
    "first_seen": "",
    "fresh": false
@@ -1991,109 +1719,64 @@
  ],
  "skipped": [
   {
-   "key": "workday:Capital One:Senior-Associate--Learning-Experience-Designer---Readiness-and-Associate-Experience--Velocity-Black--Hybrid-_R1006620-1",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Senior Associate, Learning Experience Designer | Readiness and Associate Experience, Velocity Black (Hybrid)",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Learning-Experience-Designer---Readiness-and-Associate-Experience--Velocity-Black--Hybrid-_R1006620-1",
-   "location": "New York, NY; McLean, VA; Richmond, VA; United States of America",
-   "posted": "2026-11-30",
-   "salary_min": 80800,
-   "salary_max": 110600,
-   "salary": "$81k–111k",
-   "years": 3,
-   "where": "nyc",
-   "reason": "Pay too low (tops out at $111k)"
+   "key": "ashby:amplify:003f2b08-8f30-4d2d-a49a-ab796143c4e8",
+   "company": "amplify",
+   "ats": "ashby",
+   "title": "Instructional Coach, Math (Montgomery, MD) (Fixed-Term)",
+   "url": "https://jobs.ashbyhq.com/amplify/003f2b08-8f30-4d2d-a49a-ab796143c4e8",
+   "location": "Remote - MD; Remote; United States",
+   "posted": "2026-12-01",
+   "salary_min": 85000,
+   "salary_max": 95000,
+   "salary": "$85k–95k",
+   "years": 5,
+   "where": "remote-us",
+   "reason": "Pay too low (tops out at $95k)"
   },
   {
-   "key": "workday:AllianceBernstein:Private-Wealth-Learning-and-Development-Associate_R0020388-1",
-   "company": "AllianceBernstein",
-   "ats": "workday",
-   "title": "Private Wealth Learning and Development Associate",
-   "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/New-York-New-York/Private-Wealth-Learning-and-Development-Associate_R0020388-1",
-   "location": "New York, New York; Denver, Colorado; Atlanta, Georgia; Philadelphia, Pennsylvania; Boston, MA; Tampa, Florida; Miami, Florida; Houston, Texas; Seattle, Washington; Dallas, Texas; Chicago, IL; Stamford, Connecticut; West Palm, Beach, Florida; Minneapolis, Minnesota; Washington DC; Nashville, Tennessee; Cleveland, Ohio; United States of America",
-   "posted": "2026-11-30",
-   "salary_min": 80000,
-   "salary_max": 103000,
-   "salary": "$80k–103k",
+   "key": "ashby:OpenAI:4341f6dd-925a-43da-8c19-5195ef8b990c",
+   "company": "OpenAI",
+   "ats": "ashby",
+   "title": "Head of Enablement Leads, AMER",
+   "url": "https://jobs.ashbyhq.com/openai/4341f6dd-925a-43da-8c19-5195ef8b990c",
+   "location": "San Francisco; Remote; United States",
+   "posted": "2026-12-01",
+   "salary_min": 320000,
+   "salary_max": 375000,
+   "salary": "$320k–375k",
    "years": null,
-   "where": "nyc",
-   "reason": "Pay too low (tops out at $103k)"
+   "where": "remote-us",
+   "reason": "Too senior (title says Head of)"
   },
   {
-   "key": "workday:Pfizer:Director--Data-Domain-Enablement---Delivery-Lead---AIA_4968301-2",
-   "company": "Pfizer",
-   "ats": "workday",
-   "title": "Director, Data Domain Enablement & Delivery Lead - AIA",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Director--Data-Domain-Enablement---Delivery-Lead---AIA_4968301-2",
-   "location": "United States - New York - New York City; Europe - Any Pfizer Site; North America - Any Pfizer Site; Latin America - Any Pfizer Site; United States of America",
-   "posted": "2026-11-25",
-   "salary_min": 162900,
-   "salary_max": 271500,
-   "salary": "$163k–272k",
-   "years": 8,
+   "key": "greenhouse:Duolingo:8967441002",
+   "company": "Duolingo",
+   "ats": "greenhouse",
+   "title": "Director of Learning Design, Language Learning",
+   "url": "https://careers.duolingo.com/jobs/8967441002?gh_jid=8967441002",
+   "location": "New York, NY; Pittsburgh, PA; New York, NY; Pittsburgh, PA",
+   "posted": "2026-12-01",
+   "salary_min": 196000,
+   "salary_max": 294000,
+   "salary": "$196k–294k",
+   "years": null,
    "where": "nyc",
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "workday:Nvidia:Technical-Program-Manager--OEM-Enablement_JR2028754",
-   "company": "Nvidia",
-   "ats": "workday",
-   "title": "Senior Technical Program Manager, OEM Enablement",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Manager--OEM-Enablement_JR2028754",
-   "location": "US, CA, Santa Clara; US, SC, Remote; United States of America",
-   "posted": "2026-11-25",
-   "salary_min": 210000,
-   "salary_max": 403000,
-   "salary": "$210k–403k",
-   "years": 12,
-   "where": "remote-us",
-   "reason": "Too senior (asks for 12+ years)"
-  },
-  {
-   "key": "workday:Nvidia:OEM-Field-Enablement-Manager--HPE-and-HPI_JR2027634",
-   "company": "Nvidia",
-   "ats": "workday",
-   "title": "OEM Field Enablement Manager, HPE and HPI",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/OEM-Field-Enablement-Manager--HPE-and-HPI_JR2027634",
-   "location": "US, CA, Santa Clara; US, TX, Remote; United States of America",
-   "posted": "2026-11-25",
-   "salary_min": 172500,
-   "salary_max": 338000,
-   "salary": "$172k–338k",
-   "years": 12,
-   "where": "remote-us",
-   "reason": "Too senior (asks for 12+ years)"
-  },
-  {
-   "key": "workday:Mizuho Americas:AI-Adoption_R7559-3",
-   "company": "Mizuho Americas",
-   "ats": "workday",
-   "title": "AI Adoption Lead",
-   "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/NYC-1285/AI-Adoption_R7559-3",
-   "location": "NYC (1285); United States of America",
-   "posted": "2026-11-25",
-   "salary_min": 150000,
-   "salary_max": 250000,
-   "salary": "$150k–250k",
-   "years": 12,
+   "key": "greenhouse:Rent the Runway:8430756",
+   "company": "Rent the Runway",
+   "ats": "greenhouse",
+   "title": "Manager, Organizational Development",
+   "url": "https://job-boards.greenhouse.io/renttherunway/jobs/8430756",
+   "location": "Brooklyn, NY (Rent the Runway HQ)",
+   "posted": "2026-11-30",
+   "salary_min": 85000,
+   "salary_max": 100000,
+   "salary": "$85k–100k",
+   "years": null,
    "where": "nyc",
-   "reason": "Too senior (asks for 12+ years)"
-  },
-  {
-   "key": "workday:Citi:Finance-Regulatory-Engagement---Reg-Engagement-and-Enablement--Assistant-Vice-President_261006463",
-   "company": "Citi",
-   "ats": "workday",
-   "title": "Finance Regulatory Engagement-  Reg Engagement and Enablement- Assistant Vice President",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Finance-Regulatory-Engagement---Reg-Engagement-and-Enablement--Assistant-Vice-President_261006463",
-   "location": "New York New York United States; Hybrid; United States of America",
-   "posted": "2026-11-25",
-   "salary_min": 98960,
-   "salary_max": 148440,
-   "salary": "$99k–148k",
-   "years": 2,
-   "where": "nyc",
-   "reason": "Too senior (title says Vice President)"
+   "reason": "Pay too low (tops out at $100k)"
   },
   {
    "key": "greenhouse:Verkada:5299023007",
@@ -2111,21 +1794,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "workday:Accenture:AI-Leadership-and-Executive-Training-Product-Lead_R00372535",
-   "company": "Accenture",
-   "ats": "workday",
-   "title": "AI Leadership and Executive Training Product Lead",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/AI-Leadership-and-Executive-Training-Product-Lead_R00372535",
-   "location": "New York, One Manhattan West, Corp; Milwaukee, 790 N Milwaukee St, Corp; Dallas, 5205 N OConnor Las Colinas, Corp; Columbus, 400 W. Nationwide Blvd, Corp; Kirkland, 416 6th Street South, Corp; Cincinnati, 4th Street, Corp; Cleveland, 1400 W 10th Street, Corp; Oklahoma City, 525 NW 11th St, Corp; Austin, 323 Congress Avenue, Corp; Albany, 69 State St, Corp; Chicago, Accenture Tower, Corp; St. Pete, 140 Fountain Pkwy, Tampa Corp; Hartford, 280 Trumbull, Corp; Pittsburgh, 1001 Liberty Ave, Corp; St. Louis, 4220 Duncan Avenue, Corp; Miami, 777 Brickell Ave, Corp; Sacramento, 1610 R Street, Corp; Raleigh, 555 Fayetteville, Corp; Minneapolis, 333 S 7th, Corp; Mountain View, 650 Castro, Corp; Scottsdale, 15279 N Scottsdale Rd, Corp; San Francisco, 415 Mission Street, Corp; Morristown, 1 Speedwell Ave, Corp; Denver, 999 18th St, Corp; Boston, 888 Boylston, Corp; Philadelphia, 2001 Market St, Corp; Des Moines, 909 Locust, Corp; Overland Park, 7300 W 110th Street, Corp; Los Angeles, 6181 W Centinela Ave, Corp; Charlotte, 1120 S Tryon St., Corp; Walnut Creek, 1255 Treat Blvd, Corp; Carmel, 11939 N Meridian St., Corp; Seattle, 1191 2nd Avenue, Corp; Houston, 1301 Fannin, Corp; Arlington, 1201 Wilson, Corp; Atlanta, 75 Fifth, Corp; Orlando, 9400 Southpark, Corp; Redmond, 8383 158th Avenue NE, Corp; Bentonville, 805 S Walton Blvd., Corp; Beaverton, 15220 NW Greenbrier, Corp; Nashville, 4101 Charlotte Ave., Corp; Detroit, 1240 Woodward, Corp; San Diego, 12680 High Bluff Dr, Corp; Hybrid; United States of America",
-   "posted": "2026-11-24",
-   "salary_min": 138800,
-   "salary_max": 413600,
-   "salary": "$139k–414k",
-   "years": 10,
-   "where": "nyc",
-   "reason": "Too senior (asks for 10+ years)"
-  },
-  {
    "key": "greenhouse:Together AI:5300575007",
    "company": "Together AI",
    "ats": "greenhouse",
@@ -2141,111 +1809,6 @@
    "reason": "Too senior (title says Head of)"
   },
   {
-   "key": "workday:Pfizer:AI---Learning-Experience-Director--Marketing-Academy_4968382",
-   "company": "Pfizer",
-   "ats": "workday",
-   "title": "AI & Learning Experience Director, Marketing Academy",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/AI---Learning-Experience-Director--Marketing-Academy_4968382",
-   "location": "United States - New York - New York City; United States - Any Pfizer Site; Global Any Pfizer Site; United States of America",
-   "posted": "2026-11-23",
-   "salary_min": 162900,
-   "salary_max": 271500,
-   "salary": "$163k–272k",
-   "years": null,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Dow Jones:Sr-Director--AI-Operations---Enablement_Job_Req_54044",
-   "company": "Dow Jones",
-   "ats": "workday",
-   "title": "Senior Director - AI Operations & Enablement",
-   "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Sr-Director--AI-Operations---Enablement_Job_Req_54044",
-   "location": "NYC - 1211 Ave of the Americas; United States of America",
-   "posted": "2026-11-23",
-   "salary_min": 205000,
-   "salary_max": 250000,
-   "salary": "$205k–250k",
-   "years": 15,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Cushman & Wakefield:Learning---Development-Specialist_R342022",
-   "company": "Cushman & Wakefield",
-   "ats": "workday",
-   "title": "Learning & Development Specialist",
-   "url": "https://cw.wd1.myworkdayjobs.com/External/job/Saint-Louis-Missouri-USA/Learning---Development-Specialist_R342022",
-   "location": "Saint Louis, Missouri, USA; Columbia, South Carolina, USA; Nashville, Tennessee, USA; Austin, Texas, USA; Denver, Colorado, USA; Tampa, Florida, USA; Atlanta, Georgia, USA; Meridian, Idaho, USA; Indianapolis, Indiana, USA; Topeka, Kansas, USA; Flexible Location, USA; Chicago, Illinois, USA; East Lansing, Michigan, USA; Minneapolis, Minnesota, USA; Raleigh, North Carolina, USA; Cincinnati, Ohio, USA; Fully Remote; United States of America",
-   "posted": "2026-11-23",
-   "salary_min": 69360,
-   "salary_max": 81600,
-   "salary": "$69k–82k",
-   "years": 2,
-   "where": "remote-us",
-   "reason": "Pay too low (tops out at $82k)"
-  },
-  {
-   "key": "workday:Cushman & Wakefield:Learning---Development-Lead_R342067",
-   "company": "Cushman & Wakefield",
-   "ats": "workday",
-   "title": "Learning & Development Lead",
-   "url": "https://cw.wd1.myworkdayjobs.com/External/job/Saint-Louis-Missouri-USA/Learning---Development-Lead_R342067",
-   "location": "Saint Louis, Missouri, USA; Columbia, South Carolina, USA; Nashville, Tennessee, USA; Austin, Texas, USA; Denver, Colorado, USA; Tampa, Florida, USA; Atlanta, Georgia, USA; Meridian, Idaho, USA; Indianapolis, Indiana, USA; Topeka, Kansas, USA; Flexible Location, USA; Chicago, Illinois, USA; East Lansing, Michigan, USA; Minneapolis, Minnesota, USA; Raleigh, North Carolina, USA; Cincinnati, Ohio, USA; Fully Remote; United States of America",
-   "posted": "2026-11-23",
-   "salary_min": 85000,
-   "salary_max": 100000,
-   "salary": "$85k–100k",
-   "years": 5,
-   "where": "remote-us",
-   "reason": "Pay too low (tops out at $100k)"
-  },
-  {
-   "key": "workday:Chanel:Group-Director--Fragrance-Education_JOBREQ00118896-2",
-   "company": "Chanel",
-   "ats": "workday",
-   "title": "Group Director, Fragrance Education",
-   "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/New-York/Group-Director--Fragrance-Education_JOBREQ00118896-2",
-   "location": "New York; United States of America",
-   "posted": "2026-11-23",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 5,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Capital One:Director--Product-Management---Associate-Experience--Workforce-Enablement_R1006435-1",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Director, Product Management - Associate Experience: Workforce Enablement",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Product-Management---Associate-Experience--Workforce-Enablement_R1006435-1",
-   "location": "McLean, VA; Richmond, VA; Chicago, IL; New York, NY; United States of America",
-   "posted": "2026-11-23",
-   "salary_min": 209500,
-   "salary_max": 286900,
-   "salary": "$210k–287k",
-   "years": 5,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:TIAA:Director--Field-Enablement_R260900401-2",
-   "company": "TIAA",
-   "ats": "workday",
-   "title": "Director, Field Enablement",
-   "url": "https://tiaa.wd1.myworkdayjobs.com/Search/job/Dallas-TX-USA/Director--Field-Enablement_R260900401-2",
-   "location": "Dallas, TX, USA; Charlotte, NC, USA; Chicago, IL - 333 West Wacker Drive; New York, NY - 730 Third Avenue; Hybrid Flex; United States of America",
-   "posted": "2026-11-19",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": null,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
    "key": "ashby:OpenAI:13e09206-133e-464a-a8d4-d306c203be03",
    "company": "OpenAI",
    "ats": "ashby",
@@ -2259,21 +1822,6 @@
    "years": 10,
    "where": "remote-us",
    "reason": "Too senior (asks for 10+ years)"
-  },
-  {
-   "key": "workday:Morgan Stanley:VP--Department-Manager--Client-Onboarding_PT-JR046231-2",
-   "company": "Morgan Stanley",
-   "ats": "workday",
-   "title": "VP, Department Manager- Client Onboarding",
-   "url": "https://ms.wd5.myworkdayjobs.com/External/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2",
-   "location": "1 New York Plaza; United States of America",
-   "posted": "2026-11-18",
-   "salary_min": 152000,
-   "salary_max": 233000,
-   "salary": "$152k–233k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (title says VP)"
   },
   {
    "key": "ashby:Harvey:e1a075aa-509b-4b6f-b19f-269f38df5fc1",
@@ -2321,51 +1869,6 @@
    "reason": "Pay too low (tops out at $100k)"
   },
   {
-   "key": "workday:Interpublic Group (IPG):Manager--AI-Enablement_R17561",
-   "company": "Interpublic Group (IPG)",
-   "ats": "workday",
-   "title": "Manager, AI Enablement",
-   "url": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Manager--AI-Enablement_R17561",
-   "location": "New York, New York, United States of America; Hybrid; United States of America",
-   "posted": "2026-11-16",
-   "salary_min": 50000,
-   "salary_max": 95000,
-   "salary": "$50k–95k",
-   "years": null,
-   "where": "nyc",
-   "reason": "Pay too low (tops out at $95k)"
-  },
-  {
-   "key": "workday:Cushman & Wakefield:Senior-Instructional-Designer_R340489",
-   "company": "Cushman & Wakefield",
-   "ats": "workday",
-   "title": "Senior Instructional Designer",
-   "url": "https://cw.wd1.myworkdayjobs.com/External/job/Remote-CW-Site---USA---Flexible-United-States/Senior-Instructional-Designer_R340489",
-   "location": "Remote CW Site - USA - Flexible United States; Fully Remote; United States of America",
-   "posted": "2026-11-16",
-   "salary_min": 63750,
-   "salary_max": 75000,
-   "salary": "$64k–75k",
-   "years": null,
-   "where": "remote-us",
-   "reason": "Pay too low (tops out at $75k)"
-  },
-  {
-   "key": "workday:Accenture:Enterprise-Change-and-Training-Design-Senior-Manager--Life-Sciences_R00354744",
-   "company": "Accenture",
-   "ats": "workday",
-   "title": "Enterprise Change and Training Design Senior Manager, Life Sciences",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Enterprise-Change-and-Training-Design-Senior-Manager--Life-Sciences_R00354744",
-   "location": "New York, One Manhattan West, Corp; Milwaukee, 790 N Milwaukee St, Corp; Dallas, 5205 N OConnor Las Colinas, Corp; Columbus, 400 W. Nationwide Blvd, Corp; Cincinnati, 4th Street, Corp; Cleveland, 1400 W 10th Street, Corp; Austin, 323 Congress Avenue, Corp; Chicago, Accenture Tower, Corp; St. Pete, 140 Fountain Pkwy, Tampa Corp; Pittsburgh, 1001 Liberty Ave, Corp; Hartford, 280 Trumbull, Corp; St. Louis, 4220 Duncan Avenue, Corp; Sacramento, 1610 R Street, Corp; Raleigh, 555 Fayetteville, Corp; Minneapolis, 333 S 7th, Corp; Mountain View, 650 Castro, Corp; Scottsdale, 15279 N Scottsdale Rd, Corp; Morristown, 1 Speedwell Ave, Corp; San Francisco, 415 Mission Street, Corp; Boston, 888 Boylston, Corp; Denver, 999 18th St, Corp; Philadelphia, 2001 Market St, Corp; Overland Park, 7300 W 110th Street, Corp; Los Angeles, 6181 W Centinela Ave, Corp; Walnut Creek, 1255 Treat Blvd, Corp; Charlotte, 1120 S Tryon St., Corp; Carmel, 11939 N Meridian St., Corp; Seattle, 1191 2nd Avenue, Corp; Houston, 1301 Fannin, Corp; Arlington, 1201 Wilson, Corp; Atlanta, 75 Fifth, Corp; Beaverton, 15220 NW Greenbrier, Corp; Detroit, 1240 Woodward, Corp; San Diego, 12680 High Bluff Dr, Corp; United States of America",
-   "posted": "2026-11-13",
-   "salary_min": 112900,
-   "salary_max": 338300,
-   "salary": "$113k–338k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Twilio:8373065",
    "company": "Twilio",
    "ats": "greenhouse",
@@ -2379,51 +1882,6 @@
    "years": 8,
    "where": "remote-us",
    "reason": "Too senior (title says Principal)"
-  },
-  {
-   "key": "workday:Citi:AI-Adoption---Commercialization-Senior-Lead---Senior-Vice-President_26995884",
-   "company": "Citi",
-   "ats": "workday",
-   "title": "AI Adoption & Commercialization Senior Lead - Senior Vice President",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/AI-Adoption---Commercialization-Senior-Lead---Senior-Vice-President_26995884",
-   "location": "New York New York United States; Hybrid; United States of America",
-   "posted": "2026-11-10",
-   "salary_min": 176720,
-   "salary_max": 265080,
-   "salary": "$177k–265k",
-   "years": 10,
-   "where": "nyc",
-   "reason": "Too senior (title says Vice President)"
-  },
-  {
-   "key": "workday:Chanel:Head-of-Education--Fragrance---Beauty_JOBREQ00118742",
-   "company": "Chanel",
-   "ats": "workday",
-   "title": "Head of Education, Fragrance & Beauty",
-   "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/New-York/Head-of-Education--Fragrance---Beauty_JOBREQ00118742",
-   "location": "New York; United States of America",
-   "posted": "2026-11-10",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 15,
-   "where": "nyc",
-   "reason": "Too senior (title says Head of)"
-  },
-  {
-   "key": "workday:Broadridge:Director--Change-Management----Procurement--Hybrid--South-Windsor--CT-_JR1082286",
-   "company": "Broadridge",
-   "ats": "workday",
-   "title": "Director, Change Management  - Procurement (Hybrid- South Windsor, CT)",
-   "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/South-Windsor-CT/Director--Change-Management----Procurement--Hybrid--South-Windsor--CT-_JR1082286",
-   "location": "South Windsor, CT; New York, NY; Newark, NJ; United States of America",
-   "posted": "2026-11-10",
-   "salary_min": 140000,
-   "salary_max": 175000,
-   "salary": "$140k–175k",
-   "years": 7,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
   },
   {
    "key": "greenhouse:Verkada:5287286007",
@@ -2486,36 +1944,6 @@
    "reason": "Too senior (asks for 8+ years)"
   },
   {
-   "key": "workday:Chanel:Sr-Group-Director--Retail-Enablement---Client-Development_JOBREQ00118763",
-   "company": "Chanel",
-   "ats": "workday",
-   "title": "Sr. Group Director, Retail Enablement & Client Development",
-   "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/New-York/Sr-Group-Director--Retail-Enablement---Client-Development_JOBREQ00118763",
-   "location": "New York; United States of America",
-   "posted": "2026-11-06",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 15,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Capital One:Director--Product-Development--AI-Enablement_R1005361-1",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Director, Product Development, AI Enablement",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Product-Development--AI-Enablement_R1005361-1",
-   "location": "McLean, VA; San Francisco, CA; New York, NY; United States of America",
-   "posted": "2026-11-06",
-   "salary_min": 230400,
-   "salary_max": 286900,
-   "salary": "$230k–287k",
-   "years": 5,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
    "key": "greenhouse:Robinhood:8356970",
    "company": "Robinhood",
    "ats": "greenhouse",
@@ -2523,27 +1951,12 @@
    "url": "https://boards.greenhouse.io/robinhood/jobs/8356970?t=gh_src=&gh_jid=8356970",
    "location": "Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY; Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY",
    "posted": "2026-11-05",
-   "salary_min": 73000,
-   "salary_max": 110000,
-   "salary": "$73k–110k",
+   "salary_min": 58000,
+   "salary_max": 87000,
+   "salary": "$58k–87k",
    "years": null,
    "where": "nyc",
-   "reason": "Pay too low (tops out at $110k)"
-  },
-  {
-   "key": "workday:JLL:Director--MTS--Training---Organizational-Effectiveness_REQ545821",
-   "company": "JLL",
-   "ats": "workday",
-   "title": "Director, MTS, Training & Organizational Effectiveness",
-   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Nashville-TN/Director--MTS--Training---Organizational-Effectiveness_REQ545821",
-   "location": "Nashville, TN; Charlotte, NC; Chicago, IL; Dallas, TX; Columbus, OH; Remote; United States of America",
-   "posted": "2026-11-05",
-   "salary_min": 115000,
-   "salary_max": 130000,
-   "salary": "$115k–130k",
-   "years": 3,
-   "where": "remote-us",
-   "reason": "Too senior (title says Director)"
+   "reason": "Pay too low (tops out at $87k)"
   },
   {
    "key": "greenhouse:Anthropic:5461190008",
@@ -2559,21 +1972,6 @@
    "years": null,
    "where": "nyc",
    "reason": "Too senior (title says Head of)"
-  },
-  {
-   "key": "workday:Workday:Sr-Director-Product-Management---Leader-Enablement---Coaching_JR-0111071",
-   "company": "Workday",
-   "ats": "workday",
-   "title": "Sr. Director Product Management - Leader Enablement & Coaching",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Remote/Sr-Director-Product-Management---Leader-Enablement---Coaching_JR-0111071",
-   "location": "USA, CA, Remote; USA, GA, Atlanta; USA, CO, Boulder; USA, CA, Pleasanton; USA, CA, San Francisco; USA, NY, Remote; Remote",
-   "posted": "2026-11-04",
-   "salary_min": 220400,
-   "salary_max": 408000,
-   "salary": "$220k–408k",
-   "years": 15,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
   },
   {
    "key": "greenhouse:Duolingo:8929982002",
@@ -2606,36 +2004,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "workday:Morgan Stanley:AI-Strategy---Enablement-VP_PT-JR045843",
-   "company": "Morgan Stanley",
-   "ats": "workday",
-   "title": "AI Strategy & Enablement VP",
-   "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/AI-Strategy---Enablement-VP_PT-JR045843",
-   "location": "New York, New York, United States of America; United States of America",
-   "posted": "2026-10-30",
-   "salary_min": 150000,
-   "salary_max": 210000,
-   "salary": "$150k–210k",
-   "years": 7,
-   "where": "nyc",
-   "reason": "Too senior (title says VP)"
-  },
-  {
-   "key": "workday:Morgan Stanley:Client-Onboarding-Operations-Associate_PT-JR044440-1",
-   "company": "Morgan Stanley",
-   "ats": "workday",
-   "title": "Client Onboarding Operations Associate",
-   "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Client-Onboarding-Operations-Associate_PT-JR044440-1",
-   "location": "New York, New York, United States of America; United States of America",
-   "posted": "2026-10-28",
-   "salary_min": 65000,
-   "salary_max": 103000,
-   "salary": "$65k–103k",
-   "years": 3,
-   "where": "nyc",
-   "reason": "Pay too low (tops out at $103k)"
-  },
-  {
    "key": "ashby:airwallex:3b77ef83-5a92-45e2-b70f-b1c7be7685c5",
    "company": "airwallex",
    "ats": "ashby",
@@ -2649,51 +2017,6 @@
    "years": 10,
    "where": "nyc",
    "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Prudential Financial:PGIM-Real-Estate---Director--Data---Analytics--Global-Business-Enablement_R-125265",
-   "company": "Prudential Financial",
-   "ats": "workday",
-   "title": "PGIM Real Estate – Director, Data & Analytics, Global Business Enablement",
-   "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/PGIM-Real-Estate---Director--Data---Analytics--Global-Business-Enablement_R-125265",
-   "location": "Newark, NJ, USA; New York 2 Manhattan West; San Francisco, CA, USA; United States of America",
-   "posted": "2026-10-27",
-   "salary_min": 150000,
-   "salary_max": 175000,
-   "salary": "$150k–175k",
-   "years": null,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Dow Jones:Senior-Manager--Creative-Operations---Business-Enablement_Job_Req_55998-1",
-   "company": "Dow Jones",
-   "ats": "workday",
-   "title": "Senior Manager, Creative Operations & Business Enablement",
-   "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Senior-Manager--Creative-Operations---Business-Enablement_Job_Req_55998-1",
-   "location": "NYC - 1211 Ave of the Americas; United States of America",
-   "posted": "2026-10-27",
-   "salary_min": 145000,
-   "salary_max": 185000,
-   "salary": "$145k–185k",
-   "years": 10,
-   "where": "nyc",
-   "reason": "Too senior (asks for 10+ years)"
-  },
-  {
-   "key": "workday:The Met museum:Head-of-Education_JR-44252-1",
-   "company": "The Met museum",
-   "ats": "workday",
-   "title": "Head of Education",
-   "url": "https://metmuseum.wd5.myworkdayjobs.com/metmuseumcareers/job/The-Met-Fifth-Avenue-New-York-NY/Head-of-Education_JR-44252-1",
-   "location": "The Met Fifth Avenue, New York, NY; United States of America",
-   "posted": "2026-10-23",
-   "salary_min": 270000,
-   "salary_max": 310000,
-   "salary": "$270k–310k",
-   "years": 15,
-   "where": "nyc",
-   "reason": "Too senior (title says Head of)"
   },
   {
    "key": "greenhouse:Reddit:8263435",
@@ -2726,21 +2049,6 @@
    "reason": "Too senior (title says Head of)"
   },
   {
-   "key": "workday:Mizuho Americas:Client-Onboarding---Investment-Advisors-Funds-Group---AVP_R7467",
-   "company": "Mizuho Americas",
-   "ats": "workday",
-   "title": "Client Onboarding - Investment Advisors/Funds Group - Associate / AVP",
-   "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/NYC-1285/Client-Onboarding---Investment-Advisors-Funds-Group---AVP_R7467",
-   "location": "NYC (1285); United States of America",
-   "posted": "2026-10-22",
-   "salary_min": 77000,
-   "salary_max": 105000,
-   "salary": "$77k–105k",
-   "years": null,
-   "where": "nyc",
-   "reason": "Pay too low (tops out at $105k)"
-  },
-  {
    "key": "lever:Ro:ab504f2c-d125-4a99-a6ad-2e8e940494c6",
    "company": "Ro",
    "ats": "lever",
@@ -2769,51 +2077,6 @@
    "years": 5,
    "where": "nyc",
    "reason": "Pay too low (tops out at $95k)"
-  },
-  {
-   "key": "workday:Blackstone:Private-Wealth-Investment-Education--Vice-President---Corporate-Affairs_46018",
-   "company": "Blackstone",
-   "ats": "workday",
-   "title": "Private Wealth Investment Education, Vice President - Corporate Affairs",
-   "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Private-Wealth-Investment-Education--Vice-President---Corporate-Affairs_46018",
-   "location": "New York; United States of America",
-   "posted": "2026-10-16",
-   "salary_min": 150000,
-   "salary_max": 225000,
-   "salary": "$150k–225k",
-   "years": 5,
-   "where": "nyc",
-   "reason": "Too senior (title says Vice President)"
-  },
-  {
-   "key": "workday:Regeneron:Director--Medical-Affairs-Training_R51283",
-   "company": "Regeneron",
-   "ats": "workday",
-   "title": "Director, Medical Affairs Training",
-   "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Director--Medical-Affairs-Training_R51283",
-   "location": "Remote",
-   "posted": "2026-10-15",
-   "salary_min": 205000,
-   "salary_max": 341600,
-   "salary": "$205k–342k",
-   "years": null,
-   "where": "remote?",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:PwC:Sales-Director--D365-Alliance---Sales-Enablement_767696WD",
-   "company": "PwC",
-   "ats": "workday",
-   "title": "Sales Director, D365 Alliance & Sales Enablement",
-   "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Sales-Director--D365-Alliance---Sales-Enablement_767696WD",
-   "location": "IL-Chicago; NC-Raleigh; NC-Charlotte; OH-Cincinnati; OH-Cleveland; TX-Dallas; NY-Rochester; IL-Rosemont; CA-Sacramento; MA-Boston; MO-St. Louis; UT-Salt Lake City; TX-San Antonio; CA-San Diego; CA-San Francisco; WA-Seattle; NY-Albany; FL-Tampa; GA-Atlanta; OH-Toledo; OK-Tulsa; DC-Washington; CO-Denver; IA-Des Moines; MI-Detroit; NY-Buffalo; NJ-Florham Park; TX-Fort Worth; NC-Greensboro; CT-Hartford; TX-Houston; MI-Grand Rapids; IN-Indianapolis; CA-Irvine; FL-Jacksonville; MO-Kansas City; NV-Las Vegas; AR-Little Rock; CA-Los Angeles; KY-Louisville; AL-Birmingham; FL-Miami; WI-Milwaukee; MN-Minneapolis; TN-Nashville; LA-New Orleans; NY-New York; PA-Philadelphia; AZ-Phoenix; PA-Pittsburgh; OR-Portland; United States of America",
-   "posted": "2026-10-13",
-   "salary_min": 155000,
-   "salary_max": 410000,
-   "salary": "$155k–410k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
   },
   {
    "key": "ashby:OpenAI:8ad567c5-70ca-46bf-85ae-eb5bbc8a2a39",
@@ -2846,21 +2109,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "workday:PwC:Sales-Director--D365-Alliance---Sales-Enablement_767010WD",
-   "company": "PwC",
-   "ats": "workday",
-   "title": "Sales Director, D365 Alliance & Sales Enablement",
-   "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Sales-Director--D365-Alliance---Sales-Enablement_767010WD",
-   "location": "IL-Chicago; NC-Raleigh; NC-Charlotte; OH-Cincinnati; OH-Cleveland; SC-Columbia; OH-Columbus; TX-Dallas; NY-Rochester; IL-Rosemont; MA-Boston; CA-Sacramento; MO-St. Louis; UT-Salt Lake City; TX-San Antonio; CA-San Diego; CA-San Francisco; WA-Seattle; NY-Albany; FL-Tampa; OH-Toledo; GA-Atlanta; OK-Tulsa; DC-Washington; CO-Denver; IA-Des Moines; MI-Detroit; NY-Buffalo; NJ-Florham Park; TX-Fort Worth; NC-Greensboro; CT-Hartford; TX-Houston; MI-Grand Rapids; IN-Indianapolis; CA-Irvine; FL-Jacksonville; MO-Kansas City; NV-Las Vegas; AR-Little Rock; CA-Los Angeles; KY-Louisville; AL-Birmingham; FL-Miami; WI-Milwaukee; MN-Minneapolis; TN-Nashville; LA-New Orleans; NY-New York; PA-Philadelphia; AZ-Phoenix; PA-Pittsburgh; OR-Portland; United States of America",
-   "posted": "2026-10-12",
-   "salary_min": 155000,
-   "salary_max": 410000,
-   "salary": "$155k–410k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
    "key": "ashby:EliseAI:3e165ca5-0fb6-412d-b76c-d8f8045bd418",
    "company": "EliseAI",
    "ats": "ashby",
@@ -2874,21 +2122,6 @@
    "years": 2,
    "where": "nyc",
    "reason": "Pay too low (tops out at $110k)"
-  },
-  {
-   "key": "workday:TIAA:Director-of-Acquisition-Marketing-and-Onboarding_R260900165-3",
-   "company": "TIAA",
-   "ats": "workday",
-   "title": "Director of Acquisition Marketing and Onboarding",
-   "url": "https://tiaa.wd1.myworkdayjobs.com/Search/job/Dallas-TX-USA/Director-of-Acquisition-Marketing-and-Onboarding_R260900165-3",
-   "location": "Dallas, TX, USA; Charlotte Main 8500 Carnegie Blvd; Iselin, NJ - 194 Wood Avenue South; New York, NY, USA; Hybrid Flex; United States of America",
-   "posted": "2026-10-06",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 7,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
   },
   {
    "key": "greenhouse:Pursuit:8249035",
@@ -2906,126 +2139,6 @@
    "reason": "Too senior (title says Vice President)"
   },
   {
-   "key": "workday:Neuberger Berman:Chief-Administrative-Officer---Technology--Operations---Business-Enablement_R0012520",
-   "company": "Neuberger Berman",
-   "ats": "workday",
-   "title": "Chief Administrative Officer - Technology, Operations & Business Enablement",
-   "url": "https://nb.wd1.myworkdayjobs.com/NBCareers/job/New-York-NY/Chief-Administrative-Officer---Technology--Operations---Business-Enablement_R0012520",
-   "location": "New York, NY; United States of America",
-   "posted": "2026-10-01",
-   "salary_min": 200000,
-   "salary_max": 250000,
-   "salary": "$200k–250k",
-   "years": 12,
-   "where": "nyc",
-   "reason": "Too senior (title says Chief)"
-  },
-  {
-   "key": "workday:Guardian Life:Senior-AI-Transformation-Lead_R000110391",
-   "company": "Guardian Life",
-   "ats": "workday",
-   "title": "Senior AI Transformation Lead",
-   "url": "https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers/job/New-York/Senior-AI-Transformation-Lead_R000110391",
-   "location": "New York; Hybrid - In office 3 days per week; United States of America",
-   "posted": "2026-10-01",
-   "salary_min": 152290,
-   "salary_max": 250195,
-   "salary": "$152k–250k",
-   "years": 10,
-   "where": "nyc",
-   "reason": "Too senior (asks for 10+ years)"
-  },
-  {
-   "key": "workday:Interpublic Group (IPG):Learning-and-Development-Program-Manager_R15497-1",
-   "company": "Interpublic Group (IPG)",
-   "ats": "workday",
-   "title": "Program Manager, Learning and Development",
-   "url": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Learning-and-Development-Program-Manager_R15497-1",
-   "location": "New York, New York, United States of America; Onsite; United States of America",
-   "posted": "2026-09-29",
-   "salary_min": 50000,
-   "salary_max": 95000,
-   "salary": "$50k–95k",
-   "years": 3,
-   "where": "nyc",
-   "reason": "Pay too low (tops out at $95k)"
-  },
-  {
-   "key": "workday:Broadridge:Senior-Director--Marketing-Technology-Program-Management---Enablement_JR1085776",
-   "company": "Broadridge",
-   "ats": "workday",
-   "title": "Director, Marketing Technology Enablement",
-   "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/New-York-NY/Senior-Director--Marketing-Technology-Program-Management---Enablement_JR1085776",
-   "location": "New York, NY; Houston, TX; Andover, MA; Edgewood, NY; Pittsburgh, PA; Newark, NJ; Kansas City, MO; El Dorado Hills, CA; Boston - 99 High Street; Chicago - 167 N Green St; Coppell, TX; United States of America",
-   "posted": "2026-09-29",
-   "salary_min": 165000,
-   "salary_max": 175000,
-   "salary": "$165k–175k",
-   "years": 5,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Interpublic Group (IPG):XMLNAME-25520-Director--Agency-Enablement--Investment-Operations_25520-KP",
-   "company": "Interpublic Group (IPG)",
-   "ats": "workday",
-   "title": "25520-Director, Agency Enablement, Investment Operations",
-   "url": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/XMLNAME-25520-Director--Agency-Enablement--Investment-Operations_25520-KP",
-   "location": "New York, New York, United States of America; Hybrid; United States of America",
-   "posted": "2026-09-28",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": null,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Interpublic Group (IPG):XMLNAME-25522-Director--Addressable-Investment-Enablement--Investment-Operations_25522-KP",
-   "company": "Interpublic Group (IPG)",
-   "ats": "workday",
-   "title": "25522-Director, Addressable Investment Enablement, Investment Operations",
-   "url": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/XMLNAME-25522-Director--Addressable-Investment-Enablement--Investment-Operations_25522-KP",
-   "location": "New York, New York, United States of America; Hybrid; United States of America",
-   "posted": "2026-09-28",
-   "salary_min": 150000,
-   "salary_max": 160000,
-   "salary": "$150k–160k",
-   "years": null,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Interpublic Group (IPG):XMLNAME-25524-Director--Commercial-Enablement--Investment-Operations_25524-KP",
-   "company": "Interpublic Group (IPG)",
-   "ats": "workday",
-   "title": "25524-Director, Commercial Enablement, Investment Operations",
-   "url": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/XMLNAME-25524-Director--Commercial-Enablement--Investment-Operations_25524-KP",
-   "location": "New York, New York, United States of America; Hybrid; United States of America",
-   "posted": "2026-09-28",
-   "salary_min": 150000,
-   "salary_max": 160000,
-   "salary": "$150k–160k",
-   "years": null,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "workday:Chanel:Group-Director--Organization-Design-and-Change-Enablement---HR_JOBREQ00117101",
-   "company": "Chanel",
-   "ats": "workday",
-   "title": "Group Director, Organization Design and Change Enablement - HR",
-   "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/New-York/Group-Director--Organization-Design-and-Change-Enablement---HR_JOBREQ00117101",
-   "location": "New York; United States of America",
-   "posted": "2026-09-28",
-   "salary_min": 150000,
-   "salary_max": 190000,
-   "salary": "$150k–190k",
-   "years": 10,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
-  },
-  {
    "key": "ashby:OpenAI:0681fa01-76c2-47da-9ebd-b4677521e049",
    "company": "OpenAI",
    "ats": "ashby",
@@ -3041,21 +2154,6 @@
    "reason": "Too senior (title says Head of)"
   },
   {
-   "key": "workday:Neuberger Berman:Private-Wealth-Business-Enablement-Officer_R0011386",
-   "company": "Neuberger Berman",
-   "ats": "workday",
-   "title": "Private Wealth Business Enablement Officer",
-   "url": "https://nb.wd1.myworkdayjobs.com/NBCareers/job/New-York-NY/Private-Wealth-Business-Enablement-Officer_R0011386",
-   "location": "New York, NY; United States of America",
-   "posted": "2026-09-21",
-   "salary_min": 120000,
-   "salary_max": 175000,
-   "salary": "$120k–175k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:General Assembly:8196684",
    "company": "General Assembly",
    "ats": "greenhouse",
@@ -3069,21 +2167,6 @@
    "years": 5,
    "where": "remote?",
    "reason": "Pay too low (tops out at $80k)"
-  },
-  {
-   "key": "workday:Neuberger Berman:Senior-Manager--Specialty-Finance-Launch-Execution---Platform-Enablement_R0012255",
-   "company": "Neuberger Berman",
-   "ats": "workday",
-   "title": "Senior Project Manager, Specialty Finance Operations (Fund Launch & Platform Enablement)",
-   "url": "https://nb.wd1.myworkdayjobs.com/NBCareers/job/New-York-NY/Senior-Manager--Specialty-Finance-Launch-Execution---Platform-Enablement_R0012255",
-   "location": "New York, NY; United States of America",
-   "posted": "2026-09-09",
-   "salary_min": 200000,
-   "salary_max": 250000,
-   "salary": "$200k–250k",
-   "years": 12,
-   "where": "nyc",
-   "reason": "Too senior (asks for 12+ years)"
   },
   {
    "key": "ashby:airwallex:a6ccf83b-839b-4460-abc8-8fa359c9501f",
@@ -3146,36 +2229,6 @@
    "reason": "Too senior (asks for 8+ years)"
   },
   {
-   "key": "workday:Clio:VP--People-Business-Partners---Talent-Development_REQ-4593",
-   "company": "Clio",
-   "ats": "workday",
-   "title": "VP, People Business Partners & Talent Development",
-   "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Vancouver/VP--People-Business-Partners---Talent-Development_REQ-4593",
-   "location": "Vancouver; New York; Remote - Canada; Toronto; Calgary; Canada",
-   "posted": "2026-08-06",
-   "salary_min": 272300,
-   "salary_max": 505700,
-   "salary": "$272k–506k",
-   "years": null,
-   "where": "nyc",
-   "reason": "Too senior (title says VP)"
-  },
-  {
-   "key": "workday:Guardian Life:Head-of-Operational-Excellence-and-Enablement--Underwriting_R000109813",
-   "company": "Guardian Life",
-   "ats": "workday",
-   "title": "Head of Operational Excellence and Enablement, Underwriting",
-   "url": "https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers/job/Boston/Head-of-Operational-Excellence-and-Enablement--Underwriting_R000109813",
-   "location": "Boston; Bethlehem; New York; Hybrid - In office 3 days per week; United States of America",
-   "posted": "2026-07-31",
-   "salary_min": 155370,
-   "salary_max": 255255,
-   "salary": "$155k–255k",
-   "years": 10,
-   "where": "nyc",
-   "reason": "Too senior (title says Head of)"
-  },
-  {
    "key": "greenhouse:General Assembly:8089983",
    "company": "General Assembly",
    "ats": "greenhouse",
@@ -3221,21 +2274,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "workday:Broadridge:VP--Prod-Mgt--Digital-Enablement-_JR1082867",
-   "company": "Broadridge",
-   "ats": "workday",
-   "title": "VP, Prod Mgt (Digital Enablement)",
-   "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/New-York-NY/VP--Prod-Mgt--Digital-Enablement-_JR1082867",
-   "location": "New York, NY; United States of America",
-   "posted": "2026-05-29",
-   "salary_min": 330000,
-   "salary_max": 350000,
-   "salary": "$330k–350k",
-   "years": 10,
-   "where": "nyc",
-   "reason": "Too senior (title says VP)"
-  },
-  {
    "key": "lever:Veeva:001617c4-fe76-496e-8cd0-ccfba2e4de54",
    "company": "Veeva",
    "ats": "lever",
@@ -3268,9 +2306,89 @@
  ],
  "problems": [
   {
+   "company": "AIG",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "AMC Networks",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Accenture",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Adobe",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "AllianceBernstein",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Apollo Global Management",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
    "company": "Bilt Rewards",
    "ats": "greenhouse",
    "error": "HTTP 404"
+  },
+  {
+   "company": "BlackRock",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Blackstone",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Booz Allen Hamilton",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Broadridge",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Capital One",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Cerity Partners",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Chanel",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Citi",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Clio",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Condé Nast",
@@ -3283,9 +2401,39 @@
    "error": "HTTP 404"
   },
   {
+   "company": "Cushman & Wakefield",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Dow Jones",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Etsy",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Fiserv",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Fox Corporation",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
    "company": "Grammarly",
    "ats": "greenhouse",
    "error": "HTTP 404"
+  },
+  {
+   "company": "Guardian Life",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Headway",
@@ -3308,9 +2456,89 @@
    "error": "HTTP 404"
   },
   {
+   "company": "Interpublic Group (IPG)",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "JLL",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Live Nation Entertainment",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Mastercard",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Memorial Sloan Kettering",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Mizuho Americas",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Morgan Stanley",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "NBA",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Nasdaq",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Neuberger Berman",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Nvidia",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "PVH",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
    "company": "Paxos",
    "ats": "greenhouse",
    "error": "HTTP 404"
+  },
+  {
+   "company": "Pfizer",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Prudential Financial",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "PwC",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Regeneron",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Runway (AI video)",
@@ -3318,14 +2546,99 @@
    "error": "HTTP 404"
   },
   {
+   "company": "S&P Global",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Salesforce",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Scholastic",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Sony Music Entertainment",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
    "company": "Spring Health",
    "ats": "greenhouse",
    "error": "HTTP 404"
   },
   {
+   "company": "State Street",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "TIAA",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Tapestry (Coach)",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "The Carlyle Group",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "The Met museum",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "The New York Times",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "The Walt Disney Company",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
    "company": "Thirty Madison",
    "ats": "greenhouse",
    "error": "HTTP 404"
+  },
+  {
+   "company": "Thomson Reuters",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Travelers",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Udemy",
+   "ats": "greenhouse",
+   "error": "HTTP 404"
+  },
+  {
+   "company": "Universal Music Group",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Univision (TelevisaUnivision)",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Verizon",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Vimeo",
@@ -3336,6 +2649,41 @@
    "company": "Warby Parker",
    "ats": "greenhouse",
    "error": "HTTP 404"
+  },
+  {
+   "company": "Warner Bros. Discovery",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Warner Music Group",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "WeWork",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Wells Fargo",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Wiley",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Workday",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "iHeartMedia",
+   "ats": "workday",
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ]
 }
