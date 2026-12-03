@@ -1,9 +1,10 @@
-JOB SCOUT FEED generated 2026-12-02T09:05:23+00:00
-Checked 216 of 292 companies. 107 open matches, 5 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-03T13:32:16+00:00
+Checked 216 of 292 companies. 107 open matches, 6 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
-2026-12-01 | sitecore | Technical Consultant, Customer Adoption | Remote (USA); Remote; United States | Not listed | yrs n/a | https://jobs.ashbyhq.com/sitecore/48dd49c7-62d7-4cc4-8935-4c7bd54a00e7
+2026-12-03 | elevenlabs | GTM Enablement - Onboarding & Operations | Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2
+2026-12-02 | Verkada | Technical Trainer, VCE | Remote; Texas Remote | $125k–160k | 2+ yrs | https://job-boards.greenhouse.io/verkada/jobs/5313949007
+2026-12-02 | Datadog | Curriculum Manager, Product | New York, New York, USA; New York | $95k–127k | yrs n/a | https://careers.datadoghq.com/detail/8430192/?gh_jid=8430192
 2026-12-01 | Linear | Sales Enablement | North America; Remote; United States | Not listed | 4+ yrs | https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8
 2026-12-01 | Komodo Health | Senior Customer Enablement Manager | United States; Remote (United States) | $110k–160k | yrs n/a | https://job-boards.greenhouse.io/komodohealth/jobs/8967589002
 2026-11-30 | Notion | Field Experience & Workflows Enablement Manager | San Francisco, California; New York, New York; Remote; United States | $150k–180k | 5+ yrs | https://jobs.ashbyhq.com/notion/6652bc71-72fc-4ad0-80d2-b3391ea98072
-2026-11-30 | Anthropic | New Hire Onboarding Operations Coordinator | San Francisco, CA | New York City, NY; San Francisco, CA | $140k–175k | yrs n/a | https://job-boards.greenhouse.io/anthropic/jobs/5443897008
