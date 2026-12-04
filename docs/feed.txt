@@ -1,8 +1,9 @@
-JOB SCOUT FEED generated 2026-12-03T13:32:16+00:00
-Checked 216 of 292 companies. 107 open matches, 6 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-04T09:11:31+00:00
+Checked 216 of 292 companies. 106 open matches, 7 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-03 | elevenlabs | GTM Enablement - Onboarding & Operations | Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2
+2026-12-03 | Spotify | Specialist, Risk Management & AI Enablement | New York, NY; US | $178k–222k | 7+ yrs | https://jobs.lever.co/spotify/654c1d8e-7dab-4463-8cba-ca0fd6dc41db
 2026-12-02 | Verkada | Technical Trainer, VCE | Remote; Texas Remote | $125k–160k | 2+ yrs | https://job-boards.greenhouse.io/verkada/jobs/5313949007
 2026-12-02 | Datadog | Curriculum Manager, Product | New York, New York, USA; New York | $95k–127k | yrs n/a | https://careers.datadoghq.com/detail/8430192/?gh_jid=8430192
 2026-12-01 | Linear | Sales Enablement | North America; Remote; United States | Not listed | 4+ yrs | https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8

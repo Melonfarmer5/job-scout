@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T13:32:16+00:00",
+ "generated": "2026-12-04T09:11:31+00:00",
  "companies_checked": 216,
  "companies_total": 292,
- "postings_scanned": 25735,
+ "postings_scanned": 25684,
  "matches": [
   {
    "key": "ashby:elevenlabs:24710bb7-62de-48d4-82c5-748c0d8aade2",
@@ -18,6 +18,22 @@
    "years": null,
    "where": "remote?",
    "first_seen": "2026-12-03",
+   "fresh": true
+  },
+  {
+   "key": "lever:Spotify:654c1d8e-7dab-4463-8cba-ca0fd6dc41db",
+   "company": "Spotify",
+   "ats": "lever",
+   "title": "Specialist, Risk Management & AI Enablement",
+   "url": "https://jobs.lever.co/spotify/654c1d8e-7dab-4463-8cba-ca0fd6dc41db",
+   "location": "New York, NY; US",
+   "posted": "2026-12-03",
+   "salary_min": 178000,
+   "salary_max": 222500,
+   "salary": "$178k–222k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "2026-12-04",
    "fresh": true
   },
   {
@@ -485,22 +501,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373990",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373990",
-   "location": "Chicago; New York City",
-   "posted": "2026-11-10",
-   "salary_min": 96000,
-   "salary_max": 150000,
-   "salary": "$96k–150k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Braze:8373965",
    "company": "Braze",
    "ats": "greenhouse",
@@ -527,6 +527,22 @@
    "salary_min": 101000,
    "salary_max": 160000,
    "salary": "$101k–160k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Braze:8373990",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373990",
+   "location": "Chicago; New York City",
+   "posted": "2026-11-10",
+   "salary_min": 96000,
+   "salary_max": 150000,
+   "salary": "$96k–150k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -1237,38 +1253,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Duolingo:8858331002",
-   "company": "Duolingo",
-   "ats": "greenhouse",
-   "title": "Proctor Quality and Learning Manager, Scaling Operations",
-   "url": "https://careers.duolingo.com/jobs/8858331002?gh_jid=8858331002",
-   "location": "New York, NY; Pittsburgh, PA; New York, NY; Pittsburgh, PA",
-   "posted": "2026-09-30",
-   "salary_min": 142800,
-   "salary_max": 193200,
-   "salary": "$143k–193k",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "greenhouse:Duolingo:8858333002",
-   "company": "Duolingo",
-   "ats": "greenhouse",
-   "title": "Proctor Quality and Learning Manager, Scaling Operations",
-   "url": "https://careers.duolingo.com/jobs/8858333002?gh_jid=8858333002",
-   "location": "London, England; New York, NY; Pittsburgh, PA",
-   "posted": "2026-09-30",
-   "salary_min": 90630,
-   "salary_max": 122617,
-   "salary": "$91k–123k",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Pursuit:8236075",
    "company": "Pursuit",
    "ats": "greenhouse",
@@ -1381,6 +1365,22 @@
    "fresh": false
   },
   {
+   "key": "greenhouse:Stripe:8173467",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "People Project Manager - Change Management and Enablement",
+   "url": "https://stripe.com/jobs/search?gh_jid=8173467",
+   "location": "US-Remote; US",
+   "posted": "2026-09-10",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "2026-12-04",
+   "fresh": false
+  },
+  {
    "key": "greenhouse:Justworks:8157872",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -1413,22 +1413,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:7860705003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-08-24",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:7860703003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1439,6 +1423,22 @@
    "salary_min": 115000,
    "salary_max": 180000,
    "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:7860705003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-08-24",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
    "years": 5,
    "where": "remote-us",
    "first_seen": "",
@@ -1554,22 +1554,6 @@
    "years": 4,
    "where": "nyc",
    "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "greenhouse:Databricks:8438263002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Industry Executive- DoW (AI Transformation)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438263002",
-   "location": "Remote - Washington D.C.",
-   "posted": "2026-04-29",
-   "salary_min": 353400,
-   "salary_max": 486000,
-   "salary": "$353k–486k",
-   "years": null,
-   "where": "remote?",
-   "first_seen": "2026-11-24",
    "fresh": false
   },
   {
@@ -1718,6 +1702,21 @@
   }
  ],
  "skipped": [
+  {
+   "key": "ashby:Rogo:60e9dec1-3ae6-46f4-abb9-4c4bedf1d5a0",
+   "company": "Rogo",
+   "ats": "ashby",
+   "title": "Head of Revenue Enablement",
+   "url": "https://jobs.ashbyhq.com/Rogo/60e9dec1-3ae6-46f4-abb9-4c4bedf1d5a0",
+   "location": "New York City; USA",
+   "posted": "2026-12-03",
+   "salary_min": 250000,
+   "salary_max": 300000,
+   "salary": "$250k–300k",
+   "years": null,
+   "where": "nyc",
+   "reason": "Too senior (title says Head of)"
+  },
   {
    "key": "ashby:amplify:003f2b08-8f30-4d2d-a49a-ab796143c4e8",
    "company": "amplify",
@@ -1914,21 +1913,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359309",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
-   "location": "Mexico City, Mexico; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359307",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -1939,6 +1923,21 @@
    "salary_min": 109000,
    "salary_max": 136000,
    "salary": "$109k–136k",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359309",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
+   "location": "Mexico City, Mexico; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"
