@@ -1,9 +1,10 @@
-JOB SCOUT FEED generated 2026-12-05T04:25:38+00:00
-Checked 216 of 292 companies. 111 open matches, 12 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-05T19:19:37+00:00
+Checked 223 of 292 companies. 115 open matches, 14 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-04 | socure | Sales Enablement and Training Manager | United States - Remote; Remote; United States | $120k–140k | 6+ yrs | https://jobs.ashbyhq.com/socure/853b7571-f9d5-447f-a903-5ed5627aedeb
 2026-12-04 | Writer | Senior AI adoption lead (East) | New York City, NY; Remote; United States | $186k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6
+2026-12-04 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
 2026-12-04 | Harvey | GTM Product Enablement Manager | San Francisco; Remote; USA | $180k–190k | yrs n/a | https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed594
 2026-12-04 | Affirm | GTM Enablement Lead | Remote Canada; Remote US | $101k–151k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222343003
 2026-12-04 | Affirm | GTM Enablement Lead | Remote US; Remote Canada | $115k–180k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222341003
@@ -13,4 +14,5 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-02 | Datadog | Curriculum Manager, Product | New York, New York, USA; New York | $95k–127k | yrs n/a | https://careers.datadoghq.com/detail/8430192/?gh_jid=8430192
 2026-12-01 | Linear | Sales Enablement | North America; Remote; United States | Not listed | 4+ yrs | https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8
 2026-12-01 | Komodo Health | Senior Customer Enablement Manager | United States; Remote (United States) | $110k–160k | yrs n/a | https://job-boards.greenhouse.io/komodohealth/jobs/8967589002
+2026-11-30 | Salesforce | Applied Learning, Labs & Delivery | California - San Francisco; Illinois - Chicago; New York - New York; Georgia - Atlanta; Washington - Seattle; Indiana - Indianapolis; Office - Flexible; United States of America | $158k–232k | yrs n/a | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-Learning--Labs---Delivery_JR367963-1
 2026-11-30 | Notion | Field Experience & Workflows Enablement Manager | San Francisco, California; New York, New York; Remote; United States | $150k–180k | 5+ yrs | https://jobs.ashbyhq.com/notion/6652bc71-72fc-4ad0-80d2-b3391ea98072

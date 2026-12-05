@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T04:25:38+00:00",
- "companies_checked": 216,
+ "generated": "2026-12-05T19:19:37+00:00",
+ "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 25712,
+ "postings_scanned": 26690,
  "matches": [
   {
    "key": "ashby:socure:853b7571-f9d5-447f-a903-5ed5627aedeb",
@@ -34,6 +34,22 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-12-04",
+   "fresh": true
+  },
+  {
+   "key": "workday:Salesforce:Qualified-Success-Architect--University_JR352007",
+   "company": "Salesforce",
+   "ats": "workday",
+   "title": "Qualified University & Enablement Lead",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007",
+   "location": "California - San Francisco; Remote Home-Based; United States of America",
+   "posted": "2026-12-04",
+   "salary_min": 123100,
+   "salary_max": 202600,
+   "salary": "$123k–203k",
+   "years": 3,
+   "where": "remote-us",
+   "first_seen": "2026-12-05",
    "fresh": true
   },
   {
@@ -178,6 +194,22 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-02",
+   "fresh": true
+  },
+  {
+   "key": "workday:Salesforce:Applied-Learning--Labs---Delivery_JR367963-1",
+   "company": "Salesforce",
+   "ats": "workday",
+   "title": "Applied Learning, Labs & Delivery",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Applied-Learning--Labs---Delivery_JR367963-1",
+   "location": "California - San Francisco; Illinois - Chicago; New York - New York; Georgia - Atlanta; Washington - Seattle; Indiana - Indianapolis; Office - Flexible; United States of America",
+   "posted": "2026-11-30",
+   "salary_min": 157640,
+   "salary_max": 231980,
+   "salary": "$158k–232k",
+   "years": null,
+   "where": "nyc",
+   "first_seen": "2026-12-01",
    "fresh": true
   },
   {
@@ -581,22 +613,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373965",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
-   "location": "San Francisco; New York City",
-   "posted": "2026-11-10",
-   "salary_min": 101000,
-   "salary_max": 160000,
-   "salary": "$101k–160k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Braze:8337945",
    "company": "Braze",
    "ats": "greenhouse",
@@ -623,6 +639,22 @@
    "salary_min": 96000,
    "salary_max": 150000,
    "salary": "$96k–150k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Braze:8373965",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
+   "location": "San Francisco; New York City",
+   "posted": "2026-11-10",
+   "salary_min": 101000,
+   "salary_max": 160000,
+   "salary": "$101k–160k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -1013,22 +1045,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009631003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 128000,
-   "salary_max": 188000,
-   "salary": "$128k–188k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009629003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1039,6 +1055,22 @@
    "salary_min": 146000,
    "salary_max": 225000,
    "salary": "$146k–225k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009631003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 128000,
+   "salary_max": 188000,
+   "salary": "$128k–188k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1184,6 +1216,22 @@
    "salary_max": 178000,
    "salary": "$128k–178k",
    "years": 5,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "workday:Cerity Partners:Business-Integration---Change-Management-Associate_R685",
+   "company": "Cerity Partners",
+   "ats": "workday",
+   "title": "Business Integration & Change Management Associate",
+   "url": "https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/New-York-City-NY/Business-Integration---Change-Management-Associate_R685",
+   "location": "New York City, NY; Hybrid; United States of America",
+   "posted": "2026-10-16",
+   "salary_min": 90000,
+   "salary_max": 120000,
+   "salary": "$90k–120k",
+   "years": 1,
    "where": "nyc",
    "first_seen": "",
    "fresh": false
@@ -1375,6 +1423,22 @@
    "salary_min": null,
    "salary_max": null,
    "salary": "Not listed",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "workday:Tapestry (Coach):Sr-Manager--Martech-Enablement_JR16236",
+   "company": "Tapestry (Coach)",
+   "ats": "workday",
+   "title": "Sr. Manager, Martech Enablement",
+   "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Sr-Manager--Martech-Enablement_JR16236",
+   "location": "New York, New York, USA (Corporate Headquarters); United States of America",
+   "posted": "2026-09-22",
+   "salary_min": 130000,
+   "salary_max": 160000,
+   "salary": "$130k–160k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -1813,6 +1877,36 @@
    "reason": "Too senior (title says Head of)"
   },
   {
+   "key": "workday:Capital One:Senior-Director--eData-Product-Analytics-and-Enablement_R1006729-1",
+   "company": "Capital One",
+   "ats": "workday",
+   "title": "Senior Director, eData Product Analytics and Enablement",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Director--eData-Product-Analytics-and-Enablement_R1006729-1",
+   "location": "McLean, VA; Richmond, VA; New York, NY; United States of America",
+   "posted": "2026-12-03",
+   "salary_min": 217000,
+   "salary_max": 297200,
+   "salary": "$217k–297k",
+   "years": 12,
+   "where": "nyc",
+   "reason": "Too senior (title says Director)"
+  },
+  {
+   "key": "workday:Capital One:Director--Product-Management---Associate-Experience--Workforce-Enablement_R1006435-1",
+   "company": "Capital One",
+   "ats": "workday",
+   "title": "Director, Product Management - Associate Experience: Workforce Enablement",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Product-Management---Associate-Experience--Workforce-Enablement_R1006435-1",
+   "location": "McLean, VA; Richmond, VA; Chicago, IL; New York, NY; United States of America",
+   "posted": "2026-12-02",
+   "salary_min": 209500,
+   "salary_max": 286900,
+   "salary": "$210k–287k",
+   "years": 5,
+   "where": "nyc",
+   "reason": "Too senior (title says Director)"
+  },
+  {
    "key": "ashby:amplify:003f2b08-8f30-4d2d-a49a-ab796143c4e8",
    "company": "amplify",
    "ats": "ashby",
@@ -1871,6 +1965,21 @@
    "years": null,
    "where": "nyc",
    "reason": "Pay too low (tops out at $100k)"
+  },
+  {
+   "key": "workday:Capital One:Senior-Associate--Learning-Experience-Designer---Readiness-and-Associate-Experience--Velocity-Black--Hybrid-_R1006620-1",
+   "company": "Capital One",
+   "ats": "workday",
+   "title": "Senior Associate, Learning Experience Designer | Readiness and Associate Experience, Velocity Black (Hybrid)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Associate--Learning-Experience-Designer---Readiness-and-Associate-Experience--Velocity-Black--Hybrid-_R1006620-1",
+   "location": "New York, NY; McLean, VA; Richmond, VA; United States of America",
+   "posted": "2026-11-30",
+   "salary_min": 80800,
+   "salary_max": 110600,
+   "salary": "$81k–111k",
+   "years": 3,
+   "where": "nyc",
+   "reason": "Pay too low (tops out at $111k)"
   },
   {
    "key": "greenhouse:Verkada:5299023007",
@@ -2036,6 +2145,21 @@
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "workday:Capital One:Director--Product-Development--AI-Enablement_R1005361-1",
+   "company": "Capital One",
+   "ats": "workday",
+   "title": "Director, Product Development, AI Enablement",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Product-Development--AI-Enablement_R1005361-1",
+   "location": "McLean, VA; San Francisco, CA; New York, NY; United States of America",
+   "posted": "2026-11-06",
+   "salary_min": 230400,
+   "salary_max": 286900,
+   "salary": "$230k–287k",
+   "years": 5,
+   "where": "nyc",
+   "reason": "Too senior (title says Director)"
   },
   {
    "key": "greenhouse:Robinhood:8356970",
@@ -2415,16 +2539,6 @@
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "company": "Capital One",
-   "ats": "workday",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Cerity Partners",
-   "ats": "workday",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
    "company": "Chanel",
    "ats": "workday",
    "error": "HTTP Error 429: Too Many Requests"
@@ -2525,22 +2639,12 @@
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "company": "Memorial Sloan Kettering",
-   "ats": "workday",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
    "company": "Mizuho Americas",
    "ats": "workday",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Morgan Stanley",
-   "ats": "workday",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "NBA",
    "ats": "workday",
    "error": "HTTP Error 429: Too Many Requests"
   },
@@ -2600,11 +2704,6 @@
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "company": "Salesforce",
-   "ats": "workday",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
    "company": "Scholastic",
    "ats": "workday",
    "error": "HTTP Error 429: Too Many Requests"
@@ -2626,11 +2725,6 @@
   },
   {
    "company": "TIAA",
-   "ats": "workday",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Tapestry (Coach)",
    "ats": "workday",
    "error": "HTTP Error 429: Too Many Requests"
   },
@@ -2681,11 +2775,6 @@
   },
   {
    "company": "Univision (TelevisaUnivision)",
-   "ats": "workday",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "company": "Verizon",
    "ats": "workday",
    "error": "HTTP Error 429: Too Many Requests"
   },
