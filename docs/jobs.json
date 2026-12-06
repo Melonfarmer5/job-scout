@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T19:19:37+00:00",
+ "generated": "2026-12-06T03:59:39+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26690,
+ "postings_scanned": 26692,
  "matches": [
   {
    "key": "ashby:socure:853b7571-f9d5-447f-a903-5ed5627aedeb",
@@ -69,22 +69,6 @@
    "fresh": true
   },
   {
-   "key": "greenhouse:Affirm:8222343003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "GTM Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222343003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-12-04",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "2026-12-05",
-   "fresh": true
-  },
-  {
    "key": "greenhouse:Affirm:8222341003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -98,6 +82,22 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-12-04",
+   "fresh": true
+  },
+  {
+   "key": "greenhouse:Affirm:8222343003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "GTM Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222343003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-12-04",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "2026-12-05",
    "fresh": true
   },
   {

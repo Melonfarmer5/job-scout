@@ -1,4 +1,4 @@
-JOB SCOUT FEED generated 2026-12-05T19:19:37+00:00
+JOB SCOUT FEED generated 2026-12-06T03:59:39+00:00
 Checked 223 of 292 companies. 115 open matches, 14 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
@@ -6,8 +6,8 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-04 | Writer | Senior AI adoption lead (East) | New York City, NY; Remote; United States | $186k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6
 2026-12-04 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
 2026-12-04 | Harvey | GTM Product Enablement Manager | San Francisco; Remote; USA | $180k–190k | yrs n/a | https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed594
-2026-12-04 | Affirm | GTM Enablement Lead | Remote Canada; Remote US | $101k–151k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222343003
 2026-12-04 | Affirm | GTM Enablement Lead | Remote US; Remote Canada | $115k–180k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222341003
+2026-12-04 | Affirm | GTM Enablement Lead | Remote Canada; Remote US | $101k–151k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222343003
 2026-12-03 | elevenlabs | GTM Enablement - Onboarding & Operations | Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2
 2026-12-03 | Spotify | Specialist, Risk Management & AI Enablement | New York, NY; US | $178k–222k | 7+ yrs | https://jobs.lever.co/spotify/654c1d8e-7dab-4463-8cba-ca0fd6dc41db
 2026-12-02 | Verkada | Technical Trainer, VCE | Remote; Texas Remote | $125k–160k | 2+ yrs | https://job-boards.greenhouse.io/verkada/jobs/5313949007
