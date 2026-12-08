@@ -1,9 +1,73 @@
 {
- "generated": "2026-12-07T04:19:26+00:00",
+ "generated": "2026-12-08T00:33:44+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26684,
+ "postings_scanned": 26613,
  "matches": [
+  {
+   "key": "greenhouse:Reddit:8411902",
+   "company": "Reddit",
+   "ats": "greenhouse",
+   "title": "Program Manager, Learning Management Systems (LMS)",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8411902",
+   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Remote - United States",
+   "posted": "2026-12-07",
+   "salary_min": 123200,
+   "salary_max": 172500,
+   "salary": "$123k–172k",
+   "years": 5,
+   "where": "nyc",
+   "first_seen": "2026-12-08",
+   "fresh": true
+  },
+  {
+   "key": "smartrecruiters:Equinox:744000165761752",
+   "company": "Equinox",
+   "ats": "smartrecruiters",
+   "title": "Spring 2027 Instructor Training Program - Westchester / Connecticut",
+   "url": "https://jobs.smartrecruiters.com/Equinox/744000165761752-spring-2027-instructor-training-program-westchester-connecticut",
+   "location": "Rye Brook, NY, United States",
+   "posted": "2026-12-07",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
+   "years": 2,
+   "where": "nyc",
+   "first_seen": "2026-12-08",
+   "fresh": true
+  },
+  {
+   "key": "smartrecruiters:Equinox:744000165763769",
+   "company": "Equinox",
+   "ats": "smartrecruiters",
+   "title": "Spring 2027 Instructor Training Program - New York City",
+   "url": "https://jobs.smartrecruiters.com/Equinox/744000165763769-spring-2027-instructor-training-program-new-york-city",
+   "location": "New York, NY, United States; Remote",
+   "posted": "2026-12-07",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
+   "years": 2,
+   "where": "nyc",
+   "first_seen": "2026-12-08",
+   "fresh": true
+  },
+  {
+   "key": "smartrecruiters:Equinox:744000165763559",
+   "company": "Equinox",
+   "ats": "smartrecruiters",
+   "title": "Spring 2027 Instructor Training Program - Long Island",
+   "url": "https://jobs.smartrecruiters.com/Equinox/744000165763559-spring-2027-instructor-training-program-long-island",
+   "location": "Roslyn, NY, United States",
+   "posted": "2026-12-07",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
+   "years": 2,
+   "where": "nyc",
+   "first_seen": "2026-12-08",
+   "fresh": true
+  },
   {
    "key": "ashby:Harvey:963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
    "company": "Harvey",
@@ -85,22 +149,6 @@
    "fresh": true
   },
   {
-   "key": "greenhouse:Affirm:8222343003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "GTM Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222343003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-12-04",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "2026-12-05",
-   "fresh": true
-  },
-  {
    "key": "greenhouse:Affirm:8222341003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -114,6 +162,22 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-12-04",
+   "fresh": true
+  },
+  {
+   "key": "greenhouse:Affirm:8222343003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "GTM Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222343003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-12-04",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "2026-12-05",
    "fresh": true
   },
   {
@@ -226,7 +290,7 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-12-01",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Notion:6652bc71-72fc-4ad0-80d2-b3391ea98072",
@@ -242,7 +306,7 @@
    "years": 5,
    "where": "nyc",
    "first_seen": "2026-12-01",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Reddit:8414836",
@@ -376,7 +440,7 @@
    "key": "lever:Hinge:7a1f5de4-a506-4c6d-ac13-baed6ab0fae0",
    "company": "Hinge",
    "ats": "lever",
-   "title": "Sr. Program Manager, Learning",
+   "title": "Senior Program Manager, Learning",
    "url": "https://jobs.lever.co/matchgroup/7a1f5de4-a506-4c6d-ac13-baed6ab0fae0",
    "location": "New York, New York; US",
    "posted": "2026-11-18",
@@ -629,12 +693,12 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373965",
+   "key": "greenhouse:Braze:8337945",
    "company": "Braze",
    "ats": "greenhouse",
    "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
-   "location": "San Francisco; New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
+   "location": "New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -645,12 +709,12 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8337945",
+   "key": "greenhouse:Braze:8373965",
    "company": "Braze",
    "ats": "greenhouse",
    "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
-   "location": "New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
+   "location": "San Francisco; New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -1109,22 +1173,6 @@
    "fresh": false
   },
   {
-   "key": "ashby:Juniper Square:77f73471-c248-4167-b86c-e270a3d6ca28",
-   "company": "Juniper Square",
-   "ats": "ashby",
-   "title": "Manager, Fund Administation (Onboarding)",
-   "url": "https://jobs.ashbyhq.com/junipersquare/77f73471-c248-4167-b86c-e270a3d6ca28",
-   "location": "Americas (USA or Canada); Remote; United States",
-   "posted": "2026-10-22",
-   "salary_min": 130000,
-   "salary_max": 150000,
-   "salary": "$130k–150k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "smartrecruiters:Equinox:744000157192179",
    "company": "Equinox",
    "ats": "smartrecruiters",
@@ -1237,22 +1285,6 @@
    "fresh": false
   },
   {
-   "key": "workday:Cerity Partners:Business-Integration---Change-Management-Associate_R685",
-   "company": "Cerity Partners",
-   "ats": "workday",
-   "title": "Business Integration & Change Management Associate",
-   "url": "https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/New-York-City-NY/Business-Integration---Change-Management-Associate_R685",
-   "location": "New York City, NY; Hybrid; United States of America",
-   "posted": "2026-10-16",
-   "salary_min": 90000,
-   "salary_max": 120000,
-   "salary": "$90k–120k",
-   "years": 1,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:OpenAI:8f8e9acf-37e7-4085-9ab4-f794c186331a",
    "company": "OpenAI",
    "ats": "ashby",
@@ -1265,22 +1297,6 @@
    "salary": "$176k–326k",
    "years": null,
    "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "ashby:Harvey:4855ba0b-f458-4067-8586-201b8b502cdd",
-   "company": "Harvey",
-   "ats": "ashby",
-   "title": "Manager, CX Knowledge & Enablement",
-   "url": "https://jobs.ashbyhq.com/harvey/4855ba0b-f458-4067-8586-201b8b502cdd",
-   "location": "San Francisco; Remote; New York; USA",
-   "posted": "2026-10-15",
-   "salary_min": 144000,
-   "salary_max": 216000,
-   "salary": "$144k–216k",
-   "years": null,
-   "where": "nyc",
    "first_seen": "",
    "fresh": false
   },
@@ -1573,22 +1589,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:7860705003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-08-24",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:7860703003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1599,6 +1599,22 @@
    "salary_min": 115000,
    "salary_max": 180000,
    "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:7860705003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-08-24",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
    "years": 5,
    "where": "remote-us",
    "first_seen": "",
@@ -1862,6 +1878,21 @@
   }
  ],
  "skipped": [
+  {
+   "key": "greenhouse:Anthropic:5504262008",
+   "company": "Anthropic",
+   "ats": "greenhouse",
+   "title": "Partner Enablement Manager GSI",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008",
+   "location": "San Francisco, CA | New York City, NY; Remote-Friendly US (Travel Required)",
+   "posted": "2026-12-07",
+   "salary_min": 1,
+   "salary_max": 2,
+   "salary": "$0k–0k",
+   "years": 7,
+   "where": "nyc",
+   "reason": "Pay too low (tops out at $0k)"
+  },
   {
    "key": "greenhouse:FanDuel:8446869",
    "company": "FanDuel",
@@ -2133,21 +2164,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359307",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
-   "location": "New York, New York; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": 109000,
-   "salary_max": 136000,
-   "salary": "$109k–136k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359309",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -2158,6 +2174,21 @@
    "salary_min": null,
    "salary_max": null,
    "salary": "Not listed",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359307",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
+   "location": "New York, New York; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": 109000,
+   "salary_max": 136000,
+   "salary": "$109k–136k",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"
