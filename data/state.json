@@ -731,7 +731,7 @@
   "ashby:Perplexity:91814621-dd0e-46d1-8aba-24957c5a4296": {
    "first_seen": "",
    "last_seen": "2026-12-08",
-   "title": "Sales Onboarding Manager",
+   "title": "GTM Onboarding Program Manager",
    "company": "Perplexity",
    "url": "https://jobs.ashbyhq.com/Perplexity/91814621-dd0e-46d1-8aba-24957c5a4296"
   },
@@ -1406,6 +1406,41 @@
    "title": "Spring 2027 Instructor Training Program - Long Island",
    "company": "Equinox",
    "url": "https://jobs.smartrecruiters.com/Equinox/744000165763559-spring-2027-instructor-training-program-long-island"
+  },
+  "greenhouse:Anthropic:5504262008": {
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "title": "Partner Enablement Manager GSI",
+   "company": "Anthropic",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008"
+  },
+  "greenhouse:Chime:8975337002": {
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "title": "Senior Manager, Learning Programs & Training Delivery",
+   "company": "Chime",
+   "url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002"
+  },
+  "greenhouse:Harry's:8463134": {
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "title": "Senior Manager, Learning and Development",
+   "company": "Harry's",
+   "url": "https://job-boards.greenhouse.io/harrys/jobs/8463134"
+  },
+  "ashby:OpenAI:c97a63f4-bfa3-4e7d-801e-036fa82e3c9a": {
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "title": "Manager, Technical Revenue Enablement(B2B Enterprise)",
+   "company": "OpenAI",
+   "url": "https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a"
+  },
+  "ashby:OpenAI:1790fe9e-2ac3-45df-894e-f731d243395f": {
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "title": "Enablement Lead",
+   "company": "OpenAI",
+   "url": "https://jobs.ashbyhq.com/openai/1790fe9e-2ac3-45df-894e-f731d243395f"
   }
  }
 }

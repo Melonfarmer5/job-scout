@@ -1,11 +1,16 @@
-JOB SCOUT FEED generated 2026-12-08T00:33:44+00:00
-Checked 223 of 292 companies. 117 open matches, 17 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-08T22:26:35+00:00
+Checked 223 of 292 companies. 119 open matches, 22 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2026-12-08 | legora | AI Enablement Lead | New York City; United States | $134k–203k | yrs n/a | https://jobs.ashbyhq.com/legora/8366a3af-2094-45d2-b3fe-fdcdf5dfb8a5
+2026-12-08 | OpenAI | Manager, Technical Revenue Enablement(B2B Enterprise) | San Francisco; Remote; United States | $162k–180k | yrs n/a | https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a
+2026-12-08 | Harry's | Senior Manager, Learning and Development | New York, NY; US | $140k–150k | 5+ yrs | https://job-boards.greenhouse.io/harrys/jobs/8463134
+2026-12-08 | Chime | Senior Manager, Learning Programs & Training Delivery | Remote, USA; Remote - US | $170k–235k | yrs n/a | https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002
 2026-12-07 | Reddit | Program Manager, Learning Management Systems (LMS) | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Remote - United States | $123k–172k | 5+ yrs | https://job-boards.greenhouse.io/reddit/jobs/8411902
 2026-12-07 | Equinox | Spring 2027 Instructor Training Program - Westchester / Connecticut | Rye Brook, NY, United States | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165761752-spring-2027-instructor-training-program-westchester-connecticut
 2026-12-07 | Equinox | Spring 2027 Instructor Training Program - New York City | New York, NY, United States; Remote | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165763769-spring-2027-instructor-training-program-new-york-city
 2026-12-07 | Equinox | Spring 2027 Instructor Training Program - Long Island | Roslyn, NY, United States | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165763559-spring-2027-instructor-training-program-long-island
+2026-12-07 | Anthropic | Partner Enablement Manager GSI | San Francisco, CA | New York City, NY; Remote-Friendly US (Travel Required) | $270k–310k | 7+ yrs | https://job-boards.greenhouse.io/anthropic/jobs/5504262008
 2026-12-06 | Harvey | GTM Product Enablement Manager | San Francisco; Remote; USA | $180k–248k | yrs n/a | https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed594
 2026-12-06 | Harvey | GTM Product Enablement Manager | New York; Remote; USA | $180k–248k | yrs n/a | https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309
 2026-12-04 | socure | Sales Enablement and Training Manager | United States - Remote; Remote; United States | $120k–140k | 6+ yrs | https://jobs.ashbyhq.com/socure/853b7571-f9d5-447f-a903-5ed5627aedeb
