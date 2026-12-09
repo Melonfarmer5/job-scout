@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T22:26:35+00:00",
+ "generated": "2026-12-09T07:43:24+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26544,
+ "postings_scanned": 26475,
  "matches": [
   {
    "key": "ashby:legora:8366a3af-2094-45d2-b3fe-fdcdf5dfb8a5",
@@ -74,7 +74,7 @@
    "ats": "greenhouse",
    "title": "Program Manager, Learning Management Systems (LMS)",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8411902",
-   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Remote - United States",
+   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Chicago; Los Angeles; New York; San Francisco",
    "posted": "2026-12-07",
    "salary_min": 123200,
    "salary_max": 172500,
@@ -229,22 +229,6 @@
    "fresh": true
   },
   {
-   "key": "greenhouse:Affirm:8222341003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "GTM Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222341003",
-   "location": "Remote US; Remote Canada",
-   "posted": "2026-12-04",
-   "salary_min": 115000,
-   "salary_max": 180000,
-   "salary": "$115k–180k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "2026-12-04",
-   "fresh": true
-  },
-  {
    "key": "greenhouse:Affirm:8222343003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -261,6 +245,22 @@
    "fresh": true
   },
   {
+   "key": "greenhouse:Affirm:8222341003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "GTM Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222341003",
+   "location": "Remote US; Remote Canada",
+   "posted": "2026-12-04",
+   "salary_min": 115000,
+   "salary_max": 180000,
+   "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "2026-12-04",
+   "fresh": true
+  },
+  {
    "key": "ashby:elevenlabs:24710bb7-62de-48d4-82c5-748c0d8aade2",
    "company": "elevenlabs",
    "ats": "ashby",
@@ -274,22 +274,6 @@
    "years": null,
    "where": "remote?",
    "first_seen": "2026-12-03",
-   "fresh": true
-  },
-  {
-   "key": "lever:Spotify:654c1d8e-7dab-4463-8cba-ca0fd6dc41db",
-   "company": "Spotify",
-   "ats": "lever",
-   "title": "Specialist, Risk Management & AI Enablement",
-   "url": "https://jobs.lever.co/spotify/654c1d8e-7dab-4463-8cba-ca0fd6dc41db",
-   "location": "New York, NY; US",
-   "posted": "2026-12-03",
-   "salary_min": 178000,
-   "salary_max": 222500,
-   "salary": "$178k–222k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "2026-12-04",
    "fresh": true
   },
   {
@@ -338,7 +322,7 @@
    "years": 4,
    "where": "remote-us",
    "first_seen": "2026-12-02",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Komodo Health:8967589002",
@@ -354,7 +338,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-02",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Notion:6652bc71-72fc-4ad0-80d2-b3391ea98072",
@@ -757,6 +741,22 @@
    "fresh": false
   },
   {
+   "key": "greenhouse:Braze:8337945",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
+   "location": "New York City",
+   "posted": "2026-11-10",
+   "salary_min": 101000,
+   "salary_max": 160000,
+   "salary": "$101k–160k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
    "key": "greenhouse:Braze:8373990",
    "company": "Braze",
    "ats": "greenhouse",
@@ -779,22 +779,6 @@
    "title": "Product Enablement Manager",
    "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
    "location": "San Francisco; New York City",
-   "posted": "2026-11-10",
-   "salary_min": 101000,
-   "salary_max": 160000,
-   "salary": "$101k–160k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "greenhouse:Braze:8337945",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
-   "location": "New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -1189,22 +1173,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009629003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003",
-   "location": "Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 146000,
-   "salary_max": 225000,
-   "salary": "$146k–225k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009631003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1215,6 +1183,22 @@
    "salary_min": 128000,
    "salary_max": 188000,
    "salary": "$128k–188k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009629003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003",
+   "location": "Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 146000,
+   "salary_max": 225000,
+   "salary": "$146k–225k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1521,22 +1505,6 @@
    "salary": "$137k–235k",
    "years": null,
    "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "lever:Spotify:9d1c90b5-a8a4-4218-b2f3-7bbaefae7fd1",
-   "company": "Spotify",
-   "ats": "lever",
-   "title": "Senior Digital Learning Experience Designer - Learning & Inclusion",
-   "url": "https://jobs.lever.co/spotify/9d1c90b5-a8a4-4218-b2f3-7bbaefae7fd1",
-   "location": "New York, NY; US",
-   "posted": "2026-09-17",
-   "salary_min": 87000,
-   "salary_max": 125000,
-   "salary": "$87k–125k",
-   "years": 5,
-   "where": "nyc",
    "first_seen": "",
    "fresh": false
   },

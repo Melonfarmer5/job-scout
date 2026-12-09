@@ -1,12 +1,12 @@
-JOB SCOUT FEED generated 2026-12-08T22:26:35+00:00
-Checked 223 of 292 companies. 119 open matches, 22 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-09T07:43:24+00:00
+Checked 223 of 292 companies. 117 open matches, 19 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-08 | legora | AI Enablement Lead | New York City; United States | $134k–203k | yrs n/a | https://jobs.ashbyhq.com/legora/8366a3af-2094-45d2-b3fe-fdcdf5dfb8a5
 2026-12-08 | OpenAI | Manager, Technical Revenue Enablement(B2B Enterprise) | San Francisco; Remote; United States | $162k–180k | yrs n/a | https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a
 2026-12-08 | Harry's | Senior Manager, Learning and Development | New York, NY; US | $140k–150k | 5+ yrs | https://job-boards.greenhouse.io/harrys/jobs/8463134
 2026-12-08 | Chime | Senior Manager, Learning Programs & Training Delivery | Remote, USA; Remote - US | $170k–235k | yrs n/a | https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002
-2026-12-07 | Reddit | Program Manager, Learning Management Systems (LMS) | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Remote - United States | $123k–172k | 5+ yrs | https://job-boards.greenhouse.io/reddit/jobs/8411902
+2026-12-07 | Reddit | Program Manager, Learning Management Systems (LMS) | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Chicago; Los Angeles; New York; San Francisco | $123k–172k | 5+ yrs | https://job-boards.greenhouse.io/reddit/jobs/8411902
 2026-12-07 | Equinox | Spring 2027 Instructor Training Program - Westchester / Connecticut | Rye Brook, NY, United States | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165761752-spring-2027-instructor-training-program-westchester-connecticut
 2026-12-07 | Equinox | Spring 2027 Instructor Training Program - New York City | New York, NY, United States; Remote | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165763769-spring-2027-instructor-training-program-new-york-city
 2026-12-07 | Equinox | Spring 2027 Instructor Training Program - Long Island | Roslyn, NY, United States | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165763559-spring-2027-instructor-training-program-long-island
@@ -16,11 +16,8 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-04 | socure | Sales Enablement and Training Manager | United States - Remote; Remote; United States | $120k–140k | 6+ yrs | https://jobs.ashbyhq.com/socure/853b7571-f9d5-447f-a903-5ed5627aedeb
 2026-12-04 | Writer | Senior AI adoption lead (East) | New York City, NY; Remote; United States | $186k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6
 2026-12-04 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
-2026-12-04 | Affirm | GTM Enablement Lead | Remote US; Remote Canada | $115k–180k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222341003
 2026-12-04 | Affirm | GTM Enablement Lead | Remote Canada; Remote US | $101k–151k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222343003
+2026-12-04 | Affirm | GTM Enablement Lead | Remote US; Remote Canada | $115k–180k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222341003
 2026-12-03 | elevenlabs | GTM Enablement - Onboarding & Operations | Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2
-2026-12-03 | Spotify | Specialist, Risk Management & AI Enablement | New York, NY; US | $178k–222k | 7+ yrs | https://jobs.lever.co/spotify/654c1d8e-7dab-4463-8cba-ca0fd6dc41db
 2026-12-02 | Verkada | Technical Trainer, VCE | Remote; Texas Remote | $125k–160k | 2+ yrs | https://job-boards.greenhouse.io/verkada/jobs/5313949007
 2026-12-02 | Datadog | Curriculum Manager, Product | New York, New York, USA; New York | $95k–127k | yrs n/a | https://careers.datadoghq.com/detail/8430192/?gh_jid=8430192
-2026-12-01 | Linear | Sales Enablement | North America; Remote; United States | Not listed | 4+ yrs | https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8
-2026-12-01 | Komodo Health | Senior Customer Enablement Manager | United States; Remote (United States) | $110k–160k | yrs n/a | https://job-boards.greenhouse.io/komodohealth/jobs/8967589002
