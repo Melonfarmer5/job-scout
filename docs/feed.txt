@@ -1,7 +1,9 @@
-JOB SCOUT FEED generated 2026-12-10T01:32:54+00:00
-Checked 223 of 292 companies. 115 open matches, 17 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-11T04:27:54+00:00
+Checked 223 of 292 companies. 114 open matches, 18 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2026-12-11 | OpenAI | Strategic Enablement Lead | San Francisco; New York City; US - Remote; Remote; United States | $221k–245k | 6+ yrs | https://jobs.ashbyhq.com/openai/db1aa8c9-0d5a-4584-9b14-29532c5d39d1
+2026-12-10 | GitLab | Senior Enablement Pricing Strategist | Remote, United States; United States of America | $115k–194k | yrs n/a | https://job-boards.greenhouse.io/gitlab/jobs/8979205002
 2026-12-09 | Coinbase | Sales Enablement Manager | Remote - USA; US - Remote Zone 1 (Job Requisitions Only) | $114k–134k | 5+ yrs | https://www.coinbase.com/careers/positions/8470451?gh_jid=8470451
 2026-12-08 | OpenAI | Manager, Technical Revenue Enablement(B2B Enterprise) | San Francisco; Remote; United States | $162k–180k | yrs n/a | https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a
 2026-12-08 | Harry's | Senior Manager, Learning and Development | New York, NY; US | $140k–150k | 5+ yrs | https://job-boards.greenhouse.io/harrys/jobs/8463134
@@ -16,6 +18,5 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-04 | socure | Sales Enablement and Training Manager | United States - Remote; Remote; United States | $120k–140k | 6+ yrs | https://jobs.ashbyhq.com/socure/853b7571-f9d5-447f-a903-5ed5627aedeb
 2026-12-04 | Writer | Senior AI adoption lead (East) | New York City, NY; Remote; United States | $186k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6
 2026-12-04 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
-2026-12-04 | Affirm | GTM Enablement Lead | Remote Canada; Remote US | $101k–151k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222343003
 2026-12-04 | Affirm | GTM Enablement Lead | Remote US; Remote Canada | $115k–180k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222341003
-2026-12-03 | elevenlabs | GTM Enablement - Onboarding & Operations | Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2
+2026-12-04 | Affirm | GTM Enablement Lead | Remote Canada; Remote US | $101k–151k | 5+ yrs | https://job-boards.greenhouse.io/affirm/jobs/8222343003
