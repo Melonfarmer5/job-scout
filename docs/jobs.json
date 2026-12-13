@@ -1,9 +1,25 @@
 {
- "generated": "2026-12-12T04:17:00+00:00",
+ "generated": "2026-12-13T02:58:57+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26511,
+ "postings_scanned": 26507,
  "matches": [
+  {
+   "key": "greenhouse:Coinbase:8477646",
+   "company": "Coinbase",
+   "ats": "greenhouse",
+   "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+   "url": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646",
+   "location": "Remote - USA; US - Remote Zone 1 (Job Requisitions Only)",
+   "posted": "2026-12-12",
+   "salary_min": 148835,
+   "salary_max": 175100,
+   "salary": "$149k–175k",
+   "years": null,
+   "where": "remote-us",
+   "first_seen": "2026-12-13",
+   "fresh": true
+  },
   {
    "key": "ashby:OpenAI:42adb9a6-d2c0-4cf6-b493-44adf04cbf73",
    "company": "OpenAI",
@@ -2555,7 +2571,7 @@
   {
    "company": "Condé Nast",
    "ats": "workday",
-   "error": "HTTP 422"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Cursor (Anysphere)",
