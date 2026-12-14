@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-13T02:58:57+00:00",
+ "generated": "2026-12-14T02:31:04+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26507,
+ "postings_scanned": 26485,
  "matches": [
   {
    "key": "greenhouse:Coinbase:8477646",
@@ -274,7 +274,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-05",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Harvey:ec3d3b54-226c-450f-ac0a-842126d91309",
@@ -290,7 +290,7 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-12-07",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Writer:7a54d709-5f21-495e-ab8c-64aff82142e6",
@@ -1786,13 +1786,13 @@
    "ats": "greenhouse",
    "title": "Senior Customer Enablement AI Programs Manager",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8194599002",
-   "location": "United States; New York City, New York",
+   "location": "United States; Remote - Washington D.C.",
    "posted": "2025-10-10",
    "salary_min": 93900,
    "salary_max": 161350,
    "salary": "$94k–161k",
    "years": 6,
-   "where": "nyc",
+   "where": "remote-us",
    "first_seen": "",
    "fresh": false
   },
