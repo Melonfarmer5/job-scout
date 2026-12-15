@@ -1,20 +1,20 @@
-JOB SCOUT FEED generated 2026-12-14T02:31:04+00:00
-Checked 223 of 292 companies. 115 open matches, 16 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-15T08:43:28+00:00
+Checked 223 of 292 companies. 113 open matches, 16 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2026-12-14 | Verizon | Senior Project Manager - Space & Power Enablement & Delivery | Basking Ridge, New Jersey; Alpharetta, Georgia; Ashburn, Virginia; Irving, Texas; Temple Terrace, Florida; New York, New York; United States of America | $98k–188k | yrs n/a | https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Basking-Ridge-New-Jersey/Senior-Project-Manager---Space---Power-Enablement---Delivery_R-1104883
+2026-12-14 | Verizon | Senior Project Manager - Hyperscaler Enablement & Delivery | Basking Ridge, New Jersey; Alpharetta, Georgia; Ashburn, Virginia; Irving, Texas; Temple Terrace, Florida; New York, New York; United States of America | $98k–188k | yrs n/a | https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Basking-Ridge-New-Jersey/Senior-Project-Manager---Hyperscaler-Enablement---Delivery_R-1104882
+2026-12-14 | Perplexity | Program Manager, Onboarding & Learning | San Francisco; Remote; United States | $130k–180k | 5+ yrs | https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c
+2026-12-14 | Equinox | Manager in Training - Personal Training, New York City | New York, NY, United States | Not listed | yrs n/a | https://jobs.smartrecruiters.com/Equinox/744000167028057-manager-in-training-personal-training-new-york-city
+2026-12-14 | Anthropic | Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility) | San Francisco, CA | New York City, NY; New York City, NY | $315k–380k | 5+ yrs | https://job-boards.greenhouse.io/anthropic/jobs/5509053008
+2026-12-14 | Anthropic | Senior Program Lead, People Experience & Enablement | San Francisco, CA | New York City, NY; San Francisco, CA | $375k | yrs n/a | https://job-boards.greenhouse.io/anthropic/jobs/5462987008
 2026-12-12 | Coinbase | Senior Technical Program Manager, Onboarding, Growth & Yield | Remote - USA; US - Remote Zone 1 (Job Requisitions Only) | $149k–175k | yrs n/a | https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646
 2026-12-11 | OpenAI | Manager, Government Enablement | Washington, DC; Remote; United States | $284k–315k | yrs n/a | https://jobs.ashbyhq.com/openai/42adb9a6-d2c0-4cf6-b493-44adf04cbf73
 2026-12-11 | OpenAI | Strategic Enablement Lead | San Francisco; New York City; Remote; United States | $221k–245k | 6+ yrs | https://jobs.ashbyhq.com/openai/db1aa8c9-0d5a-4584-9b14-29532c5d39d1
 2026-12-11 | Justworks | Knowledge Systems Manager, Customer Education | New York, New York; New York, NY | $109k–136k | yrs n/a | https://boards.greenhouse.io/justworks/jobs/8337859?gh_jid=8337859
 2026-12-11 | Cognition | GTM Onboarding Program Manager | San Francisco; New York City; United States | Not listed | yrs n/a | https://jobs.ashbyhq.com/cognition/c02a6c62-ddec-4b46-8f99-321d839da47d
 2026-12-11 | Capital One | Manager, Product Management, Backoffice Enablement | New York, NY; McLean, VA; Chicago, IL; United States of America | $150k–205k | 3+ yrs | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Product-Management--Backoffice-Enablement_R1007001
-2026-12-10 | GitLab | Senior Enablement Pricing Strategist | Remote, United States; United States of America | $115k–194k | yrs n/a | https://job-boards.greenhouse.io/gitlab/jobs/8979205002
-2026-12-09 | Coinbase | Sales Enablement Manager | Remote - USA; US - Remote Zone 1 (Job Requisitions Only) | $114k–134k | 5+ yrs | https://www.coinbase.com/careers/positions/8470451?gh_jid=8470451
+2026-12-09 | Coinbase | Sales Enablement Manager | Remote - USA; US - Remote Zone 3 (Job Requisitions Only) | $114k–134k | 5+ yrs | https://www.coinbase.com/careers/positions/8470451?gh_jid=8470451
 2026-12-08 | OpenAI | Manager, Technical Revenue Enablement(B2B Enterprise) | San Francisco; Remote; United States | $162k–180k | yrs n/a | https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a
 2026-12-08 | Harry's | Senior Manager, Learning and Development | New York, NY; US | $140k–150k | 5+ yrs | https://job-boards.greenhouse.io/harrys/jobs/8463134
 2026-12-08 | Chime | Senior Manager, Learning Programs & Training Delivery | Remote, USA; Remote - US | $170k–235k | yrs n/a | https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002
-2026-12-07 | Reddit | Program Manager, Learning Management Systems (LMS) | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Chicago; Los Angeles; New York; San Francisco | $123k–172k | 5+ yrs | https://job-boards.greenhouse.io/reddit/jobs/8411902
-2026-12-07 | Equinox | Spring 2027 Instructor Training Program - Westchester / Connecticut | Rye Brook, NY, United States | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165761752-spring-2027-instructor-training-program-westchester-connecticut
-2026-12-07 | Equinox | Spring 2027 Instructor Training Program - New York City | New York, NY, United States; Remote | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165763769-spring-2027-instructor-training-program-new-york-city
-2026-12-07 | Equinox | Spring 2027 Instructor Training Program - Long Island | Roslyn, NY, United States | Not listed | 2+ yrs | https://jobs.smartrecruiters.com/Equinox/744000165763559-spring-2027-instructor-training-program-long-island
-2026-12-07 | Anthropic | Partner Enablement Manager GSI | San Francisco, CA | New York City, NY; Remote-Friendly US (Travel Required) | $270k–310k | 7+ yrs | https://job-boards.greenhouse.io/anthropic/jobs/5504262008
