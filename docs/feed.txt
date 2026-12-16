@@ -1,7 +1,9 @@
-JOB SCOUT FEED generated 2026-12-16T05:03:38+00:00
-Checked 223 of 292 companies. 113 open matches, 16 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-16T20:19:30+00:00
+Checked 223 of 292 companies. 114 open matches, 18 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2026-12-16 | Toast | Manager, Training Delivery | Remote; Remote - USA | $117k–238k | yrs n/a | https://careers.toasttab.com/jobs?gh_jid=8406832
+2026-12-16 | Oscar Health | Manager, Talent Development | New York, New York, United States; New York, NY | $123k–162k | 4+ yrs | https://oscarhealth.com/careers/jobs?gh_jid=8484128
 2026-12-15 | Toast | Onboarding Consultant III, Enterprise Hotels | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8477194
 2026-12-15 | Toast | Onboarding Consultant III, Enterprise Restaurants | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8477183
 2026-12-15 | Harvey | Learning Experience Designer, Agentic Content | San Francisco; Remote; USA | $112k–154k | yrs n/a | https://jobs.ashbyhq.com/harvey/f180ceaf-bf24-4cd0-9cd8-49086b577ebd

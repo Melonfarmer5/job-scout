@@ -1,9 +1,41 @@
 {
- "generated": "2026-12-16T05:03:38+00:00",
+ "generated": "2026-12-16T20:19:30+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26310,
+ "postings_scanned": 26298,
  "matches": [
+  {
+   "key": "greenhouse:Toast:8406832",
+   "company": "Toast",
+   "ats": "greenhouse",
+   "title": "Manager, Training Delivery",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8406832",
+   "location": "Remote; Remote - USA",
+   "posted": "2026-12-16",
+   "salary_min": 117000,
+   "salary_max": 238000,
+   "salary": "$117k–238k",
+   "years": null,
+   "where": "remote-us",
+   "first_seen": "2026-12-16",
+   "fresh": true
+  },
+  {
+   "key": "greenhouse:Oscar Health:8484128",
+   "company": "Oscar Health",
+   "ats": "greenhouse",
+   "title": "Manager, Talent Development",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484128",
+   "location": "New York, New York, United States; New York, NY",
+   "posted": "2026-12-16",
+   "salary_min": 123372,
+   "salary_max": 161925,
+   "salary": "$123k–162k",
+   "years": 4,
+   "where": "nyc",
+   "first_seen": "2026-12-16",
+   "fresh": true
+  },
   {
    "key": "greenhouse:Toast:8477194",
    "company": "Toast",
@@ -261,22 +293,6 @@
    "fresh": true
   },
   {
-   "key": "ashby:OpenAI:c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
-   "company": "OpenAI",
-   "ats": "ashby",
-   "title": "Manager, Technical Revenue Enablement(B2B Enterprise)",
-   "url": "https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
-   "location": "San Francisco; Remote; United States",
-   "posted": "2026-12-08",
-   "salary_min": 162000,
-   "salary_max": 180000,
-   "salary": "$162k–180k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "2026-12-08",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Harry's:8463134",
    "company": "Harry's",
    "ats": "greenhouse",
@@ -405,22 +421,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8222341003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "GTM Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222341003",
-   "location": "Remote US; Remote Canada",
-   "posted": "2026-12-04",
-   "salary_min": 115000,
-   "salary_max": 180000,
-   "salary": "$115k–180k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "2026-12-04",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8222343003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -434,6 +434,22 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-12-05",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8222341003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "GTM Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222341003",
+   "location": "Remote US; Remote Canada",
+   "posted": "2026-12-04",
+   "salary_min": 115000,
+   "salary_max": 180000,
+   "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "2026-12-04",
    "fresh": false
   },
   {
@@ -805,6 +821,22 @@
    "fresh": false
   },
   {
+   "key": "greenhouse:Navan:8369935",
+   "company": "Navan",
+   "ats": "greenhouse",
+   "title": "Manager - North America Field Enablement",
+   "url": "https://navan.com/careers/openings?gh_jid=8369935",
+   "location": "New York, NY; New York City",
+   "posted": "2026-11-10",
+   "salary_min": 105000,
+   "salary_max": 210000,
+   "salary": "$105k–210k",
+   "years": 5,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
    "key": "greenhouse:Chime:8928783002",
    "company": "Chime",
    "ats": "greenhouse",
@@ -837,12 +869,12 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373965",
+   "key": "greenhouse:Braze:8337945",
    "company": "Braze",
    "ats": "greenhouse",
    "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
-   "location": "San Francisco; New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
+   "location": "New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -853,12 +885,12 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8337945",
+   "key": "greenhouse:Braze:8373965",
    "company": "Braze",
    "ats": "greenhouse",
    "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
-   "location": "New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
+   "location": "San Francisco; New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -1365,22 +1397,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:The New York Times:4741033005",
-   "company": "The New York Times",
-   "ats": "greenhouse",
-   "title": "Manager,  AI Strategy & Enablement",
-   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4741033005",
-   "location": "New York, NY",
-   "posted": "2026-10-06",
-   "salary_min": 110000,
-   "salary_max": 120000,
-   "salary": "$110k–120k",
-   "years": 4,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Databricks:8843892002",
    "company": "Databricks",
    "ats": "greenhouse",
@@ -1610,7 +1626,7 @@
    "ats": "greenhouse",
    "title": "Field Enablement Manager, Emerging Business & LATAM",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8701065002",
-   "location": "United States; Remote - Washington",
+   "location": "United States; Remote - Texas",
    "posted": "2026-08-18",
    "salary_min": 116900,
    "salary_max": 200850,
