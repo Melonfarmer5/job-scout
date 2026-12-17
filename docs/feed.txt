@@ -1,7 +1,10 @@
-JOB SCOUT FEED generated 2026-12-16T20:19:30+00:00
-Checked 223 of 292 companies. 114 open matches, 18 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-17T03:17:58+00:00
+Checked 223 of 292 companies. 113 open matches, 22 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2026-12-16 | Writer | Senior AI adoption lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $167k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/6ad84288-ed0d-4d60-b00a-9e549dd90968
+2026-12-16 | Writer | Senior AI transformation lead (Central) | Chicago, IL; Austin, TX; Remote; United States | $184k–225k | yrs n/a | https://jobs.ashbyhq.com/WRITER/92aff9c5-d635-4183-a1f3-709e785e8156
+2026-12-16 | Toast | Enterprise Onboarding Consultant III, Sports & Entertainment | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8496338
 2026-12-16 | Toast | Manager, Training Delivery | Remote; Remote - USA | $117k–238k | yrs n/a | https://careers.toasttab.com/jobs?gh_jid=8406832
 2026-12-16 | Oscar Health | Manager, Talent Development | New York, New York, United States; New York, NY | $123k–162k | 4+ yrs | https://oscarhealth.com/careers/jobs?gh_jid=8484128
 2026-12-15 | Toast | Onboarding Consultant III, Enterprise Hotels | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8477194
@@ -13,6 +16,7 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-14 | Verizon | Senior Project Manager - Hyperscaler Enablement & Delivery | Basking Ridge, New Jersey; Alpharetta, Georgia; Ashburn, Virginia; Irving, Texas; Temple Terrace, Florida; New York, New York; United States of America | $98k–188k | yrs n/a | https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Basking-Ridge-New-Jersey/Senior-Project-Manager---Hyperscaler-Enablement---Delivery_R-1104882
 2026-12-14 | Perplexity | Program Manager, Onboarding & Learning | San Francisco; Remote; United States | $130k–180k | 5+ yrs | https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c
 2026-12-14 | Equinox | Manager in Training - Personal Training, New York City | New York, NY, United States | Not listed | yrs n/a | https://jobs.smartrecruiters.com/Equinox/744000167028057-manager-in-training-personal-training-new-york-city
+2026-12-14 | Anthropic | Lead, Talent Development & Enablement | San Francisco, CA | New York City, NY; San Francisco, CA | $240k–295k | yrs n/a | https://job-boards.greenhouse.io/anthropic/jobs/5462987008
 2026-12-14 | Anthropic | Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility) | San Francisco, CA | New York City, NY; New York City, NY | $315k–380k | 5+ yrs | https://job-boards.greenhouse.io/anthropic/jobs/5509053008
 2026-12-12 | Coinbase | Senior Technical Program Manager, Onboarding, Growth & Yield | Remote - USA; US - Remote Zone 1 (Job Requisitions Only) | $149k–175k | yrs n/a | https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646
 2026-12-11 | OpenAI | Manager, Government Enablement | Washington, DC; Remote; United States | $284k–315k | yrs n/a | https://jobs.ashbyhq.com/openai/42adb9a6-d2c0-4cf6-b493-44adf04cbf73
