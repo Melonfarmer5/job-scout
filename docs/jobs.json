@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T21:18:55+00:00",
+ "generated": "2026-12-18T02:24:44+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26281,
+ "postings_scanned": 26230,
  "matches": [
   {
    "key": "workday:Verizon:Senior-Project-Manager---Hyperscaler-Enablement---Delivery_R-1104882",
@@ -885,12 +885,12 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8337945",
+   "key": "greenhouse:Braze:8373965",
    "company": "Braze",
    "ats": "greenhouse",
    "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
-   "location": "New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
+   "location": "San Francisco; New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -917,12 +917,12 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373965",
+   "key": "greenhouse:Braze:8337945",
    "company": "Braze",
    "ats": "greenhouse",
    "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
-   "location": "San Francisco; New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
+   "location": "New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -1237,22 +1237,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009629003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003",
-   "location": "Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 146000,
-   "salary_max": 225000,
-   "salary": "$146k–225k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009631003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1263,6 +1247,22 @@
    "salary_min": 128000,
    "salary_max": 188000,
    "salary": "$128k–188k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009629003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003",
+   "location": "Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 146000,
+   "salary_max": 225000,
+   "salary": "$146k–225k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1799,6 +1799,21 @@
  ],
  "skipped": [
   {
+   "key": "greenhouse:Toast:8486316",
+   "company": "Toast",
+   "ats": "greenhouse",
+   "title": "Onboarding Consultant I, SMB MLO (Spanish)",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8486316",
+   "location": "Remote, US; Remote - USA",
+   "posted": "2026-12-17",
+   "salary_min": 55000,
+   "salary_max": 80000,
+   "salary": "$55k–80k",
+   "years": 3,
+   "where": "remote-us",
+   "reason": "Pay too low (tops out at $80k)"
+  },
+  {
    "key": "workday:Cerity Partners:Director-of-Wealth-Management-Training---Development_R1112",
    "company": "Cerity Partners",
    "ats": "workday",
@@ -1811,6 +1826,21 @@
    "salary": "$150k–200k",
    "years": 5,
    "where": "nyc",
+   "reason": "Too senior (title says Director)"
+  },
+  {
+   "key": "greenhouse:Affirm:8238129003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Senior Director, Revenue Enablement",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8238129003",
+   "location": "Remote US",
+   "posted": "2026-12-17",
+   "salary_min": 253000,
+   "salary_max": 355000,
+   "salary": "$253k–355k",
+   "years": 12,
+   "where": "remote-us",
    "reason": "Too senior (title says Director)"
   },
   {
@@ -2159,21 +2189,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359309",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
-   "location": "Mexico City, Mexico; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359307",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -2184,6 +2199,21 @@
    "salary_min": 109000,
    "salary_max": 136000,
    "salary": "$109k–136k",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359309",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
+   "location": "Mexico City, Mexico; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"
@@ -2427,21 +2457,6 @@
    "years": null,
    "where": "nyc",
    "reason": "Pay too low (tops out at $85k)"
-  },
-  {
-   "key": "greenhouse:DoorDash:7976504",
-   "company": "DoorDash",
-   "ats": "greenhouse",
-   "title": "Director of Sales Enablement, Training & Go-to-Market",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7976504",
-   "location": "San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO; Washington D.C.; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA; San Francisco, CA",
-   "posted": "2026-06-11",
-   "salary_min": 187000,
-   "salary_max": 275000,
-   "salary": "$187k–275k",
-   "years": 12,
-   "where": "nyc",
-   "reason": "Too senior (title says Director)"
   },
   {
    "key": "lever:Veeva:001617c4-fe76-496e-8cd0-ccfba2e4de54",
