@@ -205,7 +205,7 @@
   },
   "greenhouse:Databricks:8824166002": {
    "first_seen": "",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "title": "Public Sector Field Enablement Manager",
    "company": "Databricks",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824166002"
@@ -1192,7 +1192,7 @@
   },
   "greenhouse:Komodo Health:8967589002": {
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-18",
    "title": "Senior Customer Enablement Manager",
    "company": "Komodo Health",
    "url": "https://job-boards.greenhouse.io/komodohealth/jobs/8967589002"
@@ -1553,6 +1553,13 @@
    "title": "Partner Enablement Manager (Remote EMEA)",
    "company": "n8n",
    "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79"
+  },
+  "workday:Salesforce:Senior-Sales-Enablement-Manager---Listen-Labs_JR371561": {
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "title": "Senior Sales Enablement Manager - Listen Labs",
+   "company": "Salesforce",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Senior-Sales-Enablement-Manager---Listen-Labs_JR371561"
   }
  }
 }
