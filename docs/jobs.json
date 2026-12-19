@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T02:16:15+00:00",
+ "generated": "2026-12-19T15:56:12+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26137,
+ "postings_scanned": 26131,
  "matches": [
   {
    "key": "ashby:n8n:2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
@@ -514,22 +514,6 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-12-04",
-   "fresh": false
-  },
-  {
-   "key": "ashby:elevenlabs:24710bb7-62de-48d4-82c5-748c0d8aade2",
-   "company": "elevenlabs",
-   "ats": "ashby",
-   "title": "GTM Enablement - Onboarding & Operations",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
-   "location": "Remote",
-   "posted": "2026-12-03",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": null,
-   "where": "remote?",
-   "first_seen": "2026-12-03",
    "fresh": false
   },
   {

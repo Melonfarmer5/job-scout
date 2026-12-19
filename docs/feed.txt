@@ -1,5 +1,5 @@
-JOB SCOUT FEED generated 2026-12-19T02:16:15+00:00
-Checked 223 of 292 companies. 108 open matches, 20 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-19T15:56:12+00:00
+Checked 223 of 292 companies. 107 open matches, 20 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-18 | n8n | Partner Enablement Manager (Remote EMEA) | Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece; Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79
