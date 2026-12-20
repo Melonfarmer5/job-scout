@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T20:19:46+00:00",
+ "generated": "2026-12-20T01:58:08+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26121,
+ "postings_scanned": 26125,
  "matches": [
   {
    "key": "ashby:n8n:2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
@@ -322,7 +322,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-13",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:OpenAI:42adb9a6-d2c0-4cf6-b493-44adf04cbf73",
@@ -1719,6 +1719,21 @@
  ],
  "skipped": [
   {
+   "key": "workday:Salesforce:SVP-Experience-Operations---AI-Transformation_JR371855-1",
+   "company": "Salesforce",
+   "ats": "workday",
+   "title": "SVP Experience Operations & AI Transformation",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/SVP-Experience-Operations---AI-Transformation_JR371855-1",
+   "location": "California - San Francisco; New York - New York; Washington - Seattle; Washington - Bellevue; Office - Flexible; United States of America",
+   "posted": "2026-12-19",
+   "salary_min": 361000,
+   "salary_max": 419000,
+   "salary": "$361k–419k",
+   "years": null,
+   "where": "nyc",
+   "reason": "Too senior (title says SVP)"
+  },
+  {
    "key": "workday:Cerity Partners:Director-of-Wealth-Management-Training---Development_R1112",
    "company": "Cerity Partners",
    "ats": "workday",
@@ -1777,21 +1792,6 @@
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (title says Head of)"
-  },
-  {
-   "key": "workday:Salesforce:SVP-Experience-Operations---AI-Transformation_JR371855-1",
-   "company": "Salesforce",
-   "ats": "workday",
-   "title": "SVP Experience Operations & AI Transformation",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/SVP-Experience-Operations---AI-Transformation_JR371855-1",
-   "location": "California - San Francisco; New York - New York; Washington - Seattle; Washington - Bellevue; Office - Flexible; United States of America",
-   "posted": "2026-12-11",
-   "salary_min": 361000,
-   "salary_max": 419000,
-   "salary": "$361k–419k",
-   "years": null,
-   "where": "nyc",
-   "reason": "Too senior (title says SVP)"
   },
   {
    "key": "ashby:OpenAI:651b99ff-75d5-4a4b-b58a-335dca20f5e0",
@@ -2314,21 +2314,6 @@
    "salary_min": null,
    "salary_max": null,
    "salary": "Not listed",
-   "years": null,
-   "where": "remote-us",
-   "reason": "Too senior (title says Head of)"
-  },
-  {
-   "key": "ashby:Notion:98bb09a8-2fdf-4c12-84dd-8568553159d8",
-   "company": "Notion",
-   "ats": "ashby",
-   "title": "Head of Onboarding & Enablement Programs",
-   "url": "https://jobs.ashbyhq.com/notion/98bb09a8-2fdf-4c12-84dd-8568553159d8",
-   "location": "San Francisco, California; Remote; United States",
-   "posted": "2026-09-01",
-   "salary_min": 220000,
-   "salary_max": 275000,
-   "salary": "$220k–275k",
    "years": null,
    "where": "remote-us",
    "reason": "Too senior (title says Head of)"

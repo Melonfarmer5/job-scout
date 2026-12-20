@@ -1,5 +1,5 @@
-JOB SCOUT FEED generated 2026-12-19T20:19:46+00:00
-Checked 223 of 292 companies. 107 open matches, 20 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-20T01:58:08+00:00
+Checked 223 of 292 companies. 107 open matches, 19 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-18 | n8n | Partner Enablement Manager (Remote EMEA) | Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece; Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79
@@ -21,4 +21,3 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-14 | Equinox | Manager in Training - Personal Training, New York City | New York, NY, United States | Not listed | yrs n/a | https://jobs.smartrecruiters.com/Equinox/744000167028057-manager-in-training-personal-training-new-york-city
 2026-12-14 | Anthropic | Lead, Talent Development & Enablement | San Francisco, CA | New York City, NY; San Francisco, CA | $240k–295k | yrs n/a | https://job-boards.greenhouse.io/anthropic/jobs/5462987008
 2026-12-14 | Anthropic | Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility) | San Francisco, CA | New York City, NY; New York City, NY | $315k–380k | 5+ yrs | https://job-boards.greenhouse.io/anthropic/jobs/5509053008
-2026-12-12 | Coinbase | Senior Technical Program Manager, Onboarding, Growth & Yield | Remote - USA; US - Remote Zone 1 (Job Requisitions Only) | $149k–175k | yrs n/a | https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646
