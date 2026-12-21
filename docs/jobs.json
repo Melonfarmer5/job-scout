@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T02:12:48+00:00",
+ "generated": "2026-12-21T20:17:08+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26097,
+ "postings_scanned": 26036,
  "matches": [
   {
    "key": "ashby:n8n:2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
@@ -10,7 +10,7 @@
    "ats": "ashby",
    "title": "Partner Enablement Manager (Remote EMEA)",
    "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
-   "location": "Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece; Remote",
+   "location": "United Kingdom; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Germany; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; Croatia; Spain; Greece; Remote",
    "posted": "2026-12-18",
    "salary_min": null,
    "salary_max": null,
@@ -114,22 +114,6 @@
    "years": 6,
    "where": "remote-us",
    "first_seen": "2026-12-17",
-   "fresh": true
-  },
-  {
-   "key": "greenhouse:Toast:8406832",
-   "company": "Toast",
-   "ats": "greenhouse",
-   "title": "Senior Manager, Training Delivery",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8406832",
-   "location": "Remote; Remote - USA",
-   "posted": "2026-12-16",
-   "salary_min": 117000,
-   "salary_max": 238000,
-   "salary": "$117k–238k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "2026-12-16",
    "fresh": true
   },
   {
@@ -485,22 +469,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8222341003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "GTM Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222341003",
-   "location": "Remote US; Remote Canada",
-   "posted": "2026-12-04",
-   "salary_min": 115000,
-   "salary_max": 180000,
-   "salary": "$115k–180k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "2026-12-04",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8222343003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -514,6 +482,22 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-12-05",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8222341003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "GTM Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222341003",
+   "location": "Remote US; Remote Canada",
+   "posted": "2026-12-04",
+   "salary_min": 115000,
+   "salary_max": 180000,
+   "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "2026-12-04",
    "fresh": false
   },
   {
@@ -917,22 +901,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8337945",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
-   "location": "New York City",
-   "posted": "2026-11-10",
-   "salary_min": 101000,
-   "salary_max": 160000,
-   "salary": "$101k–160k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Braze:8373990",
    "company": "Braze",
    "ats": "greenhouse",
@@ -943,6 +911,22 @@
    "salary_min": 96000,
    "salary_max": 150000,
    "salary": "$96k–150k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Braze:8337945",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
+   "location": "New York City",
+   "posted": "2026-11-10",
+   "salary_min": 101000,
+   "salary_max": 160000,
+   "salary": "$101k–160k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -1233,22 +1217,6 @@
    "salary": "$146k–225k",
    "years": 7,
    "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "greenhouse:Justworks:8265612",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, Customer Onboarding",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8265612?gh_jid=8265612",
-   "location": "New York, New York; New York, NY",
-   "posted": "2026-10-26",
-   "salary_min": 109000,
-   "salary_max": 136000,
-   "salary": "$109k–136k",
-   "years": null,
-   "where": "nyc",
    "first_seen": "",
    "fresh": false
   },
@@ -1754,7 +1722,7 @@
    "ats": "greenhouse",
    "title": "Onboarding Consultant I, SMB MLO (Spanish)",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8486316",
-   "location": "Remote, US; Remote - USA",
+   "location": "Remote, US; Field Position - USA",
    "posted": "2026-12-17",
    "salary_min": 55000,
    "salary_max": 80000,
@@ -1792,21 +1760,6 @@
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (title says Head of)"
-  },
-  {
-   "key": "ashby:OpenAI:651b99ff-75d5-4a4b-b58a-335dca20f5e0",
-   "company": "OpenAI",
-   "ats": "ashby",
-   "title": "Manager, Strategic Enablement Leads",
-   "url": "https://jobs.ashbyhq.com/openai/651b99ff-75d5-4a4b-b58a-335dca20f5e0",
-   "location": "San Francisco; New York City; Remote; United States",
-   "posted": "2026-12-11",
-   "salary_min": 284000,
-   "salary_max": 315000,
-   "salary": "$284k–315k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
   },
   {
    "key": "ashby:Cognition:3733361a-50eb-4766-aa75-ed3ee7f46a21",
@@ -2094,21 +2047,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359309",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
-   "location": "Mexico City, Mexico; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359307",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -2119,6 +2057,21 @@
    "salary_min": 109000,
    "salary_max": 136000,
    "salary": "$109k–136k",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359309",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
+   "location": "Mexico City, Mexico; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"
@@ -2182,6 +2135,21 @@
    "years": null,
    "where": "nyc",
    "reason": "Too senior (title says VP)"
+  },
+  {
+   "key": "greenhouse:Twilio:8348199",
+   "company": "Twilio",
+   "ats": "greenhouse",
+   "title": "Principal Manager, Procurement Enablement & Contingent Workforce",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8348199",
+   "location": "Remote - US",
+   "posted": "2026-11-02",
+   "salary_min": 144800,
+   "salary_max": 191600,
+   "salary": "$145k–192k",
+   "years": 12,
+   "where": "remote-us",
+   "reason": "Too senior (title says Principal)"
   },
   {
    "key": "ashby:airwallex:3b77ef83-5a92-45e2-b70f-b1c7be7685c5",
