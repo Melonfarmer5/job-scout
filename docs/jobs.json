@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T20:17:08+00:00",
+ "generated": "2026-12-22T03:57:24+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 26036,
+ "postings_scanned": 26021,
  "matches": [
   {
    "key": "ashby:n8n:2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
@@ -186,7 +186,7 @@
    "ats": "ashby",
    "title": "Learning Experience Designer, Agentic Content",
    "url": "https://jobs.ashbyhq.com/harvey/fb47e267-ce85-4fcd-9bbe-bda79afd341b",
-   "location": "New York; USA",
+   "location": "New York; Remote; USA",
    "posted": "2026-12-15",
    "salary_min": 112000,
    "salary_max": 154000,
@@ -226,7 +226,7 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-12-15",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Perplexity:c7d42b93-1bf9-42bb-a659-1bfdcb4e749c",
@@ -242,7 +242,7 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-12-15",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "smartrecruiters:Equinox:744000167028057",
@@ -258,23 +258,7 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-12-15",
-   "fresh": true
-  },
-  {
-   "key": "greenhouse:Anthropic:5462987008",
-   "company": "Anthropic",
-   "ats": "greenhouse",
-   "title": "Lead, Talent Development & Enablement",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008",
-   "location": "San Francisco, CA | New York City, NY; San Francisco, CA",
-   "posted": "2026-12-14",
-   "salary_min": 240000,
-   "salary_max": 295000,
-   "salary": "$240k–295k",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "2026-12-15",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Anthropic:5509053008",
@@ -290,7 +274,7 @@
    "years": 5,
    "where": "nyc",
    "first_seen": "2026-12-15",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Coinbase:8477646",
@@ -469,22 +453,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8222343003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "GTM Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222343003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-12-04",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "2026-12-05",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8222341003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -498,6 +466,22 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-12-04",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8222343003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "GTM Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222343003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-12-04",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "2026-12-05",
    "fresh": false
   },
   {
@@ -1189,22 +1173,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009631003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 128000,
-   "salary_max": 188000,
-   "salary": "$128k–188k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009629003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1215,6 +1183,22 @@
    "salary_min": 146000,
    "salary_max": 225000,
    "salary": "$146k–225k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009631003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 128000,
+   "salary_max": 188000,
+   "salary": "$128k–188k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1413,38 +1397,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Databricks:8806815002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Program Manager, Scaled Customer Education",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8806815002",
-   "location": "United States; Remote - California",
-   "posted": "2026-09-15",
-   "salary_min": 115000,
-   "salary_max": 197550,
-   "salary": "$115k–198k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "2026-12-16",
-   "fresh": false
-  },
-  {
-   "key": "ashby:Notion:6f7c5ae6-9632-4436-8b1c-a1e4c1050633",
-   "company": "Notion",
-   "ats": "ashby",
-   "title": "Technical Education Specialist",
-   "url": "https://jobs.ashbyhq.com/notion/6f7c5ae6-9632-4436-8b1c-a1e4c1050633",
-   "location": "New York, New York; Remote; United States",
-   "posted": "2026-09-11",
-   "salary_min": 135000,
-   "salary_max": 180000,
-   "salary": "$135k–180k",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Stripe:8173467",
    "company": "Stripe",
    "ats": "greenhouse",
@@ -1477,22 +1429,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:7860705003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-08-24",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:7860703003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1503,6 +1439,22 @@
    "salary_min": 115000,
    "salary_max": 180000,
    "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:7860705003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-08-24",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
    "years": 5,
    "where": "remote-us",
    "first_seen": "",
@@ -1589,22 +1541,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Databricks:8548502002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Lead Technical Enablement Specialist, Field Capability & Readiness",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8548502002",
-   "location": "United States; Remote - Texas",
-   "posted": "2026-05-26",
-   "salary_min": 137100,
-   "salary_max": 235750,
-   "salary": "$137k–236k",
-   "years": 6,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:EliseAI:e72e295c-0e4e-4465-92bd-70f5ff4e743e",
    "company": "EliseAI",
    "ats": "ashby",
@@ -1686,6 +1622,21 @@
   }
  ],
  "skipped": [
+  {
+   "key": "greenhouse:Twilio:8430759",
+   "company": "Twilio",
+   "ats": "greenhouse",
+   "title": "Senior Director, GTM Enablement",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8430759",
+   "location": "Remote - US",
+   "posted": "2026-12-21",
+   "salary_min": 211920,
+   "salary_max": 280530,
+   "salary": "$212k–281k",
+   "years": null,
+   "where": "remote-us",
+   "reason": "Too senior (title says Director)"
+  },
   {
    "key": "workday:Salesforce:SVP-Experience-Operations---AI-Transformation_JR371855-1",
    "company": "Salesforce",
@@ -2047,21 +1998,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359307",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
-   "location": "New York, New York; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": 109000,
-   "salary_max": 136000,
-   "salary": "$109k–136k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359309",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -2072,6 +2008,21 @@
    "salary_min": null,
    "salary_max": null,
    "salary": "Not listed",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359307",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
+   "location": "New York, New York; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": 109000,
+   "salary_max": 136000,
+   "salary": "$109k–136k",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"

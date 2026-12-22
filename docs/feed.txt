@@ -1,5 +1,5 @@
-JOB SCOUT FEED generated 2026-12-21T20:17:08+00:00
-Checked 223 of 292 companies. 105 open matches, 18 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-22T03:57:24+00:00
+Checked 223 of 292 companies. 101 open matches, 13 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-18 | n8n | Partner Enablement Manager (Remote EMEA) | United Kingdom; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Germany; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; Croatia; Spain; Greece; Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79
@@ -13,10 +13,5 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-15 | Toast | Onboarding Consultant III, Enterprise Hotels | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8477194
 2026-12-15 | Toast | Onboarding Consultant III, Enterprise Restaurants | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8477183
 2026-12-15 | Harvey | Learning Experience Designer, Agentic Content | San Francisco; Remote; USA | $112k–154k | yrs n/a | https://jobs.ashbyhq.com/harvey/f180ceaf-bf24-4cd0-9cd8-49086b577ebd
-2026-12-15 | Harvey | Learning Experience Designer, Agentic Content | New York; USA | $112k–154k | yrs n/a | https://jobs.ashbyhq.com/harvey/fb47e267-ce85-4fcd-9bbe-bda79afd341b
+2026-12-15 | Harvey | Learning Experience Designer, Agentic Content | New York; Remote; USA | $112k–154k | yrs n/a | https://jobs.ashbyhq.com/harvey/fb47e267-ce85-4fcd-9bbe-bda79afd341b
 2026-12-15 | Anthropic | Scaled Adoption Manager | San Francisco, CA | New York City, NY; New York City, NY; San Francisco, CA | $152k–265k | yrs n/a | https://job-boards.greenhouse.io/anthropic/jobs/5510792008
-2026-12-14 | Verizon | Senior Project Manager - Space & Power Enablement & Delivery | Basking Ridge, New Jersey; Alpharetta, Georgia; Ashburn, Virginia; Irving, Texas; Temple Terrace, Florida; New York, New York; United States of America | $98k–188k | yrs n/a | https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Basking-Ridge-New-Jersey/Senior-Project-Manager---Space---Power-Enablement---Delivery_R-1104883
-2026-12-14 | Perplexity | Program Manager, Onboarding & Learning | San Francisco; Remote; United States | $130k–180k | 5+ yrs | https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c
-2026-12-14 | Equinox | Manager in Training - Personal Training, New York City | New York, NY, United States | Not listed | yrs n/a | https://jobs.smartrecruiters.com/Equinox/744000167028057-manager-in-training-personal-training-new-york-city
-2026-12-14 | Anthropic | Lead, Talent Development & Enablement | San Francisco, CA | New York City, NY; San Francisco, CA | $240k–295k | yrs n/a | https://job-boards.greenhouse.io/anthropic/jobs/5462987008
-2026-12-14 | Anthropic | Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility) | San Francisco, CA | New York City, NY; New York City, NY | $315k–380k | 5+ yrs | https://job-boards.greenhouse.io/anthropic/jobs/5509053008
