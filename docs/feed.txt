@@ -1,10 +1,10 @@
-JOB SCOUT FEED generated 2026-12-22T03:57:24+00:00
-Checked 223 of 292 companies. 101 open matches, 13 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-22T17:59:36+00:00
+Checked 223 of 292 companies. 100 open matches, 13 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2026-12-22 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
 2026-12-18 | n8n | Partner Enablement Manager (Remote EMEA) | United Kingdom; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Germany; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; Croatia; Spain; Greece; Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79
 2026-12-18 | Salesforce | Senior Sales Enablement Manager - Listen Labs | New York - New York; California - San Francisco; Office - Flexible; United States of America | $143k–237k | 4+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Senior-Sales-Enablement-Manager---Listen-Labs_JR371561
-2026-12-17 | Verizon | Senior Project Manager - Hyperscaler Enablement & Delivery | Basking Ridge, New Jersey; Alpharetta, Georgia; Ashburn, Virginia; Irving, Texas; Temple Terrace, Florida; New York, New York; United States of America | $98k–188k | yrs n/a | https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Basking-Ridge-New-Jersey/Senior-Project-Manager---Hyperscaler-Enablement---Delivery_R-1104882
 2026-12-17 | Stripe | AI Transformation Lead, Marketing | Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada; US | Not listed | 5+ yrs | https://stripe.com/jobs/search?gh_jid=8499408
 2026-12-16 | Writer | Senior AI adoption lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $167k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/6ad84288-ed0d-4d60-b00a-9e549dd90968
 2026-12-16 | Writer | Senior AI transformation lead (Central) | Chicago, IL; Austin, TX; Remote; United States | $184k–225k | yrs n/a | https://jobs.ashbyhq.com/WRITER/92aff9c5-d635-4183-a1f3-709e785e8156
