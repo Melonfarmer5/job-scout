@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T17:59:36+00:00",
+ "generated": "2026-12-23T03:22:10+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 25952,
+ "postings_scanned": 25940,
  "matches": [
   {
    "key": "workday:Salesforce:Qualified-Success-Architect--University_JR352007",
@@ -146,7 +146,7 @@
    "years": 6,
    "where": "remote-us",
    "first_seen": "2026-12-16",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Toast:8477183",
@@ -162,7 +162,7 @@
    "years": 6,
    "where": "remote-us",
    "first_seen": "2026-12-16",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Harvey:f180ceaf-bf24-4cd0-9cd8-49086b577ebd",
@@ -178,7 +178,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-16",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Harvey:fb47e267-ce85-4fcd-9bbe-bda79afd341b",
@@ -194,7 +194,7 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-12-16",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Anthropic:5510792008",
@@ -210,7 +210,7 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-12-16",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Perplexity:c7d42b93-1bf9-42bb-a659-1bfdcb4e749c",
@@ -418,22 +418,6 @@
    "years": null,
    "where": "nyc",
    "first_seen": "2026-12-07",
-   "fresh": false
-  },
-  {
-   "key": "ashby:Writer:7a54d709-5f21-495e-ab8c-64aff82142e6",
-   "company": "Writer",
-   "ats": "ashby",
-   "title": "Senior AI adoption lead (East)",
-   "url": "https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6",
-   "location": "New York City, NY; Remote; United States",
-   "posted": "2026-12-04",
-   "salary_min": 186000,
-   "salary_max": 219000,
-   "salary": "$186k–219k",
-   "years": null,
-   "where": "nyc",
-   "first_seen": "2026-12-04",
    "fresh": false
   },
   {
@@ -917,22 +901,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Zocdoc:8346399",
-   "company": "Zocdoc",
-   "ats": "greenhouse",
-   "title": "Revenue Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8346399",
-   "location": "New York, NY; USA Remote; New York",
-   "posted": "2026-11-06",
-   "salary_min": 113000,
-   "salary_max": 152900,
-   "salary": "$113k–153k",
-   "years": 5,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Twitch:8931194002",
    "company": "Twitch",
    "ats": "greenhouse",
@@ -1290,7 +1258,7 @@
    "ats": "greenhouse",
    "title": "GTM Product Enablement Lead",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824179002",
-   "location": "United States; Remote - Georgia",
+   "location": "United States; Remote - California",
    "posted": "2026-10-06",
    "salary_min": 137100,
    "salary_max": 235750,
@@ -1378,6 +1346,22 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Databricks:8806815002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Program Manager, Scaled Customer Education",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8806815002",
+   "location": "United States; Remote - California",
+   "posted": "2026-09-15",
+   "salary_min": 115000,
+   "salary_max": 197550,
+   "salary": "$115k–198k",
+   "years": null,
+   "where": "remote-us",
+   "first_seen": "2026-12-16",
    "fresh": false
   },
   {
@@ -1682,21 +1666,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Reddit:8403042",
-   "company": "Reddit",
-   "ats": "greenhouse",
-   "title": "Global Head of Partner Enablement",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8403042",
-   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Chicago; London; Los Angeles; New York; San Francisco",
-   "posted": "2026-12-15",
-   "salary_min": 210800,
-   "salary_max": 295200,
-   "salary": "$211k–295k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (title says Head of)"
-  },
-  {
    "key": "greenhouse:Reddit:8487952",
    "company": "Reddit",
    "ats": "greenhouse",
@@ -1707,6 +1676,21 @@
    "salary_min": null,
    "salary_max": null,
    "salary": "Not listed",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (title says Head of)"
+  },
+  {
+   "key": "greenhouse:Reddit:8403042",
+   "company": "Reddit",
+   "ats": "greenhouse",
+   "title": "Global Head of Partner Enablement",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8403042",
+   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Chicago; London; Los Angeles; New York; San Francisco",
+   "posted": "2026-12-15",
+   "salary_min": 210800,
+   "salary_max": 295200,
+   "salary": "$211k–295k",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (title says Head of)"
@@ -1997,21 +1981,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359309",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
-   "location": "Mexico City, Mexico; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359307",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -2022,6 +1991,21 @@
    "salary_min": 109000,
    "salary_max": 136000,
    "salary": "$109k–136k",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359309",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
+   "location": "Mexico City, Mexico; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"

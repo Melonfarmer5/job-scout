@@ -1,5 +1,5 @@
-JOB SCOUT FEED generated 2026-12-22T17:59:36+00:00
-Checked 223 of 292 companies. 100 open matches, 13 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-23T03:22:10+00:00
+Checked 223 of 292 companies. 99 open matches, 8 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-22 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
@@ -10,8 +10,3 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-16 | Writer | Senior AI transformation lead (Central) | Chicago, IL; Austin, TX; Remote; United States | $184k–225k | yrs n/a | https://jobs.ashbyhq.com/WRITER/92aff9c5-d635-4183-a1f3-709e785e8156
 2026-12-16 | Toast | Enterprise Onboarding Consultant III, Sports & Entertainment | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8496338
 2026-12-16 | Oscar Health | Manager, Talent Development | New York, New York, United States; New York, NY | $123k–162k | 4+ yrs | https://oscarhealth.com/careers/jobs?gh_jid=8484128
-2026-12-15 | Toast | Onboarding Consultant III, Enterprise Hotels | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8477194
-2026-12-15 | Toast | Onboarding Consultant III, Enterprise Restaurants | Remote, US; Field Position - USA | $73k–149k | 6+ yrs | https://careers.toasttab.com/jobs?gh_jid=8477183
-2026-12-15 | Harvey | Learning Experience Designer, Agentic Content | San Francisco; Remote; USA | $112k–154k | yrs n/a | https://jobs.ashbyhq.com/harvey/f180ceaf-bf24-4cd0-9cd8-49086b577ebd
-2026-12-15 | Harvey | Learning Experience Designer, Agentic Content | New York; Remote; USA | $112k–154k | yrs n/a | https://jobs.ashbyhq.com/harvey/fb47e267-ce85-4fcd-9bbe-bda79afd341b
-2026-12-15 | Anthropic | Scaled Adoption Manager | San Francisco, CA | New York City, NY; New York City, NY; San Francisco, CA | $152k–265k | yrs n/a | https://job-boards.greenhouse.io/anthropic/jobs/5510792008
