@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T03:22:10+00:00",
+ "generated": "2026-12-23T17:55:55+00:00",
  "companies_checked": 223,
  "companies_total": 292,
- "postings_scanned": 25940,
+ "postings_scanned": 25911,
  "matches": [
   {
    "key": "workday:Salesforce:Qualified-Success-Architect--University_JR352007",
@@ -421,22 +421,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8222343003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "GTM Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222343003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-12-04",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "2026-12-05",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8222341003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -450,6 +434,22 @@
    "years": 5,
    "where": "remote-us",
    "first_seen": "2026-12-04",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8222343003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "GTM Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222343003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-12-04",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "2026-12-05",
    "fresh": false
   },
   {
@@ -837,22 +837,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373965",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
-   "location": "San Francisco; New York City",
-   "posted": "2026-11-10",
-   "salary_min": 101000,
-   "salary_max": 160000,
-   "salary": "$101k–160k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Braze:8337945",
    "company": "Braze",
    "ats": "greenhouse",
@@ -879,6 +863,22 @@
    "salary_min": 96000,
    "salary_max": 150000,
    "salary": "$96k–150k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Braze:8373965",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
+   "location": "San Francisco; New York City",
+   "posted": "2026-11-10",
+   "salary_min": 101000,
+   "salary_max": 160000,
+   "salary": "$101k–160k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -1013,22 +1013,6 @@
    "fresh": false
   },
   {
-   "key": "ashby:Writer:8d73c429-203a-4375-9aba-5e9576e5fd98",
-   "company": "Writer",
-   "ats": "ashby",
-   "title": "AI adoption lead (West)",
-   "url": "https://jobs.ashbyhq.com/WRITER/8d73c429-203a-4375-9aba-5e9576e5fd98",
-   "location": "San Francisco, CA; Seattle, WA; Remote; United States",
-   "posted": "2026-11-03",
-   "salary_min": 142000,
-   "salary_max": 185000,
-   "salary": "$142k–185k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:Writer:e3e6ddf1-2b57-4580-8564-e823d7fed763",
    "company": "Writer",
    "ats": "ashby",
@@ -1125,22 +1109,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009629003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003",
-   "location": "Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 146000,
-   "salary_max": 225000,
-   "salary": "$146k–225k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009631003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1151,6 +1119,22 @@
    "salary_min": 128000,
    "salary_max": 188000,
    "salary": "$128k–188k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009629003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003",
+   "location": "Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 146000,
+   "salary_max": 225000,
+   "salary": "$146k–225k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1397,22 +1381,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:7860705003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-08-24",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:7860703003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1423,6 +1391,22 @@
    "salary_min": 115000,
    "salary_max": 180000,
    "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:7860705003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-08-24",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
    "years": 5,
    "where": "remote-us",
    "first_seen": "",
@@ -1591,6 +1575,21 @@
  ],
  "skipped": [
   {
+   "key": "greenhouse:DoorDash:8511311",
+   "company": "DoorDash",
+   "ats": "greenhouse",
+   "title": "Senior Associate, DashMart - Learning & Development Strategy & Operations",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511311",
+   "location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.; San Francisco, CA",
+   "posted": "2026-12-23",
+   "salary_min": 72000,
+   "salary_max": 105900,
+   "salary": "$72k–106k",
+   "years": 4,
+   "where": "nyc",
+   "reason": "Pay too low (tops out at $106k)"
+  },
+  {
    "key": "greenhouse:Twilio:8430759",
    "company": "Twilio",
    "ats": "greenhouse",
@@ -1634,21 +1633,6 @@
    "years": 5,
    "where": "nyc",
    "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "greenhouse:Toast:8486316",
-   "company": "Toast",
-   "ats": "greenhouse",
-   "title": "Onboarding Consultant I, SMB MLO (Spanish)",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8486316",
-   "location": "Remote, US; Field Position - USA",
-   "posted": "2026-12-17",
-   "salary_min": 55000,
-   "salary_max": 80000,
-   "salary": "$55k–80k",
-   "years": 3,
-   "where": "remote-us",
-   "reason": "Pay too low (tops out at $80k)"
   },
   {
    "key": "greenhouse:Affirm:8238129003",

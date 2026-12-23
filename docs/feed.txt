@@ -1,5 +1,5 @@
-JOB SCOUT FEED generated 2026-12-23T03:22:10+00:00
-Checked 223 of 292 companies. 99 open matches, 8 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-23T17:55:55+00:00
+Checked 223 of 292 companies. 98 open matches, 8 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-22 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
