@@ -1,9 +1,89 @@
 {
- "generated": "2026-12-23T17:55:55+00:00",
- "companies_checked": 223,
+ "generated": "2026-12-24T03:21:23+00:00",
+ "companies_checked": 222,
  "companies_total": 292,
- "postings_scanned": 25911,
+ "postings_scanned": 25918,
  "matches": [
+  {
+   "key": "ashby:Writer:8d73c429-203a-4375-9aba-5e9576e5fd98",
+   "company": "Writer",
+   "ats": "ashby",
+   "title": "AI adoption lead (West)",
+   "url": "https://jobs.ashbyhq.com/WRITER/8d73c429-203a-4375-9aba-5e9576e5fd98",
+   "location": "San Francisco, CA; Seattle, WA; Remote; United States",
+   "posted": "2026-12-23",
+   "salary_min": 113600,
+   "salary_max": 185000,
+   "salary": "$114k–185k",
+   "years": null,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": true
+  },
+  {
+   "key": "ashby:Writer:1b44dea5-0db2-400c-813f-4e09bfad342b",
+   "company": "Writer",
+   "ats": "ashby",
+   "title": "AI transformation lead (West)",
+   "url": "https://jobs.ashbyhq.com/WRITER/1b44dea5-0db2-400c-813f-4e09bfad342b",
+   "location": "San Francisco, CA; Seattle, WA; Remote; United States",
+   "posted": "2026-12-23",
+   "salary_min": 124800,
+   "salary_max": 220100,
+   "salary": "$125k–220k",
+   "years": null,
+   "where": "remote-us",
+   "first_seen": "2026-12-24",
+   "fresh": true
+  },
+  {
+   "key": "ashby:Writer:ad837ff9-ead0-4516-b5a8-afa39709dc01",
+   "company": "Writer",
+   "ats": "ashby",
+   "title": "Senior AI adoption lead (West)",
+   "url": "https://jobs.ashbyhq.com/WRITER/ad837ff9-ead0-4516-b5a8-afa39709dc01",
+   "location": "San Francisco, CA; Seattle, WA; Remote; United States",
+   "posted": "2026-12-23",
+   "salary_min": 133600,
+   "salary_max": 219000,
+   "salary": "$134k–219k",
+   "years": null,
+   "where": "remote-us",
+   "first_seen": "2026-12-24",
+   "fresh": true
+  },
+  {
+   "key": "ashby:Writer:17ab92be-3b34-42e3-afbd-bff36b9b4a8a",
+   "company": "Writer",
+   "ats": "ashby",
+   "title": "Senior AI transformation lead (West)",
+   "url": "https://jobs.ashbyhq.com/WRITER/17ab92be-3b34-42e3-afbd-bff36b9b4a8a",
+   "location": "San Francisco, CA; Seattle, WA; Remote; United States",
+   "posted": "2026-12-23",
+   "salary_min": 147200,
+   "salary_max": 259600,
+   "salary": "$147k–260k",
+   "years": null,
+   "where": "remote-us",
+   "first_seen": "2026-12-24",
+   "fresh": true
+  },
+  {
+   "key": "greenhouse:Brex:8999285002",
+   "company": "Brex",
+   "ats": "greenhouse",
+   "title": "Sales Enablement Manager",
+   "url": "https://www.brex.com/careers/8999285002?gh_jid=8999285002",
+   "location": "New York, New York, United States; New York, NY; Remote; San Francisco, CA; Seattle, WA; Vancouver",
+   "posted": "2026-12-23",
+   "salary_min": 132888,
+   "salary_max": 166110,
+   "salary": "$133k–166k",
+   "years": 4,
+   "where": "nyc",
+   "first_seen": "2026-12-24",
+   "fresh": true
+  },
   {
    "key": "workday:Salesforce:Qualified-Success-Architect--University_JR352007",
    "company": "Salesforce",
@@ -69,22 +149,6 @@
    "fresh": true
   },
   {
-   "key": "ashby:Writer:6ad84288-ed0d-4d60-b00a-9e549dd90968",
-   "company": "Writer",
-   "ats": "ashby",
-   "title": "Senior AI adoption lead (West)",
-   "url": "https://jobs.ashbyhq.com/WRITER/6ad84288-ed0d-4d60-b00a-9e549dd90968",
-   "location": "San Francisco, CA; Seattle, WA; Remote; United States",
-   "posted": "2026-12-16",
-   "salary_min": 167000,
-   "salary_max": 219000,
-   "salary": "$167k–219k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "2026-12-17",
-   "fresh": true
-  },
-  {
    "key": "ashby:Writer:92aff9c5-d635-4183-a1f3-709e785e8156",
    "company": "Writer",
    "ats": "ashby",
@@ -98,7 +162,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-17",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Toast:8496338",
@@ -114,7 +178,7 @@
    "years": 6,
    "where": "remote-us",
    "first_seen": "2026-12-17",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Oscar Health:8484128",
@@ -130,7 +194,7 @@
    "years": 4,
    "where": "nyc",
    "first_seen": "2026-12-16",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Toast:8477194",
@@ -709,22 +773,6 @@
    "fresh": false
   },
   {
-   "key": "ashby:OpenAI:04050b95-dde6-48c4-a5a2-1a9691560e82",
-   "company": "OpenAI",
-   "ats": "ashby",
-   "title": "Advanced User Education Lead",
-   "url": "https://jobs.ashbyhq.com/openai/04050b95-dde6-48c4-a5a2-1a9691560e82",
-   "location": "San Francisco; Remote; United States",
-   "posted": "2026-11-17",
-   "salary_min": 207000,
-   "salary_max": 230000,
-   "salary": "$207k–230k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "2026-11-17",
-   "fresh": false
-  },
-  {
    "key": "ashby:Harvey:06f19e6b-f817-41ea-9c54-94d865f88428",
    "company": "Harvey",
    "ats": "ashby",
@@ -853,22 +901,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373990",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373990",
-   "location": "Chicago; New York City",
-   "posted": "2026-11-10",
-   "salary_min": 96000,
-   "salary_max": 150000,
-   "salary": "$96k–150k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Braze:8373965",
    "company": "Braze",
    "ats": "greenhouse",
@@ -879,6 +911,22 @@
    "salary_min": 101000,
    "salary_max": 160000,
    "salary": "$101k–160k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Braze:8373990",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373990",
+   "location": "Chicago; New York City",
+   "posted": "2026-11-10",
+   "salary_min": 96000,
+   "salary_max": 150000,
+   "salary": "$96k–150k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -981,38 +1029,6 @@
    "fresh": false
   },
   {
-   "key": "ashby:Writer:f27740ea-19f4-4166-8ed3-4d7bb9a870ba",
-   "company": "Writer",
-   "ats": "ashby",
-   "title": "AI transformation lead (West)",
-   "url": "https://jobs.ashbyhq.com/WRITER/f27740ea-19f4-4166-8ed3-4d7bb9a870ba",
-   "location": "San Francisco, CA; Seattle, WA; Remote; United States",
-   "posted": "2026-11-03",
-   "salary_min": 156000,
-   "salary_max": 220100,
-   "salary": "$156k–220k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "ashby:Writer:9e3b63e1-2a36-4941-9b76-90124cc9d92f",
-   "company": "Writer",
-   "ats": "ashby",
-   "title": "Senior AI transformation lead (West)",
-   "url": "https://jobs.ashbyhq.com/WRITER/9e3b63e1-2a36-4941-9b76-90124cc9d92f",
-   "location": "San Francisco, CA; Seattle, WA; Remote; United States",
-   "posted": "2026-11-03",
-   "salary_min": 184000,
-   "salary_max": 259600,
-   "salary": "$184k–260k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:Writer:e3e6ddf1-2b57-4580-8564-e823d7fed763",
    "company": "Writer",
    "ats": "ashby",
@@ -1109,22 +1125,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009631003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 128000,
-   "salary_max": 188000,
-   "salary": "$128k–188k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009629003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1135,6 +1135,22 @@
    "salary_min": 146000,
    "salary_max": 225000,
    "salary": "$146k–225k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009631003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 128000,
+   "salary_max": 188000,
+   "salary": "$128k–188k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1333,22 +1349,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Databricks:8806815002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Program Manager, Scaled Customer Education",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8806815002",
-   "location": "United States; Remote - California",
-   "posted": "2026-09-15",
-   "salary_min": 115000,
-   "salary_max": 197550,
-   "salary": "$115k–198k",
-   "years": null,
-   "where": "remote-us",
-   "first_seen": "2026-12-16",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Stripe:8173467",
    "company": "Stripe",
    "ats": "greenhouse",
@@ -1381,22 +1381,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:7860703003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860703003",
-   "location": "Remote US; Remote Canada",
-   "posted": "2026-08-24",
-   "salary_min": 115000,
-   "salary_max": 180000,
-   "salary": "$115k–180k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:7860705003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1407,6 +1391,22 @@
    "salary_min": 101000,
    "salary_max": 151000,
    "salary": "$101k–151k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:7860703003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860703003",
+   "location": "Remote US; Remote Canada",
+   "posted": "2026-08-24",
+   "salary_min": 115000,
+   "salary_max": 180000,
+   "salary": "$115k–180k",
    "years": 5,
    "where": "remote-us",
    "first_seen": "",
@@ -1574,6 +1574,36 @@
   }
  ],
  "skipped": [
+  {
+   "key": "ashby:OpenAI:046e0795-a31d-4436-8cd2-e02b764e36b1",
+   "company": "OpenAI",
+   "ats": "ashby",
+   "title": "Global Head of AI Transformation Academy",
+   "url": "https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1",
+   "location": "San Francisco; Remote; United States",
+   "posted": "2026-12-24",
+   "salary_min": 347000,
+   "salary_max": 405000,
+   "salary": "$347k–405k",
+   "years": null,
+   "where": "remote-us",
+   "reason": "Too senior (title says Head of)"
+  },
+  {
+   "key": "ashby:OpenAI:0681fa01-76c2-47da-9ebd-b4677521e049",
+   "company": "OpenAI",
+   "ats": "ashby",
+   "title": "Head of Sourcing Enablement & Delivery",
+   "url": "https://jobs.ashbyhq.com/openai/0681fa01-76c2-47da-9ebd-b4677521e049",
+   "location": "San Francisco; Remote; United States",
+   "posted": "2026-12-23",
+   "salary_min": 266000,
+   "salary_max": 385000,
+   "salary": "$266k–385k",
+   "years": 12,
+   "where": "remote-us",
+   "reason": "Too senior (title says Head of)"
+  },
   {
    "key": "greenhouse:DoorDash:8511311",
    "company": "DoorDash",
@@ -1860,6 +1890,21 @@
    "reason": "Too senior (title says Director)"
   },
   {
+   "key": "ashby:OpenAI:69da58b8-4d52-4e67-b1a7-d12326910c68",
+   "company": "OpenAI",
+   "ats": "ashby",
+   "title": "Head of AI Transformation, US East",
+   "url": "https://jobs.ashbyhq.com/openai/69da58b8-4d52-4e67-b1a7-d12326910c68",
+   "location": "New York City; Remote; United States",
+   "posted": "2026-11-24",
+   "salary_min": 347000,
+   "salary_max": 405000,
+   "salary": "$347k–405k",
+   "years": null,
+   "where": "nyc",
+   "reason": "Too senior (title says Head of)"
+  },
+  {
    "key": "greenhouse:Together AI:5300575007",
    "company": "Together AI",
    "ats": "greenhouse",
@@ -2053,6 +2098,21 @@
    "years": null,
    "where": "nyc",
    "reason": "Too senior (title says VP)"
+  },
+  {
+   "key": "ashby:OpenAI:8d332d03-1f38-40e3-85be-b4c99231a896",
+   "company": "OpenAI",
+   "ats": "ashby",
+   "title": "Head of AI Transformation, US West",
+   "url": "https://jobs.ashbyhq.com/openai/8d332d03-1f38-40e3-85be-b4c99231a896",
+   "location": "San Francisco; Remote; United States",
+   "posted": "2026-11-03",
+   "salary_min": 347000,
+   "salary_max": 405000,
+   "salary": "$347k–405k",
+   "years": null,
+   "where": "remote-us",
+   "reason": "Too senior (title says Head of)"
   },
   {
    "key": "greenhouse:Twilio:8348199",
@@ -2345,6 +2405,11 @@
    "company": "Condé Nast",
    "ats": "workday",
    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "company": "Coursera",
+   "ats": "greenhouse",
+   "error": "HTTP 404"
   },
   {
    "company": "Cursor (Anysphere)",
