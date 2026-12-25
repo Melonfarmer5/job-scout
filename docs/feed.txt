@@ -1,5 +1,5 @@
-JOB SCOUT FEED generated 2026-12-24T17:47:44+00:00
-Checked 222 of 292 companies. 98 open matches, 9 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-25T03:11:11+00:00
+Checked 222 of 292 companies. 98 open matches, 8 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-23 | Writer | AI adoption lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $114k–185k | yrs n/a | https://jobs.ashbyhq.com/WRITER/8d73c429-203a-4375-9aba-5e9576e5fd98
@@ -10,4 +10,3 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-22 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
 2026-12-18 | n8n | Partner Enablement Manager (Remote EMEA) | United Kingdom; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Germany; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; Croatia; Spain; Greece; Remote | Not listed | yrs n/a | https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79
 2026-12-18 | Salesforce | Senior Sales Enablement Manager - Listen Labs | New York - New York; California - San Francisco; Office - Flexible; United States of America | $143k–237k | 4+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Senior-Sales-Enablement-Manager---Listen-Labs_JR371561
-2026-12-17 | Stripe | AI Transformation Lead, Marketing | Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada; US | Not listed | 5+ yrs | https://stripe.com/jobs/search?gh_jid=8499408
