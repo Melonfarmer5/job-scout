@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T03:11:11+00:00",
+ "generated": "2026-12-25T17:49:11+00:00",
  "companies_checked": 222,
  "companies_total": 292,
- "postings_scanned": 25907,
+ "postings_scanned": 25898,
  "matches": [
   {
    "key": "ashby:Writer:8d73c429-203a-4375-9aba-5e9576e5fd98",
@@ -885,22 +885,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8337945",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
-   "location": "New York City",
-   "posted": "2026-11-10",
-   "salary_min": 101000,
-   "salary_max": 160000,
-   "salary": "$101k–160k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Braze:8373965",
    "company": "Braze",
    "ats": "greenhouse",
@@ -927,6 +911,22 @@
    "salary_min": 96000,
    "salary_max": 150000,
    "salary": "$96k–150k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Braze:8337945",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
+   "location": "New York City",
+   "posted": "2026-11-10",
+   "salary_min": 101000,
+   "salary_max": 160000,
+   "salary": "$101k–160k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -2404,7 +2404,7 @@
   {
    "company": "Condé Nast",
    "ats": "workday",
-   "error": "HTTP 422"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Coursera",
