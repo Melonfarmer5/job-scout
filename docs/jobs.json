@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T17:49:11+00:00",
+ "generated": "2026-12-26T03:05:16+00:00",
  "companies_checked": 222,
  "companies_total": 292,
- "postings_scanned": 25898,
+ "postings_scanned": 25896,
  "matches": [
   {
    "key": "ashby:Writer:8d73c429-203a-4375-9aba-5e9576e5fd98",
@@ -114,7 +114,7 @@
    "years": null,
    "where": "remote?",
    "first_seen": "2026-12-18",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "workday:Salesforce:Senior-Sales-Enablement-Manager---Listen-Labs_JR371561",
@@ -130,7 +130,7 @@
    "years": 4,
    "where": "nyc",
    "first_seen": "2026-12-18",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Stripe:8499408",
@@ -885,22 +885,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373965",
-   "company": "Braze",
-   "ats": "greenhouse",
-   "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
-   "location": "San Francisco; New York City",
-   "posted": "2026-11-10",
-   "salary_min": 101000,
-   "salary_max": 160000,
-   "salary": "$101k–160k",
-   "years": 7,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Braze:8373990",
    "company": "Braze",
    "ats": "greenhouse",
@@ -911,6 +895,22 @@
    "salary_min": 96000,
    "salary_max": 150000,
    "salary": "$96k–150k",
+   "years": 7,
+   "where": "nyc",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Braze:8373965",
+   "company": "Braze",
+   "ats": "greenhouse",
+   "title": "Product Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
+   "location": "San Francisco; New York City",
+   "posted": "2026-11-10",
+   "salary_min": 101000,
+   "salary_max": 160000,
+   "salary": "$101k–160k",
    "years": 7,
    "where": "nyc",
    "first_seen": "",
@@ -1381,22 +1381,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:7860705003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-08-24",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:7860703003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1407,6 +1391,22 @@
    "salary_min": 115000,
    "salary_max": 180000,
    "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:7860705003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-08-24",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
    "years": 5,
    "where": "remote-us",
    "first_seen": "",
@@ -1680,21 +1680,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Reddit:8487952",
-   "company": "Reddit",
-   "ats": "greenhouse",
-   "title": "Global Head of Partner Enablement",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8487952",
-   "location": "London, United Kingdom; Chicago; London; Los Angeles; New York; San Francisco",
-   "posted": "2026-12-15",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (title says Head of)"
-  },
-  {
    "key": "greenhouse:Reddit:8403042",
    "company": "Reddit",
    "ats": "greenhouse",
@@ -1705,6 +1690,21 @@
    "salary_min": 210800,
    "salary_max": 295200,
    "salary": "$211k–295k",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (title says Head of)"
+  },
+  {
+   "key": "greenhouse:Reddit:8487952",
+   "company": "Reddit",
+   "ats": "greenhouse",
+   "title": "Global Head of Partner Enablement",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8487952",
+   "location": "London, United Kingdom; Chicago; London; Los Angeles; New York; San Francisco",
+   "posted": "2026-12-15",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (title says Head of)"
