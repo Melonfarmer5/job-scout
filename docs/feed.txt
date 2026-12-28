@@ -1,7 +1,8 @@
-JOB SCOUT FEED generated 2026-12-28T02:53:00+00:00
-Checked 222 of 292 companies. 98 open matches, 6 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-28T21:32:37+00:00
+Checked 222 of 292 companies. 99 open matches, 7 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2026-12-28 | Datadog | Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits | New York, New York, USA; New York | $91k–121k | 5+ yrs | https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391
 2026-12-23 | Writer | AI adoption lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $114k–185k | yrs n/a | https://jobs.ashbyhq.com/WRITER/8d73c429-203a-4375-9aba-5e9576e5fd98
 2026-12-23 | Writer | AI transformation lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $125k–220k | yrs n/a | https://jobs.ashbyhq.com/WRITER/1b44dea5-0db2-400c-813f-4e09bfad342b
 2026-12-23 | Writer | Senior AI adoption lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $134k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/ad837ff9-ead0-4516-b5a8-afa39709dc01
