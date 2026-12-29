@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T04:40:32+00:00",
+ "generated": "2026-12-29T18:54:39+00:00",
  "companies_checked": 222,
  "companies_total": 292,
- "postings_scanned": 25833,
+ "postings_scanned": 25788,
  "matches": [
   {
    "key": "greenhouse:Datadog:8508391",
@@ -901,12 +901,12 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8337945",
+   "key": "greenhouse:Braze:8373965",
    "company": "Braze",
    "ats": "greenhouse",
    "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
-   "location": "New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
+   "location": "San Francisco; New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -933,12 +933,12 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Braze:8373965",
+   "key": "greenhouse:Braze:8337945",
    "company": "Braze",
    "ats": "greenhouse",
    "title": "Product Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8373965",
-   "location": "San Francisco; New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8337945",
+   "location": "New York City",
    "posted": "2026-11-10",
    "salary_min": 101000,
    "salary_max": 160000,
@@ -1574,6 +1574,51 @@
   }
  ],
  "skipped": [
+  {
+   "key": "workday:Memorial Sloan Kettering:Principal-Learning-Strategist---AI-and-Digital-Literacy-_104936",
+   "company": "Memorial Sloan Kettering",
+   "ats": "workday",
+   "title": "Principal Learning Strategist - AI and Digital Literacy",
+   "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Principal-Learning-Strategist---AI-and-Digital-Literacy-_104936",
+   "location": "New York, NY; Hybrid; United States of America",
+   "posted": "2026-12-29",
+   "salary_min": 152400,
+   "salary_max": 251600,
+   "salary": "$152k–252k",
+   "years": null,
+   "where": "nyc",
+   "reason": "Too senior (title says Principal)"
+  },
+  {
+   "key": "greenhouse:Dropbox:8494957",
+   "company": "Dropbox",
+   "ats": "greenhouse",
+   "title": "Program Manager, GTM Enablement Onboarding & Content",
+   "url": "https://jobs.dropbox.com/listing/8494957?gh_jid=8494957",
+   "location": "Remote - Canada: Select locations; Canada; US",
+   "posted": "2026-12-29",
+   "salary_min": 139400,
+   "salary_max": 188600,
+   "salary": "$139k–189k",
+   "years": 8,
+   "where": "remote-us",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Dropbox:8494956",
+   "company": "Dropbox",
+   "ats": "greenhouse",
+   "title": "Program Manager, GTM Enablement Onboarding & Content",
+   "url": "https://jobs.dropbox.com/listing/8494956?gh_jid=8494956",
+   "location": "Remote - US: Select locations; Canada; US",
+   "posted": "2026-12-29",
+   "salary_min": 123100,
+   "salary_max": 187300,
+   "salary": "$123k–187k",
+   "years": 8,
+   "where": "remote-us",
+   "reason": "Too senior (asks for 8+ years)"
+  },
   {
    "key": "ashby:OpenAI:046e0795-a31d-4436-8cd2-e02b764e36b1",
    "company": "OpenAI",
@@ -2404,7 +2449,7 @@
   {
    "company": "Condé Nast",
    "ats": "workday",
-   "error": "HTTP 422"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Coursera",
