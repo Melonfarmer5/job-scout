@@ -1,5 +1,5 @@
-JOB SCOUT FEED generated 2026-12-29T18:54:39+00:00
-Checked 222 of 292 companies. 98 open matches, 7 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-30T03:32:59+00:00
+Checked 222 of 292 companies. 98 open matches, 6 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-28 | Datadog | Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits | New York, New York, USA; New York | $91k–121k | 5+ yrs | https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391
@@ -8,4 +8,3 @@ Each line: posted date | company | title | location | salary | years asked | url
 2026-12-23 | Writer | Senior AI adoption lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $134k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/ad837ff9-ead0-4516-b5a8-afa39709dc01
 2026-12-23 | Writer | Senior AI transformation lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $147k–260k | yrs n/a | https://jobs.ashbyhq.com/WRITER/17ab92be-3b34-42e3-afbd-bff36b9b4a8a
 2026-12-23 | Brex | Sales Enablement Manager | New York, New York, United States; New York, NY; Remote; San Francisco, CA; Seattle, WA; Vancouver | $133k–166k | 4+ yrs | https://www.brex.com/careers/8999285002?gh_jid=8999285002
-2026-12-22 | Salesforce | Qualified University & Enablement Lead | California - San Francisco; Remote Home-Based; United States of America | $123k–203k | 3+ yrs | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007
