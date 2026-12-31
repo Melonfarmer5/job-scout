@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T23:17:23+00:00",
+ "generated": "2026-12-31T03:43:40+00:00",
  "companies_checked": 222,
  "companies_total": 292,
- "postings_scanned": 25729,
+ "postings_scanned": 25721,
  "matches": [
   {
    "key": "greenhouse:Datadog:8508391",
@@ -34,7 +34,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Writer:1b44dea5-0db2-400c-813f-4e09bfad342b",
@@ -50,7 +50,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-24",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Writer:ad837ff9-ead0-4516-b5a8-afa39709dc01",
@@ -66,7 +66,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-24",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "ashby:Writer:17ab92be-3b34-42e3-afbd-bff36b9b4a8a",
@@ -82,7 +82,7 @@
    "years": null,
    "where": "remote-us",
    "first_seen": "2026-12-24",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "greenhouse:Brex:8999285002",
@@ -98,7 +98,7 @@
    "years": 4,
    "where": "nyc",
    "first_seen": "2026-12-24",
-   "fresh": true
+   "fresh": false
   },
   {
    "key": "workday:Salesforce:Qualified-Success-Architect--University_JR352007",
@@ -1125,22 +1125,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009631003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 128000,
-   "salary_max": 188000,
-   "salary": "$128k–188k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009629003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1151,6 +1135,22 @@
    "salary_min": 146000,
    "salary_max": 225000,
    "salary": "$146k–225k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009631003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 128000,
+   "salary_max": 188000,
+   "salary": "$128k–188k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1365,22 +1365,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:7860705003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Lead",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-08-24",
-   "salary_min": 101000,
-   "salary_max": 151000,
-   "salary": "$101k–151k",
-   "years": 5,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:7860703003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1391,6 +1375,22 @@
    "salary_min": 115000,
    "salary_max": 180000,
    "salary": "$115k–180k",
+   "years": 5,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:7860705003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Lead",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7860705003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-08-24",
+   "salary_min": 101000,
+   "salary_max": 151000,
+   "salary": "$101k–151k",
    "years": 5,
    "where": "remote-us",
    "first_seen": "",
@@ -2069,21 +2069,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359309",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
-   "location": "Mexico City, Mexico; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359307",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -2094,6 +2079,21 @@
    "salary_min": 109000,
    "salary_max": 136000,
    "salary": "$109k–136k",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359309",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
+   "location": "Mexico City, Mexico; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"

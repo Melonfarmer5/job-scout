@@ -1,10 +1,5 @@
-JOB SCOUT FEED generated 2026-12-30T23:17:23+00:00
-Checked 222 of 292 companies. 97 open matches, 6 fresh (last 7 days).
+JOB SCOUT FEED generated 2026-12-31T03:43:40+00:00
+Checked 222 of 292 companies. 97 open matches, 1 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
 2026-12-28 | Datadog | Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits | New York, New York, USA; New York | $91k–121k | 5+ yrs | https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391
-2026-12-23 | Writer | AI adoption lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $114k–185k | yrs n/a | https://jobs.ashbyhq.com/WRITER/8d73c429-203a-4375-9aba-5e9576e5fd98
-2026-12-23 | Writer | AI transformation lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $125k–220k | yrs n/a | https://jobs.ashbyhq.com/WRITER/1b44dea5-0db2-400c-813f-4e09bfad342b
-2026-12-23 | Writer | Senior AI adoption lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $134k–219k | yrs n/a | https://jobs.ashbyhq.com/WRITER/ad837ff9-ead0-4516-b5a8-afa39709dc01
-2026-12-23 | Writer | Senior AI transformation lead (West) | San Francisco, CA; Seattle, WA; Remote; United States | $147k–260k | yrs n/a | https://jobs.ashbyhq.com/WRITER/17ab92be-3b34-42e3-afbd-bff36b9b4a8a
-2026-12-23 | Brex | Sales Enablement Manager | New York, New York, United States; New York, NY; Remote; San Francisco, CA; Seattle, WA; Vancouver | $133k–166k | 4+ yrs | https://www.brex.com/careers/8999285002?gh_jid=8999285002
