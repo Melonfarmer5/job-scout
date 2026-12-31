@@ -1,4 +1,4 @@
-JOB SCOUT FEED generated 2026-12-31T03:43:40+00:00
+JOB SCOUT FEED generated 2026-12-31T18:50:49+00:00
 Checked 222 of 292 companies. 97 open matches, 1 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
