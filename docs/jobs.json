@@ -1,9 +1,25 @@
 {
- "generated": "2027-01-01T03:50:08+00:00",
+ "generated": "2027-01-01T18:53:38+00:00",
  "companies_checked": 222,
  "companies_total": 292,
- "postings_scanned": 25674,
+ "postings_scanned": 25572,
  "matches": [
+  {
+   "key": "ashby:EliseAI:d68dcdb8-cc7f-4cf7-8258-e2e09122130f",
+   "company": "EliseAI",
+   "ats": "ashby",
+   "title": "Instructional Designer",
+   "url": "https://jobs.ashbyhq.com/EliseAI/d68dcdb8-cc7f-4cf7-8258-e2e09122130f",
+   "location": "New York City; United States",
+   "posted": "2027-01-01",
+   "salary_min": 120000,
+   "salary_max": 145000,
+   "salary": "$120k–145k",
+   "years": 3,
+   "where": "nyc",
+   "first_seen": "2027-01-01",
+   "fresh": true
+  },
   {
    "key": "greenhouse:Datadog:8508391",
    "company": "Datadog",
@@ -1109,22 +1125,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009629003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003",
-   "location": "Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 146000,
-   "salary_max": 225000,
-   "salary": "$146k–225k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009631003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1135,6 +1135,22 @@
    "salary_min": 128000,
    "salary_max": 188000,
    "salary": "$128k–188k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009629003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009629003",
+   "location": "Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 146000,
+   "salary_max": 225000,
+   "salary": "$146k–225k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1397,22 +1413,6 @@
    "fresh": false
   },
   {
-   "key": "ashby:EliseAI:2756b585-961b-46e2-90bd-67a495597c25",
-   "company": "EliseAI",
-   "ats": "ashby",
-   "title": "Instructional Designer",
-   "url": "https://jobs.ashbyhq.com/EliseAI/2756b585-961b-46e2-90bd-67a495597c25",
-   "location": "New York City; United States",
-   "posted": "2026-08-11",
-   "salary_min": 120000,
-   "salary_max": 145000,
-   "salary": "$120k–145k",
-   "years": 3,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "ashby:legora:5a51c919-8066-4172-bc21-97e379cfcc34",
    "company": "legora",
    "ats": "ashby",
@@ -1543,6 +1543,36 @@
  ],
  "skipped": [
   {
+   "key": "ashby:EliseAI:c80a6b47-d0e5-4be7-8146-7476089bbff1",
+   "company": "EliseAI",
+   "ats": "ashby",
+   "title": "Field Enablement Specialist (Bilingual Spanish Speaking)",
+   "url": "https://jobs.ashbyhq.com/EliseAI/c80a6b47-d0e5-4be7-8146-7476089bbff1",
+   "location": "New York City; United States",
+   "posted": "2027-01-01",
+   "salary_min": 70000,
+   "salary_max": 110000,
+   "salary": "$70k–110k",
+   "years": 2,
+   "where": "nyc",
+   "reason": "Pay too low (tops out at $110k)"
+  },
+  {
+   "key": "ashby:EliseAI:0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d",
+   "company": "EliseAI",
+   "ats": "ashby",
+   "title": "Field Enablement Specialist | Housing",
+   "url": "https://jobs.ashbyhq.com/EliseAI/0e3aa26e-a6cd-4134-9cdd-9fa9c328ed7d",
+   "location": "Remote; New York City",
+   "posted": "2027-01-01",
+   "salary_min": 70000,
+   "salary_max": 110000,
+   "salary": "$70k–110k",
+   "years": 2,
+   "where": "nyc",
+   "reason": "Pay too low (tops out at $110k)"
+  },
+  {
    "key": "workday:Memorial Sloan Kettering:Principal-Learning-Strategist---AI-and-Digital-Literacy-_104936",
    "company": "Memorial Sloan Kettering",
    "ats": "workday",
@@ -1580,9 +1610,9 @@
    "url": "https://jobs.dropbox.com/listing/8494956?gh_jid=8494956",
    "location": "Remote - US: Select locations; Canada; US",
    "posted": "2026-12-29",
-   "salary_min": 123100,
-   "salary_max": 187300,
-   "salary": "$123k–187k",
+   "salary_min": 126500,
+   "salary_max": 192500,
+   "salary": "$126k–192k",
    "years": 8,
    "where": "remote-us",
    "reason": "Too senior (asks for 8+ years)"
@@ -2053,21 +2083,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359309",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
-   "location": "Mexico City, Mexico; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": null,
-   "salary_max": null,
-   "salary": "Not listed",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359307",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -2078,6 +2093,21 @@
    "salary_min": 109000,
    "salary_max": 136000,
    "salary": "$109k–136k",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359309",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
+   "location": "Mexico City, Mexico; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": null,
+   "salary_max": null,
+   "salary": "Not listed",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"
@@ -2263,21 +2293,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "ashby:EliseAI:3e165ca5-0fb6-412d-b76c-d8f8045bd418",
-   "company": "EliseAI",
-   "ats": "ashby",
-   "title": "Field Enablement Specialist (Bilingual Spanish Speaking)",
-   "url": "https://jobs.ashbyhq.com/EliseAI/3e165ca5-0fb6-412d-b76c-d8f8045bd418",
-   "location": "New York City; United States",
-   "posted": "2026-10-07",
-   "salary_min": 70000,
-   "salary_max": 110000,
-   "salary": "$70k–110k",
-   "years": 2,
-   "where": "nyc",
-   "reason": "Pay too low (tops out at $110k)"
-  },
-  {
    "key": "greenhouse:Pursuit:8249035",
    "company": "Pursuit",
    "ats": "greenhouse",
@@ -2351,21 +2366,6 @@
    "years": null,
    "where": "nyc",
    "reason": "Too senior (title says Director)"
-  },
-  {
-   "key": "ashby:EliseAI:25b630b5-88db-4fcd-a9be-3a567e975b74",
-   "company": "EliseAI",
-   "ats": "ashby",
-   "title": "Field Enablement Specialist | Housing",
-   "url": "https://jobs.ashbyhq.com/EliseAI/25b630b5-88db-4fcd-a9be-3a567e975b74",
-   "location": "Remote; New York City",
-   "posted": "2025-08-06",
-   "salary_min": 70000,
-   "salary_max": 110000,
-   "salary": "$70k–110k",
-   "years": 2,
-   "where": "nyc",
-   "reason": "Pay too low (tops out at $110k)"
   }
  ],
  "problems": [
@@ -2447,7 +2447,7 @@
   {
    "company": "Condé Nast",
    "ats": "workday",
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP 422"
   },
   {
    "company": "Coursera",

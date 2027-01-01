@@ -1,5 +1,6 @@
-JOB SCOUT FEED generated 2027-01-01T03:50:08+00:00
-Checked 222 of 292 companies. 96 open matches, 1 fresh (last 7 days).
+JOB SCOUT FEED generated 2027-01-01T18:53:38+00:00
+Checked 222 of 292 companies. 96 open matches, 2 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2027-01-01 | EliseAI | Instructional Designer | New York City; United States | $120k–145k | 3+ yrs | https://jobs.ashbyhq.com/EliseAI/d68dcdb8-cc7f-4cf7-8258-e2e09122130f
 2026-12-28 | Datadog | Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits | New York, New York, USA; New York | $91k–121k | 5+ yrs | https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391
