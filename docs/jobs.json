@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T18:50:49+00:00",
+ "generated": "2027-01-01T03:50:08+00:00",
  "companies_checked": 222,
  "companies_total": 292,
- "postings_scanned": 25690,
+ "postings_scanned": 25674,
  "matches": [
   {
    "key": "greenhouse:Datadog:8508391",
@@ -677,22 +677,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Robinhood:8404475",
-   "company": "Robinhood",
-   "ats": "greenhouse",
-   "title": "Education Lead",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475",
-   "location": "Menlo Park, CA; New York, NY; Menlo Park, CA; New York, NY",
-   "posted": "2026-11-20",
-   "salary_min": 113000,
-   "salary_max": 170000,
-   "salary": "$113k–170k",
-   "years": 6,
-   "where": "nyc",
-   "first_seen": "2026-11-20",
-   "fresh": false
-  },
-  {
    "key": "lever:Hinge:7a1f5de4-a506-4c6d-ac13-baed6ab0fae0",
    "company": "Hinge",
    "ats": "lever",
@@ -1125,22 +1109,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009631003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 128000,
-   "salary_max": 188000,
-   "salary": "$128k–188k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009629003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1151,6 +1119,22 @@
    "salary_min": 146000,
    "salary_max": 225000,
    "salary": "$146k–225k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009631003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 128000,
+   "salary_max": 188000,
+   "salary": "$128k–188k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
