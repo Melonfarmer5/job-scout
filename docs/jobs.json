@@ -1,9 +1,41 @@
 {
- "generated": "2027-01-01T18:53:38+00:00",
+ "generated": "2027-01-02T03:31:26+00:00",
  "companies_checked": 222,
  "companies_total": 292,
- "postings_scanned": 25572,
+ "postings_scanned": 25573,
  "matches": [
+  {
+   "key": "ashby:EliseAI:b6b0225a-b0ad-452f-8fef-f6f8764ef797",
+   "company": "EliseAI",
+   "ats": "ashby",
+   "title": "Customer Training Specialist | Housing",
+   "url": "https://jobs.ashbyhq.com/EliseAI/b6b0225a-b0ad-452f-8fef-f6f8764ef797",
+   "location": "New York City; Boston; San Francisco; Chicago; United States",
+   "posted": "2027-01-01",
+   "salary_min": 90000,
+   "salary_max": 130000,
+   "salary": "$90k–130k",
+   "years": 4,
+   "where": "nyc",
+   "first_seen": "2027-01-02",
+   "fresh": true
+  },
+  {
+   "key": "ashby:EliseAI:228ae464-0964-470a-8bad-ee38c1401146",
+   "company": "EliseAI",
+   "ats": "ashby",
+   "title": "Customer Education Specialist | Housing",
+   "url": "https://jobs.ashbyhq.com/EliseAI/228ae464-0964-470a-8bad-ee38c1401146",
+   "location": "New York City; Boston; Austin; San Francisco; Chicago; United States",
+   "posted": "2027-01-01",
+   "salary_min": 90000,
+   "salary_max": 130000,
+   "salary": "$90k–130k",
+   "years": 4,
+   "where": "nyc",
+   "first_seen": "2027-01-02",
+   "fresh": true
+  },
   {
    "key": "ashby:EliseAI:d68dcdb8-cc7f-4cf7-8258-e2e09122130f",
    "company": "EliseAI",
@@ -1125,22 +1157,6 @@
    "fresh": false
   },
   {
-   "key": "greenhouse:Affirm:8009631003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Operations Enablement Manager",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
-   "location": "Remote Canada; Remote US",
-   "posted": "2026-10-27",
-   "salary_min": 128000,
-   "salary_max": 188000,
-   "salary": "$128k–188k",
-   "years": 7,
-   "where": "remote-us",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Affirm:8009629003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -1151,6 +1167,22 @@
    "salary_min": 146000,
    "salary_max": 225000,
    "salary": "$146k–225k",
+   "years": 7,
+   "where": "remote-us",
+   "first_seen": "",
+   "fresh": false
+  },
+  {
+   "key": "greenhouse:Affirm:8009631003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Operations Enablement Manager",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003",
+   "location": "Remote Canada; Remote US",
+   "posted": "2026-10-27",
+   "salary_min": 128000,
+   "salary_max": 188000,
+   "salary": "$128k–188k",
    "years": 7,
    "where": "remote-us",
    "first_seen": "",
@@ -1461,22 +1493,6 @@
    "fresh": false
   },
   {
-   "key": "ashby:EliseAI:e72e295c-0e4e-4465-92bd-70f5ff4e743e",
-   "company": "EliseAI",
-   "ats": "ashby",
-   "title": "Customer Training Specialist | Housing",
-   "url": "https://jobs.ashbyhq.com/EliseAI/e72e295c-0e4e-4465-92bd-70f5ff4e743e",
-   "location": "New York City; Boston; San Francisco; Chicago; United States",
-   "posted": "2026-05-01",
-   "salary_min": 90000,
-   "salary_max": 130000,
-   "salary": "$90k–130k",
-   "years": 4,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
    "key": "greenhouse:Verkada:5035168007",
    "company": "Verkada",
    "ats": "greenhouse",
@@ -1488,22 +1504,6 @@
    "salary_max": 200000,
    "salary": "$140k–200k",
    "years": 5,
-   "where": "nyc",
-   "first_seen": "",
-   "fresh": false
-  },
-  {
-   "key": "ashby:EliseAI:814b3781-a2ad-49f8-9b8f-eaaf8e54abb5",
-   "company": "EliseAI",
-   "ats": "ashby",
-   "title": "Customer Education Specialist | Housing",
-   "url": "https://jobs.ashbyhq.com/EliseAI/814b3781-a2ad-49f8-9b8f-eaaf8e54abb5",
-   "location": "New York City; Boston; Austin; San Francisco; Chicago; United States",
-   "posted": "2025-10-15",
-   "salary_min": 90000,
-   "salary_max": 130000,
-   "salary": "$90k–130k",
-   "years": 4,
    "where": "nyc",
    "first_seen": "",
    "fresh": false
@@ -2083,21 +2083,6 @@
    "reason": "Too senior (title says Director)"
   },
   {
-   "key": "greenhouse:Justworks:8359307",
-   "company": "Justworks",
-   "ats": "greenhouse",
-   "title": "Manager, International Onboarding (EOR)",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
-   "location": "New York, New York; New York, NY",
-   "posted": "2026-11-06",
-   "salary_min": 109000,
-   "salary_max": 136000,
-   "salary": "$109k–136k",
-   "years": 8,
-   "where": "nyc",
-   "reason": "Too senior (asks for 8+ years)"
-  },
-  {
    "key": "greenhouse:Justworks:8359309",
    "company": "Justworks",
    "ats": "greenhouse",
@@ -2108,6 +2093,21 @@
    "salary_min": null,
    "salary_max": null,
    "salary": "Not listed",
+   "years": 8,
+   "where": "nyc",
+   "reason": "Too senior (asks for 8+ years)"
+  },
+  {
+   "key": "greenhouse:Justworks:8359307",
+   "company": "Justworks",
+   "ats": "greenhouse",
+   "title": "Manager, International Onboarding (EOR)",
+   "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
+   "location": "New York, New York; New York, NY",
+   "posted": "2026-11-06",
+   "salary_min": 109000,
+   "salary_max": 136000,
+   "salary": "$109k–136k",
    "years": 8,
    "where": "nyc",
    "reason": "Too senior (asks for 8+ years)"
@@ -2447,7 +2447,7 @@
   {
    "company": "Condé Nast",
    "ats": "workday",
-   "error": "HTTP 422"
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Coursera",

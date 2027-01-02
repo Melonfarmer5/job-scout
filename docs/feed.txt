@@ -1,6 +1,8 @@
-JOB SCOUT FEED generated 2027-01-01T18:53:38+00:00
-Checked 222 of 292 companies. 96 open matches, 2 fresh (last 7 days).
+JOB SCOUT FEED generated 2027-01-02T03:31:26+00:00
+Checked 222 of 292 companies. 96 open matches, 4 fresh (last 7 days).
 Each line: posted date | company | title | location | salary | years asked | url
 
+2027-01-01 | EliseAI | Customer Training Specialist | Housing | New York City; Boston; San Francisco; Chicago; United States | $90k–130k | 4+ yrs | https://jobs.ashbyhq.com/EliseAI/b6b0225a-b0ad-452f-8fef-f6f8764ef797
+2027-01-01 | EliseAI | Customer Education Specialist | Housing | New York City; Boston; Austin; San Francisco; Chicago; United States | $90k–130k | 4+ yrs | https://jobs.ashbyhq.com/EliseAI/228ae464-0964-470a-8bad-ee38c1401146
 2027-01-01 | EliseAI | Instructional Designer | New York City; United States | $120k–145k | 3+ yrs | https://jobs.ashbyhq.com/EliseAI/d68dcdb8-cc7f-4cf7-8258-e2e09122130f
 2026-12-28 | Datadog | Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits | New York, New York, USA; New York | $91k–121k | 5+ yrs | https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391
